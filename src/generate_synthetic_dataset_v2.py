@@ -1,7 +1,6 @@
 """
 Synthetic training-data generator v2 (codebook v1.0).
 
-Differences from generate_synthetic_dataset.py (Yasir's v1, left untouched):
   * Gold vocabulary is excluded: any record that contains a model code or a product
     name found in the gold set is rejected (see --gold).
   * New patterns following the codebook: applets (a) on chips, card OS (o) with chip,

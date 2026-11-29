@@ -1,0 +1,270 @@
+{
+  "baseline_greedy": {
+    "ALL": {
+      "titles": 100,
+      "failed": 0,
+      "gold_items": 273,
+      "pred_items": 269,
+      "tp": 133,
+      "loose_tp": 140,
+      "prod_tp": 149,
+      "part_ok": 133,
+      "exact_title": 26
+    },
+    "other_hardware": {
+      "titles": 9,
+      "failed": 0,
+      "gold_items": 22,
+      "pred_items": 21,
+      "tp": 10,
+      "loose_tp": 10,
+      "prod_tp": 11,
+      "part_ok": 10,
+      "exact_title": 3
+    },
+    "difficulty:medium": {
+      "titles": 41,
+      "failed": 0,
+      "gold_items": 96,
+      "pred_items": 100,
+      "tp": 47,
+      "loose_tp": 50,
+      "prod_tp": 54,
+      "part_ok": 47,
+      "exact_title": 10
+    },
+    "epassport_applet": {
+      "titles": 13,
+      "failed": 0,
+      "gold_items": 19,
+      "pred_items": 27,
+      "tp": 5,
+      "loose_tp": 6,
+      "prod_tp": 7,
+      "part_ok": 5,
+      "exact_title": 2
+    },
+    "difficulty:easy": {
+      "titles": 30,
+      "failed": 0,
+      "gold_items": 30,
+      "pred_items": 30,
+      "tp": 15,
+      "loose_tp": 16,
+      "prod_tp": 16,
+      "part_ok": 15,
+      "exact_title": 15
+    },
+    "enterprise_sw": {
+      "titles": 18,
+      "failed": 0,
+      "gold_items": 29,
+      "pred_items": 28,
+      "tp": 13,
+      "loose_tp": 13,
+      "prod_tp": 13,
+      "part_ok": 13,
+      "exact_title": 6
+    },
+    "smartcard_chip": {
+      "titles": 17,
+      "failed": 0,
+      "gold_items": 36,
+      "pred_items": 37,
+      "tp": 12,
+      "loose_tp": 13,
+      "prod_tp": 22,
+      "part_ok": 12,
+      "exact_title": 4
+    },
+    "difficulty:hard": {
+      "titles": 29,
+      "failed": 0,
+      "gold_items": 147,
+      "pred_items": 139,
+      "tp": 71,
+      "loose_tp": 74,
+      "prod_tp": 79,
+      "part_ok": 71,
+      "exact_title": 1
+    },
+    "network_security": {
+      "titles": 23,
+      "failed": 0,
+      "gold_items": 51,
+      "pred_items": 51,
+      "tp": 19,
+      "loose_tp": 21,
+      "prod_tp": 19,
+      "part_ok": 19,
+      "exact_title": 5
+    },
+    "printer_mfp": {
+      "titles": 12,
+      "failed": 0,
+      "gold_items": 103,
+      "pred_items": 93,
+      "tp": 68,
+      "loose_tp": 70,
+      "prod_tp": 70,
+      "part_ok": 68,
+      "exact_title": 3
+    },
+    "mobile_embedded": {
+      "titles": 4,
+      "failed": 0,
+      "gold_items": 7,
+      "pred_items": 6,
+      "tp": 3,
+      "loose_tp": 3,
+      "prod_tp": 4,
+      "part_ok": 3,
+      "exact_title": 2
+    },
+    "os_platform": {
+      "titles": 4,
+      "failed": 0,
+      "gold_items": 6,
+      "pred_items": 6,
+      "tp": 3,
+      "loose_tp": 4,
+      "prod_tp": 3,
+      "part_ok": 3,
+      "exact_title": 1
+    }
+  },
+  "v2_greedy": {
+    "ALL": {
+      "titles": 100,
+      "failed": 0,
+      "gold_items": 273,
+      "pred_items": 253,
+      "tp": 170,
+      "loose_tp": 180,
+      "prod_tp": 175,
+      "part_ok": 170,
+      "exact_title": 44
+    },
+    "other_hardware": {
+      "titles": 9,
+      "failed": 0,
+      "gold_items": 22,
+      "pred_items": 22,
+      "tp": 13,
+      "loose_tp": 13,
+      "prod_tp": 13,
+      "part_ok": 13,
+      "exact_title": 4
+    },
+    "difficulty:medium": {
+      "titles": 41,
+      "failed": 0,
+      "gold_items": 96,
+      "pred_items": 98,
+      "tp": 73,
+      "loose_tp": 78,
+      "prod_tp": 75,
+      "part_ok": 73,
+      "exact_title": 21
+    },
+    "epassport_applet": {
+      "titles": 13,
+      "failed": 0,
+      "gold_items": 19,
+      "pred_items": 19,
+      "tp": 5,
+      "loose_tp": 7,
+      "prod_tp": 6,
+      "part_ok": 5,
+      "exact_title": 3
+    },
+    "difficulty:easy": {
+      "titles": 30,
+      "failed": 0,
+      "gold_items": 30,
+      "pred_items": 30,
+      "tp": 17,
+      "loose_tp": 18,
+      "prod_tp": 17,
+      "part_ok": 17,
+      "exact_title": 17
+    },
+    "enterprise_sw": {
+      "titles": 18,
+      "failed": 0,
+      "gold_items": 29,
+      "pred_items": 26,
+      "tp": 12,
+      "loose_tp": 12,
+      "prod_tp": 13,
+      "part_ok": 12,
+      "exact_title": 5
+    },
+    "smartcard_chip": {
+      "titles": 17,
+      "failed": 0,
+      "gold_items": 36,
+      "pred_items": 33,
+      "tp": 27,
+      "loose_tp": 28,
+      "prod_tp": 28,
+      "part_ok": 27,
+      "exact_title": 12
+    },
+    "difficulty:hard": {
+      "titles": 29,
+      "failed": 0,
+      "gold_items": 147,
+      "pred_items": 125,
+      "tp": 80,
+      "loose_tp": 84,
+      "prod_tp": 83,
+      "part_ok": 80,
+      "exact_title": 6
+    },
+    "network_security": {
+      "titles": 23,
+      "failed": 0,
+      "gold_items": 51,
+      "pred_items": 49,
+      "tp": 27,
+      "loose_tp": 30,
+      "prod_tp": 27,
+      "part_ok": 27,
+      "exact_title": 11
+    },
+    "printer_mfp": {
+      "titles": 12,
+      "failed": 0,
+      "gold_items": 103,
+      "pred_items": 93,
+      "tp": 80,
+      "loose_tp": 82,
+      "prod_tp": 80,
+      "part_ok": 80,
+      "exact_title": 5
+    },
+    "mobile_embedded": {
+      "titles": 4,
+      "failed": 0,
+      "gold_items": 7,
+      "pred_items": 5,
+      "tp": 4,
+      "loose_tp": 4,
+      "prod_tp": 5,
+      "part_ok": 4,
+      "exact_title": 3
+    },
+    "os_platform": {
+      "titles": 4,
+      "failed": 0,
+      "gold_items": 6,
+      "pred_items": 6,
+      "tp": 2,
+      "loose_tp": 4,
+      "prod_tp": 3,
+      "part_ok": 2,
+      "exact_title": 1
+    }
+  }
+}

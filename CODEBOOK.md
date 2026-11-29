@@ -1,6 +1,6 @@
 # Annotation Codebook — TOE title → Stage-1 JSON
 
-**Version:** v1.0 (2026-11-21) · **Status:** all open decisions D1-D11 settled; rules are still to be validated against the gold review and the retrained model · **Author:** Mohamed
+**Version:** v1.2 (2026-11-29) · **Status:** all open decisions D1-D11 settled; rules are still to be validated against the gold review and the retrained model · **Author:** Mohamed
 
 ## 0. Purpose and how this document is used
 
@@ -117,6 +117,17 @@ These rules were written after looking at where adapter v1 failed on the gold se
 
 Not addressed on purpose (label-style differences in the gold set, not model errors): whether a brand-like first word is a vendor or part of the product (`dbsign`, `antikor`, `KnoWho`), and acronym product lists such as the Ionix modules.
 
+## 5c. Decisions added in v1.2 (2026-11-29, after the error analysis of adapter v2 on the gold set)
+
+v1.2 replaces the word-dropping parts of D14, D16 and D17 (v1.1), which were too general: they taught the model to drop words that the gold labels and NVD product names keep (`securemail_suite`, `securedata_appliance`, `firewall_os`, `weblogic_server`, `enterprise_security_manager`). Everything else in D12-D17 stays.
+
+- **D18. Name rule, software (`a` and `o`).** Keep the full product name as written in the title. Remove only: the vendor, the version, editions (`Enterprise Edition`), patch ids, trademark symbols, a trailing `Software`, and an acronym in parentheses (`(ABC)`). Class words such as `Suite`, `Server`, `Manager`, `Appliance`, `Gateway`, `Client`, `Operating System` stay. This follows NVD naming.
+- **D19. Name rule, hardware (`h`).** Product = model code plus the product-line name when there is one (`Mesh Point ES520`). Generic category words are dropped (`Series`, `Switches`, `Router`, `Printer`, `Multifunction`, `Secure Smart Card Controller`, `Wireless Access Point`).
+- **D20. Vendor boundary.** A vendor named in the title goes to the `vendor` field and never into the product. Vendors can be one word (`BMC`), two words (`Fort Fox`, `Samsung SDS`), all capitals, or have a multi-word form (`Alcatel-Lucent Enterprise`). A brand followed only by a class word (`SecureMail Suite`, `Zentry Appliance`) is one product name without a vendor; a brand followed by a product name (`Voltage SecureMail Suite`, `BMC Server Automation`) is vendor plus product. If the title does not state a vendor, `vendor` stays `null`; Stage 1 never guesses it. The resolver fills it from NVD.
+- **D21. Release text.** `Version N Release M` is the version `N Release M` (the resolver normalizes it to `n_release_m`). `<App> Version A for <OS> Version N Release M` has two items: the application (`a`, version `A`) and the operating system (`o`, version `N Release M`). A title that names only `<Component> for <OS> Version N Release M` without a version for the component is left undecided; the gold set contains one title of each style (G020, G034).
+
+Known label issues, left unchanged on purpose (frozen gold set, documented in the report): G034 (one product `RACF for z/OS`, inconsistent with D21 and G020) and G001 (keeps `Digital Tachograph Vehicle Unit`, inconsistent with D19).
+
 ## 6. Worked examples (to verify before they become training data)
 
 | # | Title (short) | Baseline | Proposed |
@@ -138,3 +149,4 @@ Not addressed on purpose (label-style differences in the gold set, not model err
 - v0.2b (2026-11-21): the 4 ambiguous gold titles (G031, G039, G047, G048) were replaced by clearer titles from the pool, so all 100 gold titles are scoreable. D6 still applies to future ambiguous titles.
 - v1.0 (2026-11-21): all decisions D3-D10 confirmed as written; new D11 (ST prefix kept in chip names). The gold drafts already follow these rules.
 - v1.1 (2026-11-28): D12-D17 added after the v1 error analysis (training data v3). The gold set is a development set from this version on.
+- v1.2 (2026-11-29): D18-D21 added (software keeps class words, hardware drops category words, vendor boundary, release text); the word-dropping parts of D14, D16 and D17 are superseded. Training data v4.

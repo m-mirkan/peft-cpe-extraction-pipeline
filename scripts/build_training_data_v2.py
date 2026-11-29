@@ -1,16 +1,5 @@
 """Build the v2 training set into data/synthetic_v2/ and run every safety gate.
 
-Run from the repo root:
-    python scripts/build_training_data_v2.py
-
-What it does
-  1. Fingerprints Yasir's files in data/synthetic/ (they must never change).
-  2. Runs src/generate_synthetic_dataset_v2.py into data/synthetic_v2/ (never into data/synthetic/).
-  3. Gate A  check_gold_clean.py : no gold product name / model code in the new records or the generator source.
-  4. Gate B  check_leakage.py    : no gold title (Jaccard >= 0.7) in the new train or val file.
-  5. Gate C  Yasir's files are byte-identical to step 1.
-  6. Reports how many new inputs are also in Yasir's data (information only) and basic counts.
-Exit code 0 only if all gates pass.
 """
 import argparse
 import hashlib

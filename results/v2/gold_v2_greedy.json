@@ -1,0 +1,5484 @@
+[
+  {
+    "index": 1,
+    "input": "Digital Tachograph - Vehicle Unit SE5000-8 Version E",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Digital Tachograph",
+              "part": "h",
+              "version": "SE5000-8"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:digital_tachograph:se5000-8:*:*:*:*:*:*:*",
+        "short": "h:unknown:digital_tachograph:se5000-8",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "digital_tachograph",
+        "version": "se5000-8",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "input": "Xaica-Alpha PLUS ePassport Active Authentication",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Xaica-Alpha PLUS",
+              "part": "a",
+              "version": "Active Authentication"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:xaica-alpha_plus:active_authentication:*:*:*:*:*:*:*",
+        "short": "a:unknown:xaica-alpha_plus:active_authentication",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "xaica-alpha_plus",
+        "version": "active_authentication",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "input": "DBsign for Client/Server Applications Version 3.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "DBsign",
+              "part": "a",
+              "version": "3.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:gradkell:dbsign:3.0:*:*:*:*:*:*:*",
+        "short": "a:gradkell:dbsign:3.0",
+        "part": "a",
+        "vendor": "gradkell",
+        "product": "dbsign",
+        "version": "3.0",
+        "resolution": "cpe_exact"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "input": "Wasion aMeter100 and aMeter300 Smart Energy Meters",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Wasion",
+              "product": "aMeter100",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Wasion",
+              "product": "aMeter300",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:wasion:ameter100:-:*:*:*:*:*:*:*",
+        "short": "h:wasion:ameter100:-",
+        "part": "h",
+        "vendor": "wasion",
+        "product": "ameter100",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:wasion:ameter300:-:*:*:*:*:*:*:*",
+        "short": "h:wasion:ameter300:-",
+        "part": "h",
+        "vendor": "wasion",
+        "product": "ameter300",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "input": "Philips Smart Card Controller P16WX064V0C",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Philips",
+              "product": "P16WX064V0C",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:philips:p16wx064v0c:-:*:*:*:*:*:*:*",
+        "short": "h:philips:p16wx064v0c:-",
+        "part": "h",
+        "vendor": "philips",
+        "product": "p16wx064v0c",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "input": "KONA2 D2320N ePassport [EAC configuration] version 01 revision 03 patch 00",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "KONA2 D2320N",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:kona2_d2320n:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:kona2_d2320n:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "kona2_d2320n",
+        "version": "-",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "input": "Passeport MorphoePass EAC CC with BAC, AA and EAC RSA or EAC ECC, on STMicroelectronics ST19NR66-A/1.1.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Morphoe",
+              "product": "Passport MorphoePass",
+              "part": "a",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": "STMicroelectronics",
+              "product": "ST19NR66",
+              "part": "h",
+              "versions": [
+                "A/1.1.0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:envoy:passport_morphoepass:-:*:*:*:*:*:*:*",
+        "short": "a:envoy:passport_morphoepass:-",
+        "part": "a",
+        "vendor": "envoy",
+        "product": "passport_morphoepass",
+        "version": "-",
+        "resolution": "cpe_prefix(passport)"
+      },
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st19nr66:a/1.1.0:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st19nr66:a/1.1.0",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st19nr66",
+        "version": "a/1.1.0",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "input": "antiKor Next Generation Firewall and Security Management v2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "antiKor Next Generation Firewall",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "antiKor Security Management",
+              "part": "a",
+              "version": "2"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:antikor_next_generation_firewall:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:antikor_next_generation_firewall:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "antikor_next_generation_firewall",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:antikor_security_management:2:*:*:*:*:*:*:*",
+        "short": "a:unknown:antikor_security_management:2",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "antikor_security_management",
+        "version": "2",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "input": "Klas Fastnet Series Switches KlasOS 5.3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Klas",
+              "product": "Fastnet Series",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "KlasOS",
+              "part": "o",
+              "versions": [
+                "5.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:klas:fastnet_series:-:*:*:*:*:*:*:*",
+        "short": "h:klas:fastnet_series:-",
+        "part": "h",
+        "vendor": "klas",
+        "product": "fastnet_series",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:klas:klasos:5.3:*:*:*:*:*:*:*",
+        "short": "o:klas:klasos:5.3",
+        "part": "o",
+        "vendor": "klas",
+        "product": "klasos",
+        "version": "5.3",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "input": "KnoWho Authentication Server v1.2.2 and Private ID v2.1.15",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "KnoWho Authentication Server",
+              "part": "a",
+              "version": "1.2.2"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Private ID",
+              "part": "a",
+              "version": "2.1.15"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:knowho_authentication_server:1.2.2:*:*:*:*:*:*:*",
+        "short": "a:unknown:knowho_authentication_server:1.2.2",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "knowho_authentication_server",
+        "version": "1.2.2",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:private_id:2.1.15:*:*:*:*:*:*:*",
+        "short": "a:unknown:private_id:2.1.15",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "private_id",
+        "version": "2.1.15",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "input": "MN67S150 Smart Card IC Version RV08 including IC Dedicated Software",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "MN67S150",
+              "part": "h",
+              "version": "RV08"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "IC Dedicated Software",
+              "part": "o",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:mn67s150:rv08:*:*:*:*:*:*:*",
+        "short": "h:unknown:mn67s150:rv08",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "mn67s150",
+        "version": "rv08",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "input": "Idemia CombICAO Applet in PACE and CA configuration on ID-ONE Cosmo V9 Essential",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Idemia",
+              "product": "CombICAO Applet",
+              "part": "a",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "ID-ONE Cosmo V9 Essential",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:idemia:combicao_applet:-:*:*:*:*:*:*:*",
+        "short": "a:idemia:combicao_applet:-",
+        "part": "a",
+        "vendor": "idemia",
+        "product": "combicao_applet",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:idemia:id-one_cosmo_v9_essential:-:*:*:*:*:*:*:*",
+        "short": "h:idemia:id-one_cosmo_v9_essential:-",
+        "part": "h",
+        "vendor": "idemia",
+        "product": "id-one_cosmo_v9_essential",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "input": "IPS-Firewall software suite for NETASQ appliances, version 8.0.1.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "IPS-Firewall",
+              "part": "a",
+              "version": "8.0.1.1"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:ips-firewall:8.0.1.1:*:*:*:*:*:*:*",
+        "short": "a:unknown:ips-firewall:8.0.1.1",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "ips-firewall",
+        "version": "8.0.1.1",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "input": "ATMEL AT90SC9608R rev. E microcontroller",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "ATMEL",
+              "product": "AT90SC9608R",
+              "part": "h",
+              "version": "E"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:atmel:at90sc9608r:e:*:*:*:*:*:*:*",
+        "short": "h:atmel:at90sc9608r:e",
+        "part": "h",
+        "vendor": "atmel",
+        "product": "at90sc9608r",
+        "version": "e",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "input": "Sharp Corporation Multifunction Device with Data Security Kit (AR-FR4 V.M.10, AR-FR5 V.E.10, AR-FR6 V.J.10)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Sharp",
+              "product": "AR-FR4",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Sharp",
+              "product": "AR-FR5",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Sharp",
+              "product": "AR-FR6",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Data Security Kit",
+              "part": "a",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:sharp:ar-fr4:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:ar-fr4:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "ar-fr4",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sharp:ar-fr5:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:ar-fr5:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "ar-fr5",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sharp:ar-fr6:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:ar-fr6:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "ar-fr6",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:a:sharp:data_security_kit:-:*:*:*:*:*:*:*",
+        "short": "a:sharp:data_security_kit:-",
+        "part": "a",
+        "vendor": "sharp",
+        "product": "data_security_kit",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "input": "Canon imagePRESS C910/C810/C710/C660 2600 model1.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Canon",
+              "product": "imagePRESS C910",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Canon",
+              "product": "imagePRESS C810",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Canon",
+              "product": "imagePRESS C710",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Canon",
+              "product": "imagePRESS C660",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:canon:imagepress_c910:-:*:*:*:*:*:*:*",
+        "short": "h:canon:imagepress_c910:-",
+        "part": "h",
+        "vendor": "canon",
+        "product": "imagepress_c910",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:canon:imagepress_c810:-:*:*:*:*:*:*:*",
+        "short": "h:canon:imagepress_c810:-",
+        "part": "h",
+        "vendor": "canon",
+        "product": "imagepress_c810",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:canon:imagepress_c710:-:*:*:*:*:*:*:*",
+        "short": "h:canon:imagepress_c710:-",
+        "part": "h",
+        "vendor": "canon",
+        "product": "imagepress_c710",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:canon:imagepress_c660:-:*:*:*:*:*:*:*",
+        "short": "h:canon:imagepress_c660:-",
+        "part": "h",
+        "vendor": "canon",
+        "product": "imagepress_c660",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "input": "Voltage SecureMail Suite 2.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "SecureMail",
+              "part": "a",
+              "version": "2.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:securemail:2.0:*:*:*:*:*:*:*",
+        "short": "a:unknown:securemail:2.0",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "securemail",
+        "version": "2.0",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "input": "Symantec Brightmail™ Gateway 9.0.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Symantec",
+              "product": "Brightmail Gateway",
+              "part": "a",
+              "version": "9.0.1"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:symantec:brightmail_gateway:9.0.1:*:*:*:*:*:*:*",
+        "short": "a:symantec:brightmail_gateway:9.0.1",
+        "part": "a",
+        "vendor": "symantec",
+        "product": "brightmail_gateway",
+        "version": "9.0.1",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "input": "NXP J3A080 and J2A080 Secure Smart Card Controller Revision 3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "NXP",
+              "product": "J3A080",
+              "part": "h",
+              "version": "3"
+            },
+            {
+              "vendor": "NXP",
+              "product": "J2A080",
+              "part": "h",
+              "version": "3"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:nxp:j3a080:3:*:*:*:*:*:*:*",
+        "short": "h:nxp:j3a080:3",
+        "part": "h",
+        "vendor": "nxp",
+        "product": "j3a080",
+        "version": "3",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:nxp:j2a080:3:*:*:*:*:*:*:*",
+        "short": "h:nxp:j2a080:3",
+        "part": "h",
+        "vendor": "nxp",
+        "product": "j2a080",
+        "version": "3",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "input": "IBM DB2 Version 9.1 for z/OS Version 1 Release 10",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "IBM",
+              "product": "DB2",
+              "part": "a",
+              "version": "10"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:ibm:db2:10:*:*:*:*:*:*:*",
+        "short": "a:ibm:db2:10",
+        "part": "a",
+        "vendor": "ibm",
+        "product": "db2",
+        "version": "10",
+        "resolution": "cpe_exact+explicit"
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "input": "MICROTECH M7245 Revision 7, M7246 Revision 7, and M7248 Revision 4",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "MICROTECH M7245",
+              "part": "h",
+              "version": "7"
+            },
+            {
+              "vendor": null,
+              "product": "MICROTECH M7246",
+              "part": "h",
+              "version": "7"
+            },
+            {
+              "vendor": null,
+              "product": "MICROTECH M7248",
+              "part": "h",
+              "version": "4"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:microtech_m7245:7:*:*:*:*:*:*:*",
+        "short": "h:unknown:microtech_m7245:7",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "microtech_m7245",
+        "version": "7",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:h:unknown:microtech_m7246:7:*:*:*:*:*:*:*",
+        "short": "h:unknown:microtech_m7246:7",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "microtech_m7246",
+        "version": "7",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:h:unknown:microtech_m7248:4:*:*:*:*:*:*:*",
+        "short": "h:unknown:microtech_m7248:4",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "microtech_m7248",
+        "version": "4",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "input": "Samsung SCX-8030 SCX-8040 SCX-8038 SCX-8048 CLX-9250 CLX-9350 CLX-9258 CLX-9358 MultiFunctionPrinter",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Samsung",
+              "product": "SCX-8030",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "SCX-8040",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "SCX-8038",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "SCX-8048",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "CLX-9250",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "CLX-9350",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "CLX-9258",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "CLX-9358",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:samsung:scx-8030:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:scx-8030:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "scx-8030",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:scx-8040:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:scx-8040:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "scx-8040",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:scx-8038:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:scx-8038:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "scx-8038",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:scx-8048:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:scx-8048:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "scx-8048",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:clx-9250:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:clx-9250:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "clx-9250",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:clx-9350:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:clx-9350:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "clx-9350",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:clx-9258:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:clx-9258:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "clx-9258",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:clx-9358:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:clx-9358:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "clx-9358",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "input": "Xerox D136 Copier/Printer Controller+PS ROM Ver. 1.200.15",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Xerox",
+              "product": "D136 Copier/Printer",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Controller",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "PS ROM",
+              "part": "o",
+              "versions": [
+                "1.200.15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:xerox:d136_copier_printer:-:*:*:*:*:*:*:*",
+        "short": "h:xerox:d136_copier_printer:-",
+        "part": "h",
+        "vendor": "xerox",
+        "product": "d136_copier_printer",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:xerox:controller:-:*:*:*:*:*:*:*",
+        "short": "h:xerox:controller:-",
+        "part": "h",
+        "vendor": "xerox",
+        "product": "controller",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:xerox:ps_rom:1.200.15:*:*:*:*:*:*:*",
+        "short": "o:xerox:ps_rom:1.200.15",
+        "part": "o",
+        "vendor": "xerox",
+        "product": "ps_rom",
+        "version": "1.200.15",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "input": "Nokia 7705 SAR Series with SAR OS 21.10R5",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Nokia",
+              "product": "7705 SAR",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "SAR OS",
+              "part": "o",
+              "versions": [
+                "21.10R5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:nokia:7705_sar:-:*:*:*:*:*:*:*",
+        "short": "h:nokia:7705_sar:-",
+        "part": "h",
+        "vendor": "nokia",
+        "product": "7705_sar",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:nokia:sar_os:21.10r5:*:*:*:*:*:*:*",
+        "short": "o:nokia:sar_os:21.10r5",
+        "part": "o",
+        "vendor": "nokia",
+        "product": "sar_os",
+        "version": "21.10r5",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "input": "Samsung SDS EMM v1.5.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Samsung SDS",
+              "product": "EMM",
+              "part": "a",
+              "version": "1.5.1"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:samsung:emm:1.5.1:*:*:*:*:*:*:*",
+        "short": "a:samsung:emm:1.5.1",
+        "part": "a",
+        "vendor": "samsung",
+        "product": "emm",
+        "version": "1.5.1",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "input": "Astaro Security Gateway (ASG) Version 6.300",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Astaro",
+              "product": "Security Gateway",
+              "part": "o",
+              "version": "6.300"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:astaro:security_gateway:6.300:*:*:*:*:*:*:*",
+        "short": "o:astaro:security_gateway:6.300",
+        "part": "o",
+        "vendor": "astaro",
+        "product": "security_gateway",
+        "version": "6.300",
+        "resolution": "cpe_exact+explicit"
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "input": "MX-M6050 / M5050 / M4050 / M3550 / M3050 / M2630 HDD standard model with MX-FR56U and MX-FX15; and MX-M6050 / M5050 / M4050 / M3550 / M3050 / M2630 HDD option model with MX-FR56U, MX-HD16 and MX-FX150220zc00",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "MX-M6050",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "MX-M5050",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "MX-M4050",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "MX-M3550",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "MX-M3050",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "MX-M2630",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "MX-FR56U",
+              "part": "o",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "MX-FX15",
+              "part": "o",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:sharp:mx-m6050:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:mx-m6050:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "mx-m6050",
+        "version": "-",
+        "resolution": "cpe_exact"
+      },
+      {
+        "cpe": "cpe:2.3:h:sharp:mx-m5050:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:mx-m5050:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "mx-m5050",
+        "version": "-",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sharp:mx-m4050:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:mx-m4050:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "mx-m4050",
+        "version": "-",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sharp:mx-m3550:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:mx-m3550:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "mx-m3550",
+        "version": "-",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sharp:mx-m3050:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:mx-m3050:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "mx-m3050",
+        "version": "-",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sharp:mx-m2630:-:*:*:*:*:*:*:*",
+        "short": "h:sharp:mx-m2630:-",
+        "part": "h",
+        "vendor": "sharp",
+        "product": "mx-m2630",
+        "version": "-",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:sharp:mx-fr56u:-:*:*:*:*:*:*:*",
+        "short": "o:sharp:mx-fr56u:-",
+        "part": "o",
+        "vendor": "sharp",
+        "product": "mx-fr56u",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:sharp:mx-fx15:-:*:*:*:*:*:*:*",
+        "short": "o:sharp:mx-fx15:-",
+        "part": "o",
+        "vendor": "sharp",
+        "product": "mx-fx15",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "input": "SSD Drives, Firmware Versions: SCPU13.0/ECPU13.0/SCQU15.0/ECQU15.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "SCPU13.0",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "ECPU13.0",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "SCQU15.0",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "ECQU15.0",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:scpu13.0:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:scpu13.0:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "scpu13.0",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:h:unknown:ecpu13.0:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:ecpu13.0:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "ecpu13.0",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:h:unknown:scqu15.0:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:scqu15.0:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "scqu15.0",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:h:unknown:ecqu15.0:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:ecqu15.0:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "ecqu15.0",
+        "version": "-",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "input": "SOMA-ck022 Travel Document, Version 1.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "SOMA-ck022",
+              "part": "a",
+              "version": "1.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:soma-ck022:1.0:*:*:*:*:*:*:*",
+        "short": "a:unknown:soma-ck022:1.0",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "soma-ck022",
+        "version": "1.0",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "input": "z/VM Version 6 Release 3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "z/VM",
+              "part": "a",
+              "version": "6 Release 3"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:ibm:z_vm:6_release_3:*:*:*:*:*:*:*",
+        "short": "a:ibm:z_vm:6_release_3",
+        "part": "a",
+        "vendor": "ibm",
+        "product": "z_vm",
+        "version": "6_release_3",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "input": "ZXR10 3900 Series Switches Running the ZXROS Operating System",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "ZXR10 3900",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "ZXROS",
+              "part": "o",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:zte:zxr10_3900:-:*:*:*:*:*:*:*",
+        "short": "h:zte:zxr10_3900:-",
+        "part": "h",
+        "vendor": "zte",
+        "product": "zxr10_3900",
+        "version": "-",
+        "resolution": "cpe_prefix(zxr10)"
+      },
+      {
+        "cpe": "cpe:2.3:o:zte:zxros:-:*:*:*:*:*:*:*",
+        "short": "o:zte:zxros:-",
+        "part": "o",
+        "vendor": "zte",
+        "product": "zxros",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "input": "Secure Microcontrollers ST23ZR08A/ST23ZR04A/ST23ZR02A, ST23ZC08A/ST23ZC04A/ST23ZC02A",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "STMicroelectronics",
+              "product": "ST23ZR08A",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "STMicroelectronics",
+              "product": "ST23ZR04A",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "STMicroelectronics",
+              "product": "ST23ZR02A",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "STMicroelectronics",
+              "product": "ST23ZC08A",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "STMicroelectronics",
+              "product": "ST23ZC04A",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "STMicroelectronics",
+              "product": "ST23ZC02A",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st23zr08a:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st23zr08a:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st23zr08a",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st23zr04a:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st23zr04a:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st23zr04a",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st23zr02a:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st23zr02a:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st23zr02a",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st23zc08a:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st23zc08a:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st23zc08a",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st23zc04a:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st23zc04a:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st23zc04a",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st23zc02a:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st23zc02a:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st23zc02a",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "input": "FUJIFILM Apeos C3061 / C2561 / C2061 / C3061 GK / C2561 GK / C2061 GK models with Copy, Print, Fax, Scan and StorageController ROM Ver. 1.0.4A, Fax ROM Ver. 3.0.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C3061",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C2561",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C2061",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C3061 GK",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C2561 GK",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C2061 GK",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Storage Controller ROM",
+              "part": "o",
+              "versions": [
+                "1.0.4A"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Fax ROM",
+              "part": "o",
+              "versions": [
+                "3.0.0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c3061:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c3061:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c3061",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c2561:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c2561:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c2561",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c2061:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c2061:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c2061",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c3061_gk:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c3061_gk:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c3061_gk",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c2561_gk:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c2561_gk:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c2561_gk",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c2061_gk:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c2061_gk:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c2061_gk",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:fujifilm:storage_controller_rom:1.0.4a:*:*:*:*:*:*:*",
+        "short": "o:fujifilm:storage_controller_rom:1.0.4a",
+        "part": "o",
+        "vendor": "fujifilm",
+        "product": "storage_controller_rom",
+        "version": "1.0.4a",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:fujifilm:fax_rom:3.0.0:*:*:*:*:*:*:*",
+        "short": "o:fujifilm:fax_rom:3.0.0",
+        "part": "o",
+        "vendor": "fujifilm",
+        "product": "fax_rom",
+        "version": "3.0.0",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "input": "IBM RACF for z/OS Version 2 Release 4",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "IBM",
+              "product": "RACF for z/OS",
+              "part": "a",
+              "version": "2 Release 4"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:ibm:racf_for_z_os:2_release_4:*:*:*:*:*:*:*",
+        "short": "a:ibm:racf_for_z_os:2_release_4",
+        "part": "a",
+        "vendor": "ibm",
+        "product": "racf_for_z_os",
+        "version": "2_release_4",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "input": "Sindoh MF2000, MF3000, MF4000, N610, N410 Series",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Sindoh",
+              "product": "MF2000",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Sindoh",
+              "product": "MF3000",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Sindoh",
+              "product": "MF4000",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Sindoh",
+              "product": "N610",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Sindoh",
+              "product": "N410",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:sindoh:mf2000:-:*:*:*:*:*:*:*",
+        "short": "h:sindoh:mf2000:-",
+        "part": "h",
+        "vendor": "sindoh",
+        "product": "mf2000",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sindoh:mf3000:-:*:*:*:*:*:*:*",
+        "short": "h:sindoh:mf3000:-",
+        "part": "h",
+        "vendor": "sindoh",
+        "product": "mf3000",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sindoh:mf4000:-:*:*:*:*:*:*:*",
+        "short": "h:sindoh:mf4000:-",
+        "part": "h",
+        "vendor": "sindoh",
+        "product": "mf4000",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sindoh:n610:-:*:*:*:*:*:*:*",
+        "short": "h:sindoh:n610:-",
+        "part": "h",
+        "vendor": "sindoh",
+        "product": "n610",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:sindoh:n410:-:*:*:*:*:*:*:*",
+        "short": "h:sindoh:n410:-",
+        "part": "h",
+        "vendor": "sindoh",
+        "product": "n410",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "input": "dragonFly version 3.2 sur composantSM33F1ME",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "dragonFly",
+              "part": "o",
+              "version": "3.2"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "componentSM33F1ME",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:linuxfoundation:dragonfly:3.2:*:*:*:*:*:*:*",
+        "short": "o:linuxfoundation:dragonfly:3.2",
+        "part": "o",
+        "vendor": "linuxfoundation",
+        "product": "dragonfly",
+        "version": "3.2",
+        "resolution": "cpe_exact"
+      },
+      {
+        "cpe": "cpe:2.3:h:linuxfoundation:componentsm33f1me:-:*:*:*:*:*:*:*",
+        "short": "h:linuxfoundation:componentsm33f1me:-",
+        "part": "h",
+        "vendor": "linuxfoundation",
+        "product": "componentsm33f1me",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "input": "MaskTech ePP Applet on Secora ID S v1.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "MaskTech",
+              "product": "ePP Applet",
+              "part": "a",
+              "version": "1.1"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Secora ID S",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:masktech:epp_applet:1.1:*:*:*:*:*:*:*",
+        "short": "a:masktech:epp_applet:1.1",
+        "part": "a",
+        "vendor": "masktech",
+        "product": "epp_applet",
+        "version": "1.1",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:masktech:secora_id_s:-:*:*:*:*:*:*:*",
+        "short": "h:masktech:secora_id_s:-",
+        "part": "h",
+        "vendor": "masktech",
+        "product": "secora_id_s",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "input": "NXP JCOP 4.5 P71",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "NXP",
+              "product": "JCOP",
+              "part": "a",
+              "version": "4.5"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:nxp:jcop:4.5:*:*:*:*:*:*:*",
+        "short": "a:nxp:jcop:4.5",
+        "part": "a",
+        "vendor": "nxp",
+        "product": "jcop",
+        "version": "4.5",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "input": "ATMEL AT90SC6464C Integrated circuit (reference AT568A9 rev. F)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "ATMEL",
+              "product": "AT90SC6464C",
+              "part": "h",
+              "version": "F"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:atmel:at90sc6464c:f:*:*:*:*:*:*:*",
+        "short": "h:atmel:at90sc6464c:f",
+        "part": "h",
+        "vendor": "atmel",
+        "product": "at90sc6464c",
+        "version": "f",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "input": "Fortress Mesh Point ES520, ES820",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Fortress Mesh Point ES520",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "Fortress Mesh Point ES820",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:pragmasys:fortress_mesh_point_es520:-:*:*:*:*:*:*:*",
+        "short": "h:pragmasys:fortress_mesh_point_es520:-",
+        "part": "h",
+        "vendor": "pragmasys",
+        "product": "fortress_mesh_point_es520",
+        "version": "-",
+        "resolution": "cpe_prefix(fortress)"
+      },
+      {
+        "cpe": "cpe:2.3:h:pragmasys:fortress_mesh_point_es820:-:*:*:*:*:*:*:*",
+        "short": "h:pragmasys:fortress_mesh_point_es820:-",
+        "part": "h",
+        "vendor": "pragmasys",
+        "product": "fortress_mesh_point_es820",
+        "version": "-",
+        "resolution": "cpe_prefix(fortress)"
+      }
+    ]
+  },
+  {
+    "index": 41,
+    "input": "Renesas HD65256D smartcard integrated circuit V01",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Renesas",
+              "product": "HD65256D",
+              "part": "h",
+              "version": "V01"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:renesas:hd65256d:01:*:*:*:*:*:*:*",
+        "short": "h:renesas:hd65256d:01",
+        "part": "h",
+        "vendor": "renesas",
+        "product": "hd65256d",
+        "version": "01",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "input": "Ubuntu LTS 16.04.4 with KVM and QEMU 2.5",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Ubuntu",
+              "part": "o",
+              "version": "16.04.4"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "KVM",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "QEMU",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:cononical:ubuntu:16.04.4:*:*:*:*:*:*:*",
+        "short": "o:cononical:ubuntu:16.04.4",
+        "part": "o",
+        "vendor": "cononical",
+        "product": "ubuntu",
+        "version": "16.04.4",
+        "resolution": "cpe_exact"
+      },
+      {
+        "cpe": "cpe:2.3:h:cononical:kvm:-:*:*:*:*:*:*:*",
+        "short": "h:cononical:kvm:-",
+        "part": "h",
+        "vendor": "cononical",
+        "product": "kvm",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:h:qemu:qemu:-:*:*:*:*:*:*:*",
+        "short": "h:qemu:qemu:-",
+        "part": "h",
+        "vendor": "qemu",
+        "product": "qemu",
+        "version": "-",
+        "resolution": "cpe_exact"
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "input": "McAfee Endpoint Security 10.1.0 with ePolicy Orchestrator 5.3.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "McAfee",
+              "product": "Endpoint Security",
+              "part": "a",
+              "version": "10.1.0"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "ePolicy Orchestrator",
+              "part": "a",
+              "version": "5.3.1"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:mcafee:endpoint_security:10.1.0:*:*:*:*:*:*:*",
+        "short": "a:mcafee:endpoint_security:10.1.0",
+        "part": "a",
+        "vendor": "mcafee",
+        "product": "endpoint_security",
+        "version": "10.1.0",
+        "resolution": "cpe_exact+explicit"
+      },
+      {
+        "cpe": "cpe:2.3:a:mcafee:epolicy_orchestrator:5.3.1:*:*:*:*:*:*:*",
+        "short": "a:mcafee:epolicy_orchestrator:5.3.1",
+        "part": "a",
+        "vendor": "mcafee",
+        "product": "epolicy_orchestrator",
+        "version": "5.3.1",
+        "resolution": "cpe_exact"
+      }
+    ]
+  },
+  {
+    "index": 44,
+    "input": "Renesas Cryptographic Library v5126 on Renesas RS47X security integrated circuit Version 01",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Renesas",
+              "product": "Cryptographic Library",
+              "part": "a",
+              "version": "5126"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": "Renesas",
+              "product": "RS47X",
+              "part": "h",
+              "versions": [
+                "01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:renesas:cryptographic_library:5126:*:*:*:*:*:*:*",
+        "short": "a:renesas:cryptographic_library:5126",
+        "part": "a",
+        "vendor": "renesas",
+        "product": "cryptographic_library",
+        "version": "5126",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:renesas:rs47x:01:*:*:*:*:*:*:*",
+        "short": "h:renesas:rs47x:01",
+        "part": "h",
+        "vendor": "renesas",
+        "product": "rs47x",
+        "version": "01",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 45,
+    "input": "Google H1D3 Secure Microcontroller with Crypto Library v1.5.2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Google",
+              "product": "H1D3",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Crypto Library",
+              "part": "a",
+              "versions": [
+                "1.5.2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:google:h1d3:-:*:*:*:*:*:*:*",
+        "short": "h:google:h1d3:-",
+        "part": "h",
+        "vendor": "google",
+        "product": "h1d3",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:a:google:crypto_library:1.5.2:*:*:*:*:*:*:*",
+        "short": "a:google:crypto_library:1.5.2",
+        "part": "a",
+        "vendor": "google",
+        "product": "crypto_library",
+        "version": "1.5.2",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 46,
+    "input": "Cisco Wide Area Application Services Version 4.0, Wide Area Application Engine (WAE) 512, 612, 674, 7341, 7371 and WAE Network Module [NME-WAE] NME-WAE-502 and NME-WAE-522",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Cisco",
+              "product": "Wide Area Application Services",
+              "part": "a",
+              "version": "4.0"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Wide Area Application Engine",
+              "part": "h",
+              "version": "512"
+            },
+            {
+              "vendor": null,
+              "product": "Wide Area Application Engine",
+              "part": "h",
+              "version": "612"
+            },
+            {
+              "vendor": null,
+              "product": "Wide Area Application Engine",
+              "part": "h",
+              "version": "674"
+            },
+            {
+              "vendor": null,
+              "product": "Wide Area Application Engine",
+              "part": "h",
+              "version": "7341"
+            },
+            {
+              "vendor": null,
+              "product": "Wide Area Application Engine",
+              "part": "h",
+              "version": "7371"
+            },
+            {
+              "vendor": null,
+              "product": "[NME-WAE] NME-WAE-502",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "[NME-WAE] NME-WAE-522",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:cisco:wide_area_application_services:4.0:*:*:*:*:*:*:*",
+        "short": "a:cisco:wide_area_application_services:4.0",
+        "part": "a",
+        "vendor": "cisco",
+        "product": "wide_area_application_services",
+        "version": "4.0",
+        "resolution": "cpe_exact+explicit"
+      },
+      {
+        "cpe": "cpe:2.3:h:cisco:wide_area_application_engine:512:*:*:*:*:*:*:*",
+        "short": "h:cisco:wide_area_application_engine:512",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "wide_area_application_engine",
+        "version": "512",
+        "resolution": "cpe_exact"
+      },
+      {
+        "cpe": "cpe:2.3:h:cisco:wide_area_application_engine:612:*:*:*:*:*:*:*",
+        "short": "h:cisco:wide_area_application_engine:612",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "wide_area_application_engine",
+        "version": "612",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:cisco:wide_area_application_engine:674:*:*:*:*:*:*:*",
+        "short": "h:cisco:wide_area_application_engine:674",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "wide_area_application_engine",
+        "version": "674",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:cisco:wide_area_application_engine:7341:*:*:*:*:*:*:*",
+        "short": "h:cisco:wide_area_application_engine:7341",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "wide_area_application_engine",
+        "version": "7341",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:cisco:wide_area_application_engine:7371:*:*:*:*:*:*:*",
+        "short": "h:cisco:wide_area_application_engine:7371",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "wide_area_application_engine",
+        "version": "7371",
+        "resolution": "cpe_exact+clause_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:cisco:nme-wae_nme-wae-502:-:*:*:*:*:*:*:*",
+        "short": "h:cisco:nme-wae_nme-wae-502:-",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "nme-wae_nme-wae-502",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:h:cisco:nme-wae_nme-wae-522:-:*:*:*:*:*:*:*",
+        "short": "h:cisco:nme-wae_nme-wae-522:-",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "nme-wae_nme-wae-522",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 47,
+    "input": "Connect:Direct® with Secure+ Option v3.7 running on UNIX and v4.2 on Windows",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Connect:Direct® with Secure+",
+              "part": "a",
+              "version": "3.7"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "UNIX",
+              "part": "o",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:connectdirect_with_secure+:3.7:*:*:*:*:*:*:*",
+        "short": "a:unknown:connectdirect_with_secure+:3.7",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "connectdirect_with_secure+",
+        "version": "3.7",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:o:opengroup:unix:-:*:*:*:*:*:*:*",
+        "short": "o:opengroup:unix:-",
+        "part": "o",
+        "vendor": "opengroup",
+        "product": "unix",
+        "version": "-",
+        "resolution": "cpe_exact"
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "input": "Primus HSM FW 3.1.0 Series E, Series E2, Series X, Series X2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Primus HSM",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Firmware",
+              "part": "o",
+              "versions": [
+                "3.1.0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:primus_hsm:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:primus_hsm:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "primus_hsm",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:o:unknown:firmware:3.1.0:*:*:*:*:*:*:*",
+        "short": "o:unknown:firmware:3.1.0",
+        "part": "o",
+        "vendor": "unknown",
+        "product": "firmware",
+        "version": "3.1.0",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 49,
+    "input": "Data Security Kit(D) Software V1.00J",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Data Security Kit",
+              "part": "a",
+              "version": "1.00J"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:data_security_kit:1.00j:*:*:*:*:*:*:*",
+        "short": "a:unknown:data_security_kit:1.00j",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "data_security_kit",
+        "version": "1.00j",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 50,
+    "input": "Trusted Platform Modules ST33KTPM2XSPI & ST33KTPM2X (TPM Firmware 9.257) ( ANSSI-CC-2024/04)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "ST33KTPM2XSPI",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": null,
+              "product": "ST33KTPM2X",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "TPM Firmware",
+              "part": "o",
+              "versions": [
+                "9.257"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st33ktpm2xspi:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st33ktpm2xspi:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st33ktpm2xspi",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st33ktpm2x:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st33ktpm2x:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st33ktpm2x",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:stmicroelectronics:tpm_firmware:9.257:*:*:*:*:*:*:*",
+        "short": "o:stmicroelectronics:tpm_firmware:9.257",
+        "part": "o",
+        "vendor": "stmicroelectronics",
+        "product": "tpm_firmware",
+        "version": "9.257",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 51,
+    "input": "MIFARE DESFire EV3 on ST31R480 A01(version 1.0.3) (ANSSI-CC-2025/31)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "MIFARE DESFire EV3",
+              "part": "h",
+              "version": "1.0.3"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:nxp:mifare_desfire_ev3:1.0.3:*:*:*:*:*:*:*",
+        "short": "h:nxp:mifare_desfire_ev3:1.0.3",
+        "part": "h",
+        "vendor": "nxp",
+        "product": "mifare_desfire_ev3",
+        "version": "1.0.3",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 52,
+    "input": "NXP JCOP 5.2 on SN100.C58 Secure Element",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "NXP",
+              "product": "JCOP",
+              "part": "o",
+              "version": "5.2"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "SN100.C58",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:nxp:jcop:5.2:*:*:*:*:*:*:*",
+        "short": "o:nxp:jcop:5.2",
+        "part": "o",
+        "vendor": "nxp",
+        "product": "jcop",
+        "version": "5.2",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:nxp:sn100.c58:-:*:*:*:*:*:*:*",
+        "short": "h:nxp:sn100.c58:-",
+        "part": "h",
+        "vendor": "nxp",
+        "product": "sn100.c58",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 53,
+    "input": "EMC® Ionix™ for IT Operations Intelligence (SMARTS®) - SAM 8.1.1, IP 8.1.1, NPM 3.1, SIA 2.3.1.1, EISM 3.0, SAM Adapters 1.3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "EMC",
+              "product": "Ionix™ for IT Operations Intelligence (SMARTS®)",
+              "part": "a",
+              "version": "8.1.1"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "IP",
+              "part": "a",
+              "version": "8.1.1"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "NPM",
+              "part": "a",
+              "version": "3.1"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "SIA",
+              "part": "a",
+              "version": "2.3.1.1"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "EISM",
+              "part": "a",
+              "version": "3.0"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "SAM Adapters",
+              "part": "a",
+              "version": "1.3"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:emc:ionix_for_it_operations_intelligence_smarts:8.1.1:*:*:*:*:*:*:*",
+        "short": "a:emc:ionix_for_it_operations_intelligence_smarts:8.1.1",
+        "part": "a",
+        "vendor": "emc",
+        "product": "ionix_for_it_operations_intelligence_smarts",
+        "version": "8.1.1",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:ip:8.1.1:*:*:*:*:*:*:*",
+        "short": "a:unknown:ip:8.1.1",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "ip",
+        "version": "8.1.1",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:npmjs:npm:3.1:*:*:*:*:*:*:*",
+        "short": "a:npmjs:npm:3.1",
+        "part": "a",
+        "vendor": "npmjs",
+        "product": "npm",
+        "version": "3.1",
+        "resolution": "cpe_prefix(npm)"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:sia:2.3.1.1:*:*:*:*:*:*:*",
+        "short": "a:unknown:sia:2.3.1.1",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "sia",
+        "version": "2.3.1.1",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:eism:3.0:*:*:*:*:*:*:*",
+        "short": "a:unknown:eism:3.0",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "eism",
+        "version": "3.0",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:sam_adapters:1.3:*:*:*:*:*:*:*",
+        "short": "a:unknown:sam_adapters:1.3",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "sam_adapters",
+        "version": "1.3",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 54,
+    "input": "FUJIFILM Apeos C8180 / C7580 / C6580 models with Copy, Print, Fax, Scan and Overwrite StorageController ROM Ver. 1.0.20, Fax ROM Ver. 2.2.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C8180",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C7580",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "FUJIFILM",
+              "product": "Apeos C6580",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Storage Controller ROM",
+              "part": "o",
+              "versions": [
+                "1.0.20"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Fax ROM",
+              "part": "o",
+              "versions": [
+                "2.2.1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c8180:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c8180:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c8180",
+        "version": "-",
+        "resolution": "cpe_exact+explicit"
+      },
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c7580:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c7580:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c7580",
+        "version": "-",
+        "resolution": "cpe_exact+explicit"
+      },
+      {
+        "cpe": "cpe:2.3:h:fujifilm:apeos_c6580:-:*:*:*:*:*:*:*",
+        "short": "h:fujifilm:apeos_c6580:-",
+        "part": "h",
+        "vendor": "fujifilm",
+        "product": "apeos_c6580",
+        "version": "-",
+        "resolution": "cpe_exact+explicit"
+      },
+      {
+        "cpe": "cpe:2.3:o:fujifilm:storage_controller_rom:1.0.20:*:*:*:*:*:*:*",
+        "short": "o:fujifilm:storage_controller_rom:1.0.20",
+        "part": "o",
+        "vendor": "fujifilm",
+        "product": "storage_controller_rom",
+        "version": "1.0.20",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:fujifilm:fax_rom:2.2.1:*:*:*:*:*:*:*",
+        "short": "o:fujifilm:fax_rom:2.2.1",
+        "part": "o",
+        "vendor": "fujifilm",
+        "product": "fax_rom",
+        "version": "2.2.1",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 55,
+    "input": "Trellix Security Enterprise Security Manager v11.6.12",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Trellix",
+              "product": "Security Enterprise Security Manager",
+              "part": "a",
+              "version": "11.6.12"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:trellix:security_enterprise_security_manager:11.6.12:*:*:*:*:*:*:*",
+        "short": "a:trellix:security_enterprise_security_manager:11.6.12",
+        "part": "a",
+        "vendor": "trellix",
+        "product": "security_enterprise_security_manager",
+        "version": "11.6.12",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 56,
+    "input": "Thinklogical TLX48 Matrix Switch",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Thinklogical",
+              "product": "TLX48",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:thinklogical:tlx48:-:*:*:*:*:*:*:*",
+        "short": "h:thinklogical:tlx48:-",
+        "part": "h",
+        "vendor": "thinklogical",
+        "product": "tlx48",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 57,
+    "input": "KONA102J1 ePassport EAC, versión 1.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "KONA102J1",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "ePassport",
+              "part": "a",
+              "versions": [
+                "1.1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:kona102j1:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:kona102j1:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "kona102j1",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:epassport:1.1:*:*:*:*:*:*:*",
+        "short": "a:unknown:epassport:1.1",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "epassport",
+        "version": "1.1",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 58,
+    "input": "DERMALOG Fingerprint PAD Kit ZF1/F1 bestehend aus ZF1, Part-No. 9014-0005-02; F1, Part-No. 9024-0002-01; DermalogBPZF1Plugin, V 1.2.5.1817; DermalogFakeFingerDetectionZF1Plugin, V 1.3.1.1817; DermalogAuditLogger, V 1.0.1.1803",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "DERMALOG",
+              "product": "Fingerprint PAD Kit ZF1",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "DERMALOG",
+              "product": "Fingerprint PAD Kit F1",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "DermalogBPZF1Plugin",
+              "part": "a",
+              "versions": [
+                "1.2.5.1817"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "DermalogFakeFingerDetectionZF1Plugin",
+              "part": "a",
+              "versions": [
+                "1.3.1.1817"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "DermalogAuditLogger",
+              "part": "a",
+              "versions": [
+                "1.0.1.1803"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:dermalog:fingerprint_pad_kit_zf1:-:*:*:*:*:*:*:*",
+        "short": "h:dermalog:fingerprint_pad_kit_zf1:-",
+        "part": "h",
+        "vendor": "dermalog",
+        "product": "fingerprint_pad_kit_zf1",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:dermalog:fingerprint_pad_kit_f1:-:*:*:*:*:*:*:*",
+        "short": "h:dermalog:fingerprint_pad_kit_f1:-",
+        "part": "h",
+        "vendor": "dermalog",
+        "product": "fingerprint_pad_kit_f1",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:a:dermalog:dermalogbpzf1plugin:1.2.5.1817:*:*:*:*:*:*:*",
+        "short": "a:dermalog:dermalogbpzf1plugin:1.2.5.1817",
+        "part": "a",
+        "vendor": "dermalog",
+        "product": "dermalogbpzf1plugin",
+        "version": "1.2.5.1817",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:a:dermalog:dermalogfakefingerdetectionzf1plugin:1.3.1.1817:*:*:*:*:*:*:*",
+        "short": "a:dermalog:dermalogfakefingerdetectionzf1plugin:1.3.1.1817",
+        "part": "a",
+        "vendor": "dermalog",
+        "product": "dermalogfakefingerdetectionzf1plugin",
+        "version": "1.3.1.1817",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:a:dermalog:dermalogauditlogger:1.0.1.1803:*:*:*:*:*:*:*",
+        "short": "a:dermalog:dermalogauditlogger:1.0.1.1803",
+        "part": "a",
+        "vendor": "dermalog",
+        "product": "dermalogauditlogger",
+        "version": "1.0.1.1803",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 59,
+    "input": "Microsoft Windows 10 (Creators Update)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Microsoft",
+              "product": "Windows 10",
+              "part": "o",
+              "version": "(Creators Update)"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:microsoft:windows:(creators_update):*:*:*:*:*:*:*",
+        "short": "o:microsoft:windows:(creators_update)",
+        "part": "o",
+        "vendor": "microsoft",
+        "product": "windows",
+        "version": "(creators_update)",
+        "resolution": "cpe_exact+explicit"
+      }
+    ]
+  },
+  {
+    "index": 60,
+    "input": "EMC® ViPR® Controller v2.1.0.3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "EMC",
+              "product": "ViPR Controller",
+              "part": "a",
+              "version": "2.1.0.3"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:emc:vipr_controller:2.1.0.3:*:*:*:*:*:*:*",
+        "short": "a:emc:vipr_controller:2.1.0.3",
+        "part": "a",
+        "vendor": "emc",
+        "product": "vipr_controller",
+        "version": "2.1.0.3",
+        "resolution": "cpe_exact+explicit"
+      }
+    ]
+  },
+  {
+    "index": 61,
+    "input": "SDoT Security Gateway, Version 6.2i",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "SDoT Security Gateway",
+              "part": "a",
+              "version": "6.2i"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:sdot_security_gateway:6.2i:*:*:*:*:*:*:*",
+        "short": "a:unknown:sdot_security_gateway:6.2i",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "sdot_security_gateway",
+        "version": "6.2i",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 62,
+    "input": "Forescout v8.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Forescout",
+              "product": "v8.1",
+              "part": "a",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:forescout:v8.1:-:*:*:*:*:*:*:*",
+        "short": "a:forescout:v8.1:-",
+        "part": "a",
+        "vendor": "forescout",
+        "product": "v8.1",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 63,
+    "input": "Samsung Smart TV Security Solution V1.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Samsung",
+              "product": "Smart TV Security Solution",
+              "part": "a",
+              "version": "V1.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:samsung:smart_tv_security_solution:1.0:*:*:*:*:*:*:*",
+        "short": "a:samsung:smart_tv_security_solution:1.0",
+        "part": "a",
+        "vendor": "samsung",
+        "product": "smart_tv_security_solution",
+        "version": "1.0",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 64,
+    "input": "SolarWinds® Log and Event Manager v5.70",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "SolarWinds",
+              "product": "Log and Event Manager",
+              "part": "a",
+              "version": "5.70"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:solarwinds:log_and_event_manager:5.70:*:*:*:*:*:*:*",
+        "short": "a:solarwinds:log_and_event_manager:5.70",
+        "part": "a",
+        "vendor": "solarwinds",
+        "product": "log_and_event_manager",
+        "version": "5.70",
+        "resolution": "cpe_exact+explicit"
+      }
+    ]
+  },
+  {
+    "index": 65,
+    "input": "Cisco 5915 Embedded Services Router",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Cisco",
+              "product": "5915 Embedded Services Router",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:cisco:5915_embedded_services_router:-:*:*:*:*:*:*:*",
+        "short": "h:cisco:5915_embedded_services_router:-",
+        "part": "h",
+        "vendor": "cisco",
+        "product": "5915_embedded_services_router",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 66,
+    "input": "Cortex M35P r1p1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Cortex M35P",
+              "part": "h",
+              "version": "r1p1"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:paloaltonetworks:cortex_m35p:r1p1:*:*:*:*:*:*:*",
+        "short": "h:paloaltonetworks:cortex_m35p:r1p1",
+        "part": "h",
+        "vendor": "paloaltonetworks",
+        "product": "cortex_m35p",
+        "version": "r1p1",
+        "resolution": "cpe_prefix(cortex)"
+      }
+    ]
+  },
+  {
+    "index": 67,
+    "input": "T6ND1 Integrated Circuit with Crypto Library v6.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "T6ND1",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Crypto Library",
+              "part": "a",
+              "versions": [
+                "6.0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:t6nd1:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:t6nd1:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "t6nd1",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:crypto_library:6.0:*:*:*:*:*:*:*",
+        "short": "a:unknown:crypto_library:6.0",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "crypto_library",
+        "version": "6.0",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 68,
+    "input": "Shenzhen Goodix GEOP01 on GSEA01 Security Chip version 1.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Shenzhen Goodix",
+              "product": "GEOP01",
+              "part": "h",
+              "version": "1.0"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "GSEA01",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:shenzhen_goodix:geop01:1.0:*:*:*:*:*:*:*",
+        "short": "h:shenzhen_goodix:geop01:1.0",
+        "part": "h",
+        "vendor": "shenzhen_goodix",
+        "product": "geop01",
+        "version": "1.0",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:shenzhen_goodix:gsea01:-:*:*:*:*:*:*:*",
+        "short": "h:shenzhen_goodix:gsea01:-",
+        "part": "h",
+        "vendor": "shenzhen_goodix",
+        "product": "gsea01",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 69,
+    "input": "Samsung Multifunction MultiXpress X4220, X4250, X4300, X401, K4250, K4300, K4350, K401 Series",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Samsung",
+              "product": "MultiXpress X4220",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "MultiXpress X4250",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "MultiXPress X4300",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "MultiXPress X401",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "MultiXPress K4250",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "MultiXPress K4300",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "MultiXPress K4350",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Samsung",
+              "product": "MultiXPress K401",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_x4220:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_x4220:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_x4220",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_x4250:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_x4250:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_x4250",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_x4300:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_x4300:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_x4300",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_x401:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_x401:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_x401",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_k4250:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_k4250:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_k4250",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_k4300:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_k4300:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_k4300",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_k4350:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_k4350:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_k4350",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:samsung:multixpress_k401:-:*:*:*:*:*:*:*",
+        "short": "h:samsung:multixpress_k401:-",
+        "part": "h",
+        "vendor": "samsung",
+        "product": "multixpress_k401",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 70,
+    "input": "Oracle Weblogic Server 12.1.3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Oracle",
+              "product": "WebLogic Server",
+              "part": "a",
+              "version": "12.1.3"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:oracle:weblogic_server:12.1.3:*:*:*:*:*:*:*",
+        "short": "a:oracle:weblogic_server:12.1.3",
+        "part": "a",
+        "vendor": "oracle",
+        "product": "weblogic_server",
+        "version": "12.1.3",
+        "resolution": "cpe_exact+explicit"
+      }
+    ]
+  },
+  {
+    "index": 71,
+    "input": "SLS 32TLC00xS(M) CIPURSE™4move v1.0.2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "SLS 32TLC00xS(M)",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "CIPURSE™4move",
+              "part": "o",
+              "versions": [
+                "1.0.2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:sls_32tlc00xsm:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:sls_32tlc00xsm:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "sls_32tlc00xsm",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:o:unknown:cipurse_4move:1.0.2:*:*:*:*:*:*:*",
+        "short": "o:unknown:cipurse_4move:1.0.2",
+        "part": "o",
+        "vendor": "unknown",
+        "product": "cipurse_4move",
+        "version": "1.0.2",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 72,
+    "input": "Strong Customer Authentication for Apple Pay on Vision Pro with M2 running visionOS 2.4(visionOS 2.4 (build 22O238)) (ANSSI-CC-2026/05)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Apple",
+              "product": "Vision Pro",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "visionOS",
+              "part": "o",
+              "versions": [
+                "2.4 (build 22O238)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:apple:vision_pro:-:*:*:*:*:*:*:*",
+        "short": "h:apple:vision_pro:-",
+        "part": "h",
+        "vendor": "apple",
+        "product": "vision_pro",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:apple:visionos:2.4_(build_22o238):*:*:*:*:*:*:*",
+        "short": "o:apple:visionos:2.4_(build_22o238)",
+        "part": "o",
+        "vendor": "apple",
+        "product": "visionos",
+        "version": "2.4_(build_22o238)",
+        "resolution": "cpe_exact+clause_vendor"
+      }
+    ]
+  },
+  {
+    "index": 73,
+    "input": "Versa Networks Versa Secure SD-WAN Versa Operating System (VOS) 22.1 running on CSG1500, CSG2500, CSG3500, CSG5000, Dell PowerEdge R7515, and Dell VEP4600, Versa Director 22.1, and Versa Analytics 22.1",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Versa Networks",
+              "product": "Versa Secure SD-WAN Versa Operating System",
+              "part": "o",
+              "version": "22.1"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "CSG1500",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "CSG2500",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "CSG3500",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "CSG5000",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Dell PowerEdge R7515",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Dell VEP4600",
+              "part": "h",
+              "versions": [
+                "-"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Versa Director",
+              "part": "a",
+              "versions": [
+                "22.1"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Versa Analytics",
+              "part": "a",
+              "versions": [
+                "22.1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:versa_networks:versa_secure_sd-wan_versa_operating_system:22.1:*:*:*:*:*:*:*",
+        "short": "o:versa_networks:versa_secure_sd-wan_versa_operating_system:22.1",
+        "part": "o",
+        "vendor": "versa_networks",
+        "product": "versa_secure_sd-wan_versa_operating_system",
+        "version": "22.1",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:versa_networks:csg1500:-:*:*:*:*:*:*:*",
+        "short": "h:versa_networks:csg1500:-",
+        "part": "h",
+        "vendor": "versa_networks",
+        "product": "csg1500",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:h:versa_networks:csg2500:-:*:*:*:*:*:*:*",
+        "short": "h:versa_networks:csg2500:-",
+        "part": "h",
+        "vendor": "versa_networks",
+        "product": "csg2500",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:h:versa_networks:csg3500:-:*:*:*:*:*:*:*",
+        "short": "h:versa_networks:csg3500:-",
+        "part": "h",
+        "vendor": "versa_networks",
+        "product": "csg3500",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:h:versa_networks:csg5000:-:*:*:*:*:*:*:*",
+        "short": "h:versa_networks:csg5000:-",
+        "part": "h",
+        "vendor": "versa_networks",
+        "product": "csg5000",
+        "version": "-",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:h:dell:dell_poweredge_r7515:-:*:*:*:*:*:*:*",
+        "short": "h:dell:dell_poweredge_r7515:-",
+        "part": "h",
+        "vendor": "dell",
+        "product": "dell_poweredge_r7515",
+        "version": "-",
+        "resolution": "cpe_prefix(dell)"
+      },
+      {
+        "cpe": "cpe:2.3:h:dell:dell_vep4600:-:*:*:*:*:*:*:*",
+        "short": "h:dell:dell_vep4600:-",
+        "part": "h",
+        "vendor": "dell",
+        "product": "dell_vep4600",
+        "version": "-",
+        "resolution": "cpe_prefix(dell)"
+      },
+      {
+        "cpe": "cpe:2.3:a:versa-networks:versa_director:22.1:*:*:*:*:*:*:*",
+        "short": "a:versa-networks:versa_director:22.1",
+        "part": "a",
+        "vendor": "versa-networks",
+        "product": "versa_director",
+        "version": "22.1",
+        "resolution": "cpe_exact"
+      },
+      {
+        "cpe": "cpe:2.3:a:versa-networks:versa_analytics:22.1:*:*:*:*:*:*:*",
+        "short": "a:versa-networks:versa_analytics:22.1",
+        "part": "a",
+        "vendor": "versa-networks",
+        "product": "versa_analytics",
+        "version": "22.1",
+        "resolution": "cpe_exact"
+      }
+    ]
+  },
+  {
+    "index": 74,
+    "input": "Fort Fox Hardware Data Diode",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Fort Fox Hardware Data Diode",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:nicmx:fort_fox_hardware_data_diode:-:*:*:*:*:*:*:*",
+        "short": "h:nicmx:fort_fox_hardware_data_diode:-",
+        "part": "h",
+        "vendor": "nicmx",
+        "product": "fort_fox_hardware_data_diode",
+        "version": "-",
+        "resolution": "cpe_prefix(fort)"
+      }
+    ]
+  },
+  {
+    "index": 75,
+    "input": "CyberGuard Firewall/VPN Version 6.1.2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "CyberGuard Firewall",
+              "part": "o",
+              "version": "6.1.2"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:unknown:cyberguard_firewall:6.1.2:*:*:*:*:*:*:*",
+        "short": "o:unknown:cyberguard_firewall:6.1.2",
+        "part": "o",
+        "vendor": "unknown",
+        "product": "cyberguard_firewall",
+        "version": "6.1.2",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 76,
+    "input": "EMC Isilon® OneFS® v6.5.4",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "EMC",
+              "product": "Isilon",
+              "part": "a",
+              "version": "6.5.4"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:emc:isilon:6.5.4:*:*:*:*:*:*:*",
+        "short": "a:emc:isilon:6.5.4",
+        "part": "a",
+        "vendor": "emc",
+        "product": "isilon",
+        "version": "6.5.4",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 77,
+    "input": "ST33TPM12LPC",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "ST33TPM12LPC",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st33tpm12lpc:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st33tpm12lpc:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st33tpm12lpc",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 78,
+    "input": "Alacris OCSP Client Professional v4.0.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Alacris OCSP Client",
+              "part": "a",
+              "version": "4.0.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:alacris_ocsp_client:4.0.0:*:*:*:*:*:*:*",
+        "short": "a:unknown:alacris_ocsp_client:4.0.0",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "alacris_ocsp_client",
+        "version": "4.0.0",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 79,
+    "input": "NXP Secure Smart Card Controller N7122 with IC Dedicated Software and Crypto Library (R1/R2/R3)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "NXP",
+              "product": "N7122",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "IC Dedicated Software",
+              "part": "o",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:nxp:n7122:-:*:*:*:*:*:*:*",
+        "short": "h:nxp:n7122:-",
+        "part": "h",
+        "vendor": "nxp",
+        "product": "n7122",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 80,
+    "input": "ST33TPHF20 TPM Firmware 0x4A.0x14 & 0x4A.0x15",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "ST33TPHF20",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "TPM Firmware",
+              "part": "o",
+              "versions": [
+                "0x4A.0x14",
+                "0x4A.0x15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:stmicroelectronics:st33tphf20:-:*:*:*:*:*:*:*",
+        "short": "h:stmicroelectronics:st33tphf20:-",
+        "part": "h",
+        "vendor": "stmicroelectronics",
+        "product": "st33tphf20",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:stmicroelectronics:tpm_firmware:0x4a.0x14:*:*:*:*:*:*:*",
+        "short": "o:stmicroelectronics:tpm_firmware:0x4a.0x14",
+        "part": "o",
+        "vendor": "stmicroelectronics",
+        "product": "tpm_firmware",
+        "version": "0x4a.0x14",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:stmicroelectronics:tpm_firmware:0x4a.0x15:*:*:*:*:*:*:*",
+        "short": "o:stmicroelectronics:tpm_firmware:0x4a.0x15",
+        "part": "o",
+        "vendor": "stmicroelectronics",
+        "product": "tpm_firmware",
+        "version": "0x4a.0x15",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 81,
+    "input": "Voltage SecureData Appliance 7.0.2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Voltage",
+              "product": "SecureData",
+              "part": "a",
+              "version": "7.0.2"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:voltage:securedata:7.0.2:*:*:*:*:*:*:*",
+        "short": "a:voltage:securedata:7.0.2",
+        "part": "a",
+        "vendor": "voltage",
+        "product": "securedata",
+        "version": "7.0.2",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 82,
+    "input": "Winbond Secure Flash Memory W75F32W version 1.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Winbond",
+              "product": "W75F32W",
+              "part": "h",
+              "version": "1.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:winbond:w75f32w:1.0:*:*:*:*:*:*:*",
+        "short": "h:winbond:w75f32w:1.0",
+        "part": "h",
+        "vendor": "winbond",
+        "product": "w75f32w",
+        "version": "1.0",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 83,
+    "input": "Symfoware Server Enterprise Extended Edition 8.0.1(with patch T000132QP-01 and T000133QP-01)",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Symfoware",
+              "product": "Server",
+              "part": "a",
+              "version": "8.0.1"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:symfoware:server:8.0.1:*:*:*:*:*:*:*",
+        "short": "a:symfoware:server:8.0.1",
+        "part": "a",
+        "vendor": "symfoware",
+        "product": "server",
+        "version": "8.0.1",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 84,
+    "input": "Motorola AP-7131N Wireless Access Point",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Motorola",
+              "product": "AP-7131N",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:motorola:ap-7131n:-:*:*:*:*:*:*:*",
+        "short": "h:motorola:ap-7131n:-",
+        "part": "h",
+        "vendor": "motorola",
+        "product": "ap-7131n",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 85,
+    "input": "AhnLab TrusGuard V2.2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "AhnLab",
+              "product": "TrusGuard",
+              "part": "a",
+              "version": "2.2"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:ahnlab:trusguard:2.2:*:*:*:*:*:*:*",
+        "short": "a:ahnlab:trusguard:2.2",
+        "part": "a",
+        "vendor": "ahnlab",
+        "product": "trusguard",
+        "version": "2.2",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 86,
+    "input": "ID-One CNS v2",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "ID-One CNS",
+              "part": "a",
+              "version": "2"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:idemia:id-one_cns:2:*:*:*:*:*:*:*",
+        "short": "a:idemia:id-one_cns:2",
+        "part": "a",
+        "vendor": "idemia",
+        "product": "id-one_cns",
+        "version": "2",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 87,
+    "input": "Océ Smart Imager 8.3.3.39 as used in the Océ VP 2090 R3.3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Océ",
+              "product": "Smart Imager",
+              "part": "a",
+              "version": "8.3.3.39"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Océ VP 2090",
+              "part": "h",
+              "versions": [
+                "R3.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:oc:smart_imager:8.3.3.39:*:*:*:*:*:*:*",
+        "short": "a:oc:smart_imager:8.3.3.39",
+        "part": "a",
+        "vendor": "oc",
+        "product": "smart_imager",
+        "version": "8.3.3.39",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:oc:vp_2090:r3.3:*:*:*:*:*:*:*",
+        "short": "h:oc:vp_2090:r3.3",
+        "part": "h",
+        "vendor": "oc",
+        "product": "vp_2090",
+        "version": "r3.3",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 88,
+    "input": "xPortalNet HS Server version 2.0.0.2, xPortalNet HS Client version 2.0.0.2 and Xp-GLS5100 Controllers",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "xPortalNet HS Server",
+              "part": "a",
+              "version": "2.0.0.2"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "xPortalNet HS Client",
+              "part": "a",
+              "version": "2.0.0.2"
+            }
+          ],
+          "companions": []
+        },
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "Xp-GLS5100",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:xportalnet_hs_server:2.0.0.2:*:*:*:*:*:*:*",
+        "short": "a:unknown:xportalnet_hs_server:2.0.0.2",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "xportalnet_hs_server",
+        "version": "2.0.0.2",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:a:unknown:xportalnet_hs_client:2.0.0.2:*:*:*:*:*:*:*",
+        "short": "a:unknown:xportalnet_hs_client:2.0.0.2",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "xportalnet_hs_client",
+        "version": "2.0.0.2",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:h:unknown:xp-gls5100:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:xp-gls5100:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "xp-gls5100",
+        "version": "-",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 89,
+    "input": "DNIe version 4.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "DNIe",
+              "part": "a",
+              "version": "4.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:dnie:4.0:*:*:*:*:*:*:*",
+        "short": "a:unknown:dnie:4.0",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "dnie",
+        "version": "4.0",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 90,
+    "input": "A10 Networks Thunder TPS 3030S",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "A10 Networks",
+              "product": "Thunder TPS 3030S",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:a10_networks:thunder_tps_3030s:-:*:*:*:*:*:*:*",
+        "short": "h:a10_networks:thunder_tps_3030s:-",
+        "part": "h",
+        "vendor": "a10_networks",
+        "product": "thunder_tps_3030s",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 91,
+    "input": "NXP Secure Smart Card Controller N7021 VA including IC Dedicated Software",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "NXP",
+              "product": "N7021",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "IC Dedicated Software",
+              "part": "o",
+              "versions": [
+                "-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:nxp:n7021:-:*:*:*:*:*:*:*",
+        "short": "h:nxp:n7021:-",
+        "part": "h",
+        "vendor": "nxp",
+        "product": "n7021",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 92,
+    "input": "BlackBerry® Device Software 5.0.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "BlackBerry",
+              "product": "Device Software",
+              "part": "o",
+              "version": "5.0.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:blackberry:device_software:5.0.0:*:*:*:*:*:*:*",
+        "short": "o:blackberry:device_software:5.0.0",
+        "part": "o",
+        "vendor": "blackberry",
+        "product": "device_software",
+        "version": "5.0.0",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 93,
+    "input": "BMC Server Automation v8.3",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "BMC Server Automation",
+              "part": "a",
+              "version": "8.3"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:unknown:bmc_server_automation:8.3:*:*:*:*:*:*:*",
+        "short": "a:unknown:bmc_server_automation:8.3",
+        "part": "a",
+        "vendor": "unknown",
+        "product": "bmc_server_automation",
+        "version": "8.3",
+        "resolution": "unresolved"
+      }
+    ]
+  },
+  {
+    "index": 94,
+    "input": "McAfee Firewall Enterprise v7.0.1.02HW02",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "McAfee",
+              "product": "Firewall Enterprise",
+              "part": "o",
+              "version": "7.0.1.02HW02"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:mcafee:firewall_enterprise:7.0.1.02hw02:*:*:*:*:*:*:*",
+        "short": "o:mcafee:firewall_enterprise:7.0.1.02hw02",
+        "part": "o",
+        "vendor": "mcafee",
+        "product": "firewall_enterprise",
+        "version": "7.0.1.02hw02",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  },
+  {
+    "index": 95,
+    "input": "xFusion Server intelligent Baseboard Management Controller iBMC version 3.3.10.7",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": null,
+              "product": "xFusion Server",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "iBMC",
+              "part": "o",
+              "versions": [
+                "3.3.10.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:unknown:xfusion_server:-:*:*:*:*:*:*:*",
+        "short": "h:unknown:xfusion_server:-",
+        "part": "h",
+        "vendor": "unknown",
+        "product": "xfusion_server",
+        "version": "-",
+        "resolution": "unresolved"
+      },
+      {
+        "cpe": "cpe:2.3:o:huawei:ibmc:3.3.10.7:*:*:*:*:*:*:*",
+        "short": "o:huawei:ibmc:3.3.10.7",
+        "part": "o",
+        "vendor": "huawei",
+        "product": "ibmc",
+        "version": "3.3.10.7",
+        "resolution": "cpe_exact"
+      }
+    ]
+  },
+  {
+    "index": 96,
+    "input": "Alcatel-Lucent Enterprise OmniSwitch with AOS 8.6.4.R11",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Alcatel-Lucent Enterprise",
+              "product": "OmniSwitch",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "AOS",
+              "part": "o",
+              "versions": [
+                "8.6.4.R11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:alcatel-lucent:omniswitch:-:*:*:*:*:*:*:*",
+        "short": "h:alcatel-lucent:omniswitch:-",
+        "part": "h",
+        "vendor": "alcatel-lucent",
+        "product": "omniswitch",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:alcatel:aos:8.6.4.r11:*:*:*:*:*:*:*",
+        "short": "o:alcatel:aos:8.6.4.r11",
+        "part": "o",
+        "vendor": "alcatel",
+        "product": "aos",
+        "version": "8.6.4.r11",
+        "resolution": "cpe_prefix(aos)"
+      }
+    ]
+  },
+  {
+    "index": 97,
+    "input": "Huawei NetEngine AR6700&AR8000 Series Routers’ Yunshan Software V600R021C10SPC100",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Huawei",
+              "product": "NetEngine AR6700",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Huawei",
+              "product": "NetEngine AR8000",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "Yunshan Software",
+              "part": "o",
+              "versions": [
+                "V600R021C10SPC100"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:huawei:netengine_ar6700:-:*:*:*:*:*:*:*",
+        "short": "h:huawei:netengine_ar6700:-",
+        "part": "h",
+        "vendor": "huawei",
+        "product": "netengine_ar6700",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:huawei:netengine_ar8000:-:*:*:*:*:*:*:*",
+        "short": "h:huawei:netengine_ar8000:-",
+        "part": "h",
+        "vendor": "huawei",
+        "product": "netengine_ar8000",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:huawei:yunshan_software:600r021c10spc100:*:*:*:*:*:*:*",
+        "short": "o:huawei:yunshan_software:600r021c10spc100",
+        "part": "o",
+        "vendor": "huawei",
+        "product": "yunshan_software",
+        "version": "600r021c10spc100",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 98,
+    "input": "Ricoh Aficio SP 5200S/5210SF/5210SR, Savin SP 5200S/5210SF/5210SR, Lanier SP 5200S/5210SF/5210SR, nashuatec SP 5200S/5210SF/5210SR, Rex-Rotary SP 5200S/5210SF/5210SR, Gestetner SP 5200S/5210SF/5210SR all of above with Facsimile Function Version: - Software: System/Copy 2.02, Network Support 10.63, Fax 02.00.00, RemoteFax 01.00.00, NetworkDocBox 1.04, Web Support 1.02, Web Uapl 1.02, animation 1.01, Scanner 01.03, Printer 1.02.1, PCL 1.02, PCL Font 1.05, Data Erase Std 1.01m, GWFCU3-24(WW) 02.00.00, Engine A2.0:20, Engine(Scanner) 1.01:00, OpePanel 1.02, LANG0 1.02, LANG1 1.02 Hardware: Ic Key 01020714, Ic Hdd 01",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Ricoh",
+              "product": "Aficio SP 5200S",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Ricoh",
+              "product": "Aficio SP 5210SF",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Ricoh",
+              "product": "Aficio SP 5210SR",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Savin",
+              "product": "SP 5200S",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Savin",
+              "product": "SP 5210SF",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Savin",
+              "product": "SP 5210SR",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Lanier",
+              "product": "SP 5200S",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Lanier",
+              "product": "SP 5210SF",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Lanier",
+              "product": "SP 5210SR",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "nashuatec",
+              "product": "SP 5200S",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "nashuatec",
+              "product": "SP 5210SF",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "nashuatec",
+              "product": "SP 5210SR",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Rex-Rotary",
+              "product": "SP 5200S",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Rex-Rotary",
+              "product": "SP 5210SF",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Rex-Rotary",
+              "product": "SP 5210SR",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Gestetner",
+              "product": "SP 5200S",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Gestetner",
+              "product": "SP 5210SF",
+              "part": "h",
+              "version": "-"
+            },
+            {
+              "vendor": "Gestetner",
+              "product": "SP 5210SR",
+              "part": "h",
+              "version": "-"
+            }
+          ],
+          "companions": [
+            {
+              "vendor": null,
+              "product": "System/Copy",
+              "part": "o",
+              "versions": [
+                "2.02"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Network Support",
+              "part": "o",
+              "versions": [
+                "10.63"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Fax",
+              "part": "o",
+              "versions": [
+                "02.00.00"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "RemoteFax",
+              "part": "o",
+              "versions": [
+                "01.00.00"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "NetworkDocBox",
+              "part": "o",
+              "versions": [
+                "1.04"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Web Support",
+              "part": "o",
+              "versions": [
+                "1.02"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Web Uapl",
+              "part": "o",
+              "versions": [
+                "1.02"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "animation",
+              "part": "o",
+              "versions": [
+                "1.01"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Scanner",
+              "part": "o",
+              "versions": [
+                "01.03"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Printer",
+              "part": "o",
+              "versions": [
+                "1.02.1"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "PCL",
+              "part": "o",
+              "versions": [
+                "1.02"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "PCL Font",
+              "part": "o",
+              "versions": [
+                "1.05"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Data Erase Std",
+              "part": "o",
+              "versions": [
+                "1.01m"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "GWFCU3-24(WW)",
+              "part": "o",
+              "versions": [
+                "02.00.00"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Engine A2.0",
+              "part": "o",
+              "versions": [
+                "20"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "Engine(Scanner) 1.01",
+              "part": "o",
+              "versions": [
+                "00"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "OpePanel",
+              "part": "o",
+              "versions": [
+                "1.02"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "LANG0",
+              "part": "o",
+              "versions": [
+                "1.02"
+              ]
+            },
+            {
+              "vendor": null,
+              "product": "LANG1",
+              "part": "o",
+              "versions": [
+                "1.02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:h:ricoh:aficio_sp_5200s:-:*:*:*:*:*:*:*",
+        "short": "h:ricoh:aficio_sp_5200s:-",
+        "part": "h",
+        "vendor": "ricoh",
+        "product": "aficio_sp_5200s",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:ricoh:aficio_sp_5210sf:-:*:*:*:*:*:*:*",
+        "short": "h:ricoh:aficio_sp_5210sf:-",
+        "part": "h",
+        "vendor": "ricoh",
+        "product": "aficio_sp_5210sf",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:ricoh:aficio_sp_5210sr:-:*:*:*:*:*:*:*",
+        "short": "h:ricoh:aficio_sp_5210sr:-",
+        "part": "h",
+        "vendor": "ricoh",
+        "product": "aficio_sp_5210sr",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:savin:sp_5200s:-:*:*:*:*:*:*:*",
+        "short": "h:savin:sp_5200s:-",
+        "part": "h",
+        "vendor": "savin",
+        "product": "sp_5200s",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:savin:sp_5210sf:-:*:*:*:*:*:*:*",
+        "short": "h:savin:sp_5210sf:-",
+        "part": "h",
+        "vendor": "savin",
+        "product": "sp_5210sf",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:savin:sp_5210sr:-:*:*:*:*:*:*:*",
+        "short": "h:savin:sp_5210sr:-",
+        "part": "h",
+        "vendor": "savin",
+        "product": "sp_5210sr",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:lanier:sp_5200s:-:*:*:*:*:*:*:*",
+        "short": "h:lanier:sp_5200s:-",
+        "part": "h",
+        "vendor": "lanier",
+        "product": "sp_5200s",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:lanier:sp_5210sf:-:*:*:*:*:*:*:*",
+        "short": "h:lanier:sp_5210sf:-",
+        "part": "h",
+        "vendor": "lanier",
+        "product": "sp_5210sf",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:lanier:sp_5210sr:-:*:*:*:*:*:*:*",
+        "short": "h:lanier:sp_5210sr:-",
+        "part": "h",
+        "vendor": "lanier",
+        "product": "sp_5210sr",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:nashuatec:sp_5200s:-:*:*:*:*:*:*:*",
+        "short": "h:nashuatec:sp_5200s:-",
+        "part": "h",
+        "vendor": "nashuatec",
+        "product": "sp_5200s",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:nashuatec:sp_5210sf:-:*:*:*:*:*:*:*",
+        "short": "h:nashuatec:sp_5210sf:-",
+        "part": "h",
+        "vendor": "nashuatec",
+        "product": "sp_5210sf",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:nashuatec:sp_5210sr:-:*:*:*:*:*:*:*",
+        "short": "h:nashuatec:sp_5210sr:-",
+        "part": "h",
+        "vendor": "nashuatec",
+        "product": "sp_5210sr",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:rex-rotary:sp_5200s:-:*:*:*:*:*:*:*",
+        "short": "h:rex-rotary:sp_5200s:-",
+        "part": "h",
+        "vendor": "rex-rotary",
+        "product": "sp_5200s",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:rex-rotary:sp_5210sf:-:*:*:*:*:*:*:*",
+        "short": "h:rex-rotary:sp_5210sf:-",
+        "part": "h",
+        "vendor": "rex-rotary",
+        "product": "sp_5210sf",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:rex-rotary:sp_5210sr:-:*:*:*:*:*:*:*",
+        "short": "h:rex-rotary:sp_5210sr:-",
+        "part": "h",
+        "vendor": "rex-rotary",
+        "product": "sp_5210sr",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:gestetner:sp_5200s:-:*:*:*:*:*:*:*",
+        "short": "h:gestetner:sp_5200s:-",
+        "part": "h",
+        "vendor": "gestetner",
+        "product": "sp_5200s",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:gestetner:sp_5210sf:-:*:*:*:*:*:*:*",
+        "short": "h:gestetner:sp_5210sf:-",
+        "part": "h",
+        "vendor": "gestetner",
+        "product": "sp_5210sf",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:h:gestetner:sp_5210sr:-:*:*:*:*:*:*:*",
+        "short": "h:gestetner:sp_5210sr:-",
+        "part": "h",
+        "vendor": "gestetner",
+        "product": "sp_5210sr",
+        "version": "-",
+        "resolution": "explicit_vendor"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:system_copy:2.02:*:*:*:*:*:*:*",
+        "short": "o:ricoh:system_copy:2.02",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "system_copy",
+        "version": "2.02",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:network_support:10.63:*:*:*:*:*:*:*",
+        "short": "o:ricoh:network_support:10.63",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "network_support",
+        "version": "10.63",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:fax:02.00.00:*:*:*:*:*:*:*",
+        "short": "o:ricoh:fax:02.00.00",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "fax",
+        "version": "02.00.00",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:remotefax:01.00.00:*:*:*:*:*:*:*",
+        "short": "o:ricoh:remotefax:01.00.00",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "remotefax",
+        "version": "01.00.00",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:networkdocbox:1.04:*:*:*:*:*:*:*",
+        "short": "o:ricoh:networkdocbox:1.04",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "networkdocbox",
+        "version": "1.04",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:web_support:1.02:*:*:*:*:*:*:*",
+        "short": "o:ricoh:web_support:1.02",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "web_support",
+        "version": "1.02",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:web_uapl:1.02:*:*:*:*:*:*:*",
+        "short": "o:ricoh:web_uapl:1.02",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "web_uapl",
+        "version": "1.02",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:animation:1.01:*:*:*:*:*:*:*",
+        "short": "o:ricoh:animation:1.01",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "animation",
+        "version": "1.01",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:scanner:01.03:*:*:*:*:*:*:*",
+        "short": "o:ricoh:scanner:01.03",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "scanner",
+        "version": "01.03",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:printer:1.02.1:*:*:*:*:*:*:*",
+        "short": "o:ricoh:printer:1.02.1",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "printer",
+        "version": "1.02.1",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:pcl:1.02:*:*:*:*:*:*:*",
+        "short": "o:ricoh:pcl:1.02",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "pcl",
+        "version": "1.02",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:pcl_font:1.05:*:*:*:*:*:*:*",
+        "short": "o:ricoh:pcl_font:1.05",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "pcl_font",
+        "version": "1.05",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:data_erase_std:1.01m:*:*:*:*:*:*:*",
+        "short": "o:ricoh:data_erase_std:1.01m",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "data_erase_std",
+        "version": "1.01m",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:gwfcu3-24ww:02.00.00:*:*:*:*:*:*:*",
+        "short": "o:ricoh:gwfcu3-24ww:02.00.00",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "gwfcu3-24ww",
+        "version": "02.00.00",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:docker:engine_a2.0:20:*:*:*:*:*:*:*",
+        "short": "o:docker:engine_a2.0:20",
+        "part": "o",
+        "vendor": "docker",
+        "product": "engine_a2.0",
+        "version": "20",
+        "resolution": "cpe_prefix(engine)"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:enginescanner_1.01:00:*:*:*:*:*:*:*",
+        "short": "o:ricoh:enginescanner_1.01:00",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "enginescanner_1.01",
+        "version": "00",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:opepanel:1.02:*:*:*:*:*:*:*",
+        "short": "o:ricoh:opepanel:1.02",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "opepanel",
+        "version": "1.02",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:lang0:1.02:*:*:*:*:*:*:*",
+        "short": "o:ricoh:lang0:1.02",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "lang0",
+        "version": "1.02",
+        "resolution": "clause_inheritance"
+      },
+      {
+        "cpe": "cpe:2.3:o:ricoh:lang1:1.02:*:*:*:*:*:*:*",
+        "short": "o:ricoh:lang1:1.02",
+        "part": "o",
+        "vendor": "ricoh",
+        "product": "lang1",
+        "version": "1.02",
+        "resolution": "clause_inheritance"
+      }
+    ]
+  },
+  {
+    "index": 99,
+    "input": "Sophos Firewall OS Version 17.01",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Sophos",
+              "product": "Firewall",
+              "part": "o",
+              "version": "17.01"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:o:sophos:firewall:17.01:*:*:*:*:*:*:*",
+        "short": "o:sophos:firewall:17.01",
+        "part": "o",
+        "vendor": "sophos",
+        "product": "firewall",
+        "version": "17.01",
+        "resolution": "cpe_exact+explicit"
+      }
+    ]
+  },
+  {
+    "index": 100,
+    "input": "Trustwave Network Access Control (NAC) Software Version 3.4.0",
+    "extracted_structure": {
+      "clauses": [
+        {
+          "targets": [
+            {
+              "vendor": "Trustwave",
+              "product": "Network Access Control",
+              "part": "a",
+              "version": "3.4.0"
+            }
+          ],
+          "companions": []
+        }
+      ]
+    },
+    "cpes": [
+      {
+        "cpe": "cpe:2.3:a:trustwave:network_access_control:3.4.0:*:*:*:*:*:*:*",
+        "short": "a:trustwave:network_access_control:3.4.0",
+        "part": "a",
+        "vendor": "trustwave",
+        "product": "network_access_control",
+        "version": "3.4.0",
+        "resolution": "explicit_vendor"
+      }
+    ]
+  }
+]
