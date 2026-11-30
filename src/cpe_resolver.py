@@ -142,7 +142,7 @@ BRAND_AND_CHIP_PREFIX_VENDORS: List[Tuple[re.Pattern, str]] = [
     (re.compile(r"^z/vm\b|^z/os\b|^websphere\b|^tivoli\b", re.I), "ibm"),
     # Smart Cards, Secure Elements, Microcontrollers (Common Criteria heavy)
     (re.compile(r"^s3[cdfknt][0-9a-z]{3,}\b|^sc3\d{3}\b|^exynos\b|^galaxy\b|^knox\b", re.I), "samsung"),
-    (re.compile(r"^sle\d{2}[0-9a-z]+|^slb\d{4}[0-9a-z_]*|^slc\d{2}[0-9a-z]+|^m7[789]\d{2}\b|^m50\d{2}\b|^ifx_cci_|^optiga\b", re.I), "infineon"),
+    (re.compile(r"^sle\d{2}[0-9a-z]+|^slb\d{4}[0-9a-z_]*|^slc\d{2}[0-9a-z]+|^m7[789]\d{2}\b|^m50\d{2}\b|^ifx_cci_|^optiga\b|^sls\b", re.I), "infineon"),
     (re.compile(r"^st23[0-9a-z]+|^st31[0-9a-z]+|^st33[0-9a-z]+|^sb23[0-9a-z]+|^sa23[0-9a-z]+|^sc33[0-9a-z]+|^neslib\b", re.I), "stmicroelectronics"),
     (re.compile(r"^j[23][ade][0-9_a-z]+|^p60[0-9a-z]+|^p5cc[0-9a-z]+|^jcop\b|^sn100\b|^mifare\b", re.I), "nxp"),
     (re.compile(r"^at90sc[0-9a-z]+", re.I), "atmel"),
@@ -209,6 +209,30 @@ def normalize_version(ver: str) -> str:
     v = v.strip()
     v = re.sub(r"\s+", "_", v).lower()
     return v or "-"
+
+
+# Words that can start a Common Criteria title without being a vendor/brand.
+TITLE_NON_BRAND_WORDS = GENERIC_COMPONENT_PREFIXES | {
+    "digital", "data", "common", "integrated", "ip", "ips", "ids", "ssd", "hsm", "vpn", "smart", "secure",
+    "enterprise", "unified", "advanced", "next", "global", "open", "public", "private", "trusted", "mobile",
+    "electronic", "identity", "access", "management", "operating", "storage", "wireless", "multi", "single",
+    "cryptographic", "authentication", "certificate", "signature", "key", "tachograph", "passport", "epassport",
+    "e-passport", "travel", "document", "payment", "banking", "network", "the", "and", "for", "with", "version",
+}
+_LEADING_BRAND_RE = re.compile(r"^\s*([A-Za-z][A-Za-z]{2,})(?:[\u00ae\u2122\u00a9]|\s|,|:|$)")
+
+
+def leading_brand(source_text: Optional[str]) -> Optional[str]:
+    """Brand-like first word of a title (letters only, not a generic word), as a CPE slug; else None."""
+    if not source_text:
+        return None
+    m = _LEADING_BRAND_RE.match(source_text)
+    if not m:
+        return None
+    w = m.group(1).lower()
+    if w in TITLE_NON_BRAND_WORDS:
+        return None
+    return w
 
 
 class CPEDictionaryResolver:
@@ -410,6 +434,13 @@ class CPEDictionaryResolver:
         if explicit_v_slug:
             return explicit_v_slug, prod_slug, part, "explicit_vendor"
 
+        # 3b. Title starts with a vendor that exists in the NVD: use it before any prefix guess
+        lead = leading_brand(raw_source_text)
+        if lead and lead in self.known_vendors and prod_slug not in GENERIC_COMPONENT_PREFIXES:
+            if prod_slug.startswith(f"{lead}_") and len(prod_slug) > len(lead) + 1:
+                prod_slug = prod_slug[len(lead) + 1:]
+            return lead, prod_slug, part, "title_leading_vendor"
+
         # 4. Prefix token lookup in CPE dictionary (only when tokens are brand-distinctive, not generic component words)
         tokens = prod_slug.split("_")
         if tokens and tokens[0] not in GENERIC_COMPONENT_PREFIXES:
@@ -427,6 +458,12 @@ class CPEDictionaryResolver:
         # 5. Fallback to clause vendor
         if fallback_vendor:
             return fallback_vendor, prod_slug, part, "clause_inheritance"
+
+        # Brand guess from the title: never when the product is the brand word itself (e.g. "DNIe" -> dnie:dnie)
+        if lead and not is_generic_companion_slug and prod_slug != lead:
+            if prod_slug.startswith(f"{lead}_") and len(prod_slug) > len(lead) + 1:
+                prod_slug = prod_slug[len(lead) + 1:]
+            return lead, prod_slug, part, "title_leading_brand"
 
         return "unknown", prod_slug, part, "unresolved"
 
