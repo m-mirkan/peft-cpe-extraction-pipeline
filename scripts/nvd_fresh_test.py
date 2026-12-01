@@ -149,6 +149,9 @@ def f1_of(rows, hit, n):
 def score(a):
     import random
     truth = json.load(open(a.truth, encoding="utf-8"))
+    for t in truth:  # NVD escapes special characters (\+ \( \/); compare on the unescaped form
+        t["product"] = t["product"].replace("\\", "")
+        t["version"] = t["version"].replace("\\", "")
     for spec in a.pred:
         name, path = spec.split("=", 1)
         preds = {p["input"]: p for p in json.load(open(path, encoding="utf-8"))}

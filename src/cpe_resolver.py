@@ -190,12 +190,17 @@ def slugify_cpe(text: str) -> str:
     s = re.sub(r"[®™©]", "", s)
     # Remove trailing corporate suffixes
     s = re.sub(r"\b(inc\.?|llc\.?|ltd\.?|corp\.?|corporation|incorporated|ag|gmbh)\b", "", s).strip()
-    # Replace whitespace and slashes with underscores
-    s = re.sub(r"[\s/]+", "_", s)
-    # Keep alphanumeric, underscores, hyphens, dots, plus
-    s = re.sub(r"[^a-z0-9_\-\.\+]", "", s)
+    # Replace whitespace with underscores (slashes are kept, as in NVD names and in the gold labels)
+    s = re.sub(r"\s+", "_", s)
+    # Keep alphanumeric, underscores, hyphens, dots, plus, slash, parentheses
+    s = re.sub(r"[^a-z0-9_\-\.\+/()&]", "", s)
     s = re.sub(r"_+", "_", s).strip("_.")
     return s or "-"
+
+
+def _esc(x: str) -> str:
+    """CPE 2.3 formatted-string escaping of special characters."""
+    return x if x in ("-", "*") else re.sub(r"([^a-z0-9_\-\.])", r"\\\1", x)
 
 
 def normalize_version(ver: str) -> str:
@@ -205,7 +210,8 @@ def normalize_version(ver: str) -> str:
     v = ver.strip()
     # Strip leading 'Version:', 'Ver.', 'v', 'V', 'Release'
     v = re.sub(r"^(version|ver\.?|release|rel\.?)\s*:?\s*", "", v, flags=re.I)
-    v = re.sub(r"^[vV](?=\d)", "", v)
+    if re.fullmatch(r"[vV]\d+(?:[._]\d+)*[a-zA-Z]?", v):
+        v = v[1:]
     v = v.strip()
     v = re.sub(r"\s+", "_", v).lower()
     return v or "-"
@@ -265,6 +271,7 @@ class CPEDictionaryResolver:
             self.product_to_vendors = cache["product_to_vendors"]
             self.prefix_to_vendors = cache["prefix_to_vendors"]
             self.known_vendors = set(cache["known_vendors"])
+            self._normalize_index_keys()
             return
 
         print(f"[CPEDictionaryResolver] Building index from {self.raw_cpe_path}...")
@@ -320,6 +327,49 @@ class CPEDictionaryResolver:
             f"[CPEDictionaryResolver] Saved cache to {self.cache_path} "
             f"({len(self.product_to_vendors)} products, {len(self.known_vendors)} vendors)."
         )
+        self._normalize_index_keys()
+
+    def _normalize_index_keys(self):
+        """NVD stores special characters escaped (g\\+\\+, z\\/os); compare on the unescaped form."""
+        merged: Dict[str, list] = {}
+        for k, v in self.product_to_vendors.items():
+            nk = k.replace("\\", "")
+            if nk in merged:
+                merged[nk] = sorted(merged[nk] + v, key=lambda x: -x[2])[:5]
+            else:
+                merged[nk] = v
+        self.product_to_vendors = merged
+        self._vendor_weight = None
+
+    def _weight(self, vendor: str) -> int:
+        if getattr(self, "_vendor_weight", None) is None:
+            w: Dict[str, int] = defaultdict(int)
+            for vs in self.product_to_vendors.values():
+                for v, _p, c in vs:
+                    w[v] += c
+            self._vendor_weight = w
+        return self._vendor_weight.get(vendor, 0)
+
+    def _best_vendor_variant(self, cand: str) -> Optional[str]:
+        """Known NVD vendor spelled like cand: the same with or without underscores/hyphens (super_micro / supermicro)."""
+        variants = {cand, cand.replace("_", ""), cand.replace("_", "-"), cand.replace("-", "")}
+        known = [v for v in variants if v in self.known_vendors]
+        return max(known, key=self._weight) if known else None
+
+    def _title_vendor(self, source_text: Optional[str]) -> List[Tuple[str, List[str]]]:
+        """Known NVD vendors named at the start of the title: [(vendor, title words it covers)], longest first."""
+        words = re.findall(r"[A-Za-z][A-Za-z\-]*", source_text or "")[:2]
+        if not words or words[0].lower() in TITLE_NON_BRAND_WORDS:
+            return []
+        out: List[Tuple[str, List[str]]] = []
+        if len(words) == 2:
+            v2 = self._best_vendor_variant((words[0] + words[1]).lower())
+            if v2:
+                out.append((v2, words))
+        v1 = self._best_vendor_variant(slugify_cpe(words[0]))
+        if v1:
+            out.append((v1, words[:1]))
+        return out
 
     def resolve_vendor_and_product(
         self,
@@ -365,12 +415,24 @@ class CPEDictionaryResolver:
                         prod_slug = slugify_cpe(prod_clean)
 
             if is_in_text:
-                if rv_lower in VENDOR_ALIASES:
+                acr = None
+                m_acr = re.search(r"\(([A-Za-z]{2,6})\)", raw_source_text or "")
+                if m_acr and m_acr.group(1).lower() in self.known_vendors:
+                    initials = "".join(w[0] for w in re.findall(r"[A-Za-z]+", rv_clean) if w.lower() not in ("of", "and", "the"))
+                    if initials.lower() == m_acr.group(1).lower():
+                        acr = m_acr.group(1).lower()
+                if acr:
+                    explicit_v_slug = acr
+                elif rv_lower in VENDOR_ALIASES:
                     explicit_v_slug = VENDOR_ALIASES[rv_lower]
+                    own = slugify_cpe(rv_lower)
+                    if own != explicit_v_slug and own in self.known_vendors and self._nvd_has(own, prod_slug):
+                        explicit_v_slug = own
                 else:
                     cand = slugify_cpe(rv_lower)
-                    if cand in self.known_vendors:
-                        explicit_v_slug = cand
+                    best = self._best_vendor_variant(cand)
+                    if best:
+                        explicit_v_slug = best
                     else:
                         first_v = cand.split("_")[0]
                         explicit_v_slug = first_v if first_v in self.known_vendors else cand
@@ -393,7 +455,8 @@ class CPEDictionaryResolver:
         effective_v = explicit_v_slug or rule_vendor or fallback_vendor
         if effective_v and prod_slug.startswith(f"{effective_v}_"):
             stripped = prod_slug[len(effective_v) + 1:]
-            if stripped:
+            # keep the full name when the NVD has it for this vendor (13enforme_cms, sony_network_camera_snc-p5)
+            if stripped and not self._nvd_has(effective_v, prod_slug):
                 prod_slug = stripped
 
         # 1. Exact product lookup in official CPE dictionary
@@ -423,6 +486,12 @@ class CPEDictionaryResolver:
                         return v_cand, prod_slug, part, "cpe_exact+clause_vendor"
             # If no explicit vendor, take top CPE dictionary vendor for this exact product
             if not explicit_v_slug:
+                tv = [] if rule_vendor else self._title_vendor(raw_source_text)
+                for v_title, _w in tv:
+                    if any(c[0] == v_title for c in candidates):
+                        return v_title, prod_slug, part, "cpe_exact+title_vendor"
+                if tv:
+                    return tv[0][0], prod_slug, part, "title_leading_vendor"
                 top_v, top_p, _ = candidates[0]
                 return top_v, prod_slug, part, "cpe_exact"
 
@@ -436,10 +505,16 @@ class CPEDictionaryResolver:
 
         # 3b. Title starts with a vendor that exists in the NVD: use it before any prefix guess
         lead = leading_brand(raw_source_text)
-        if lead and lead in self.known_vendors and prod_slug not in GENERIC_COMPONENT_PREFIXES:
-            if prod_slug.startswith(f"{lead}_") and len(prod_slug) > len(lead) + 1:
-                prod_slug = prod_slug[len(lead) + 1:]
-            return lead, prod_slug, part, "title_leading_vendor"
+        tv = self._title_vendor(raw_source_text)
+        if tv and prod_slug not in GENERIC_COMPONENT_PREFIXES:
+            v_title, v_words = tv[0]
+            pres = [f"{slugify_cpe(v_words[0])}_{slugify_cpe(v_words[1])}_"] if len(v_words) == 2 else []
+            pres += [f"{v_title}_", f"{slugify_cpe(v_words[0])}_"]
+            for pre in pres:
+                if prod_slug.startswith(pre) and len(prod_slug) > len(pre) and not self._nvd_has(v_title, prod_slug):
+                    prod_slug = prod_slug[len(pre):]
+                    break
+            return v_title, prod_slug, part, "title_leading_vendor"
 
         # 4. Prefix token lookup in CPE dictionary (only when tokens are brand-distinctive, not generic component words)
         tokens = prod_slug.split("_")
@@ -467,20 +542,63 @@ class CPEDictionaryResolver:
 
         return "unknown", prod_slug, part, "unresolved"
 
+    def _nvd_has(self, vendor: str, product: str) -> bool:
+        return any(v[0] == vendor for v in self.product_to_vendors.get(product, []))
+
+    def _merge_firmware_names(self, results, raw_source_text):
+        """Replace h:<model> + o:firmware by o:<model>_firmware when the NVD index has it."""
+        says_fw = bool(raw_source_text and re.search(r"firmware", raw_source_text, re.I))
+        out, dropped = [], set()
+        fw_version = {}
+        for o in results:
+            if o["part"] == "o" and o["product"] == "firmware":
+                fw_version.setdefault(o["vendor"], o["version"])
+
+        def as_firmware(r, new_prod, version):
+            return dict(r, part="o", product=new_prod, version=version, resolution="nvd_firmware_name",
+                        cpe=f"cpe:2.3:o:{r['vendor']}:{_esc(new_prod)}:{_esc(version)}:*:*:*:*:*:*:*",
+                        short=f"o:{r['vendor']}:{new_prod}:{version}")
+
+        for hi, h in enumerate(results):
+            if h["part"] != "h" or h["vendor"] == "unknown":
+                continue
+            new_prod = h["product"] + "_firmware"
+            if not self._nvd_has(h["vendor"], new_prod):
+                continue
+            fw = [j for j, o in enumerate(results) if o["part"] == "o" and o["vendor"] == h["vendor"]
+                  and o["product"] == "firmware" and j not in dropped]
+            if fw:
+                j = fw[0]
+                results[j] = as_firmware(results[j], new_prod, results[j]["version"])
+                dropped.add(hi)
+            elif h["vendor"] in fw_version:
+                # several models share one firmware entry: each model gets its own firmware CPE
+                version = h["version"] if h["version"] != "-" else fw_version[h["vendor"]]
+                results[hi] = as_firmware(h, new_prod, version)
+            elif says_fw:
+                results[hi] = as_firmware(h, new_prod, h["version"])
+        return [r for k, r in enumerate(results) if k not in dropped]
+
     def build_cpes_from_extraction(
         self,
         extraction: TOEExtraction,
         attach_shared_firmware_to_models: bool = False,
         raw_source_text: Optional[str] = None,
+        nvd_firmware_names: bool = False,
     ) -> List[Dict[str, str]]:
         """
         Converts Qwen 2.5 3B's `TOEExtraction` JSON into normalized CPE 2.3 entries.
+
+        nvd_firmware_names: NVD names firmware "<model>_firmware" (part o), while the codebook
+        gives h:<model> plus o:firmware. When True, and only if the NVD index has
+        "<model>_firmware" for that vendor, the pair is replaced by the single NVD-style entry.
+        Keep False when scoring against codebook-form labels (the gold set).
         """
         results = []
         seen = set()
 
         def add_cpe(part: str, vendor: str, product: str, version: str, source: str):
-            cpe_str = f"cpe:2.3:{part}:{vendor}:{product}:{version}:*:*:*:*:*:*:*"
+            cpe_str = f"cpe:2.3:{part}:{_esc(vendor)}:{_esc(product)}:{_esc(version)}:*:*:*:*:*:*:*"
             if cpe_str not in seen:
                 seen.add(cpe_str)
                 results.append(
@@ -529,6 +647,8 @@ class CPEDictionaryResolver:
                         u_prod,
                         flags=re.I,
                     )
+                    if m_ver and slugify_cpe(u_prod) in self.product_to_vendors:
+                        m_ver = None  # the NVD has this full name (e.g. freelance_2019): do not cut a version off it
                     if m_ver:
                         extracted_v = m_ver.group(1).strip()
                         if u_ver in ("-", "", "*"):
@@ -578,6 +698,8 @@ class CPEDictionaryResolver:
                     else:
                         add_cpe(c_part, c_v_slug, c_p_slug, v_norm, c_src)
 
+        if nvd_firmware_names:
+            results = self._merge_firmware_names(results, raw_source_text)
         return results
 
 

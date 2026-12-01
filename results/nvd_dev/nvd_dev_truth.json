@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "D001",
+  "input": "Intel NUC10I3FNKN FIRMWARE FNCML357.0059",
+  "part": "o",
+  "vendor": "intel",
+  "product": "nuc10i3fnkn_firmware",
+  "version": "fncml357.0059"
+ },
+ {
+  "id": "D002",
+  "input": "Microsoft Surface Go 2 1901 Firmware",
+  "part": "o",
+  "vendor": "microsoft",
+  "product": "surface_go_2_1901_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D003",
+  "input": "Intel Xeon Gold 5420+",
+  "part": "h",
+  "vendor": "intel",
+  "product": "xeon_gold_5420\\+",
+  "version": "-"
+ },
+ {
+  "id": "D004",
+  "input": "SHDesigns Resident Download Manager",
+  "part": "a",
+  "vendor": "shdesigns",
+  "product": "resident_download_manager",
+  "version": "-"
+ },
+ {
+  "id": "D005",
+  "input": "NXP Kinetis K8x -",
+  "part": "h",
+  "vendor": "nxp",
+  "product": "kinetis_k8x",
+  "version": "-"
+ },
+ {
+  "id": "D006",
+  "input": "Red Hat JBoss Data Virtualization & Services 6.1.3",
+  "part": "a",
+  "vendor": "redhat",
+  "product": "jboss_data_virtualization_\\&_services",
+  "version": "6.1.3"
+ },
+ {
+  "id": "D007",
+  "input": "Unisoc S8021",
+  "part": "h",
+  "vendor": "unisoc",
+  "product": "s8021",
+  "version": "-"
+ },
+ {
+  "id": "D008",
+  "input": "HPE OFFICECONNECT 1920S 8G PPOE+ FIRMWARE Pd.02.22",
+  "part": "o",
+  "vendor": "hpe",
+  "product": "officeconnect_1920s_8g_ppoe\\+_firmware",
+  "version": "pd.02.22"
+ },
+ {
+  "id": "D009",
+  "input": "Siemens SIPROTEC Compact Model",
+  "part": "h",
+  "vendor": "siemens",
+  "product": "siprotec_compact_model",
+  "version": "-"
+ },
+ {
+  "id": "D010",
+  "input": "Siemens CCID1445-DN28 Firmware",
+  "part": "o",
+  "vendor": "siemens",
+  "product": "ccid1445-dn28_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D011",
+  "input": "Mediatek MT9667",
+  "part": "h",
+  "vendor": "mediatek",
+  "product": "mt9667",
+  "version": "-"
+ },
+ {
+  "id": "D012",
+  "input": "Dell PRECISION 7960 TOWER FIRMWARE 2.10.0",
+  "part": "o",
+  "vendor": "dell",
+  "product": "precision_7960_tower_firmware",
+  "version": "2.10.0"
+ },
+ {
+  "id": "D013",
+  "input": "AWPLIFE Contact Form Widget 1.0.9 for WordPress",
+  "part": "a",
+  "vendor": "awplife",
+  "product": "contact_form_widget",
+  "version": "1.0.9"
+ },
+ {
+  "id": "D014",
+  "input": "Inateck BCST-60",
+  "part": "h",
+  "vendor": "inateck",
+  "product": "bcst-60",
+  "version": "-"
+ },
+ {
+  "id": "D015",
+  "input": "ashamil OPSI Israel Domestic Shipments 1.10.0 for WordPress",
+  "part": "a",
+  "vendor": "ashamil",
+  "product": "opsi_israel_domestic_shipments",
+  "version": "1.10.0"
+ },
+ {
+  "id": "D016",
+  "input": "Mitel 6873I SIP Firmware 5.1.0.8016",
+  "part": "o",
+  "vendor": "mitel",
+  "product": "6873i_sip_firmware",
+  "version": "5.1.0.8016"
+ },
+ {
+  "id": "D017",
+  "input": "Zyxel P-660HW V3 Firmware",
+  "part": "o",
+  "vendor": "zyxel",
+  "product": "p-660hw_v3_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D018",
+  "input": "Lenovo S340-15IML",
+  "part": "h",
+  "vendor": "lenovo",
+  "product": "s340-15iml",
+  "version": "-"
+ },
+ {
+  "id": "D019",
+  "input": "Trimble Infrastructure GNSS Series Receiver NetR3",
+  "part": "h",
+  "vendor": "trimble",
+  "product": "infrastructure_gnss_series_receiver_netr3",
+  "version": "-"
+ },
+ {
+  "id": "D020",
+  "input": "Super Micro X11SSN-L-001 Firmware 3.17.02",
+  "part": "o",
+  "vendor": "supermicro",
+  "product": "x11ssn-l-001_firmware",
+  "version": "3.17.02"
+ },
+ {
+  "id": "D021",
+  "input": "Zyxel VMG3925-B10B",
+  "part": "h",
+  "vendor": "zyxel",
+  "product": "vmg3925-b10b",
+  "version": "-"
+ },
+ {
+  "id": "D022",
+  "input": "Splunk Enterprise Security 7.1.0",
+  "part": "a",
+  "vendor": "splunk",
+  "product": "enterprise_security",
+  "version": "7.1.0"
+ },
+ {
+  "id": "D023",
+  "input": "Ruijie RG-RAP2260(F) Firmware AP 3.0(1)b11p218",
+  "part": "o",
+  "vendor": "ruijie",
+  "product": "rg-rap2260\\(f\\)_firmware",
+  "version": "ap_3.0\\(1\\)b11p218"
+ },
+ {
+  "id": "D024",
+  "input": "HashiCorp Terraform 0.1.0 for AWS",
+  "part": "a",
+  "vendor": "hashicorp",
+  "product": "terraform",
+  "version": "0.1.0"
+ },
+ {
+  "id": "D025",
+  "input": "Lexmark XM7370 FIRMWARE MXTGW.076.294",
+  "part": "o",
+  "vendor": "lexmark",
+  "product": "xm7370_firmware",
+  "version": "mxtgw.076.294"
+ },
+ {
+  "id": "D026",
+  "input": "HP ProLiant  DL2X170H G6",
+  "part": "h",
+  "vendor": "hp",
+  "product": "proliant_dl2x170h_g6",
+  "version": "-"
+ },
+ {
+  "id": "D027",
+  "input": "TOSHIBA TEC e-STUDIO 655",
+  "part": "h",
+  "vendor": "toshibatec",
+  "product": "e-studio-655",
+  "version": "-"
+ },
+ {
+  "id": "D028",
+  "input": "Milesight MS-N1004-UPC Firmware 73.9.0.18-r2",
+  "part": "o",
+  "vendor": "milesight",
+  "product": "ms-n1004-upc_firmware",
+  "version": "73.9.0.18-r2"
+ },
+ {
+  "id": "D029",
+  "input": "Epson PM-T960",
+  "part": "h",
+  "vendor": "epson",
+  "product": "pm-t960",
+  "version": "-"
+ },
+ {
+  "id": "D030",
+  "input": "Sprecher-automation SPRECON-E-P DS6-0",
+  "part": "h",
+  "vendor": "sprecher-automation",
+  "product": "sprecon-e-p_ds6-0",
+  "version": "-"
+ },
+ {
+  "id": "D031",
+  "input": "playcomo Little Dragons (aka com.playcomo.dragongame) for Android 1.0.256",
+  "part": "a",
+  "vendor": "playcomo",
+  "product": "little_dragons",
+  "version": "1.0.256"
+ },
+ {
+  "id": "D032",
+  "input": "Backdrop CMS Backdrop 1.0.0",
+  "part": "a",
+  "vendor": "backdropcms",
+  "product": "backdrop",
+  "version": "1.0.0"
+ },
+ {
+  "id": "D033",
+  "input": "Advantech EKI-1321 Series Firmware 1.96",
+  "part": "o",
+  "vendor": "advantech",
+  "product": "eki-1321_series_firmware",
+  "version": "1.96"
+ },
+ {
+  "id": "D034",
+  "input": "HP JD663B MSR20-21 Router",
+  "part": "h",
+  "vendor": "hp",
+  "product": "jd663b",
+  "version": "-"
+ },
+ {
+  "id": "D035",
+  "input": "FUJIFILM DocuCentre-VI C2271 Firmware",
+  "part": "o",
+  "vendor": "fujifilm",
+  "product": "docucentre-vi_c2271_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D036",
+  "input": "Cisco Catalyst 1000-24T-4G-L",
+  "part": "h",
+  "vendor": "cisco",
+  "product": "catalyst_1000-24t-4g-l",
+  "version": "-"
+ },
+ {
+  "id": "D037",
+  "input": "Samsung FGN2222-CD",
+  "part": "h",
+  "vendor": "samsung",
+  "product": "fgn2222-cd",
+  "version": "-"
+ },
+ {
+  "id": "D038",
+  "input": "Web-Empowered Church Team WEC Discussion Forum extension (wec_discussion) for TYPO3 1.6.0",
+  "part": "a",
+  "vendor": "webempoweredchurch",
+  "product": "wec_discussion",
+  "version": "1.6.0"
+ },
+ {
+  "id": "D039",
+  "input": "BSS Continuity CMS Project BSS Continuity CMS 4.2.22640.0",
+  "part": "a",
+  "vendor": "bss_continuity_cms_project",
+  "product": "bss_continuty_cms",
+  "version": "4.2.22640.0"
+ },
+ {
+  "id": "D040",
+  "input": "Cisco TelePresence System 3010",
+  "part": "h",
+  "vendor": "cisco",
+  "product": "telepresence_system_3010",
+  "version": "-"
+ },
+ {
+  "id": "D041",
+  "input": "ThemeREX Kids Care 3.0.5 for WordPress",
+  "part": "a",
+  "vendor": "themerex",
+  "product": "kids_care",
+  "version": "3.0.5"
+ },
+ {
+  "id": "D042",
+  "input": "13enforme 13enforme CMS 1.0",
+  "part": "a",
+  "vendor": "13enforme",
+  "product": "13enforme_cms",
+  "version": "1.0"
+ },
+ {
+  "id": "D043",
+  "input": "Qualcomm IPQ8078A Firmware",
+  "part": "o",
+  "vendor": "qualcomm",
+  "product": "ipq8078a_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D044",
+  "input": "Epson WebConfig",
+  "part": "a",
+  "vendor": "epson",
+  "product": "webconfig",
+  "version": "-"
+ },
+ {
+  "id": "D045",
+  "input": "RegistrationMagic 4.6.0.0 for WordPress",
+  "part": "a",
+  "vendor": "registrationmagic",
+  "product": "registrationmagic",
+  "version": "4.6.0.0"
+ },
+ {
+  "id": "D046",
+  "input": "ACal Project ACal 1.7.2",
+  "part": "a",
+  "vendor": "acal_project",
+  "product": "acal",
+  "version": "1.7.2"
+ },
+ {
+  "id": "D047",
+  "input": "Fujitsu PRIMERGY GX2570 M6 Firmware 1.9",
+  "part": "o",
+  "vendor": "fujitsu",
+  "product": "primergy_gx2570_m6_firmware",
+  "version": "1.9"
+ },
+ {
+  "id": "D048",
+  "input": "Loaded Commerce Loaded7",
+  "part": "a",
+  "vendor": "loadedcommerce",
+  "product": "loaded7",
+  "version": "-"
+ },
+ {
+  "id": "D049",
+  "input": "Advanced Micro Devices (AMD) Ryzen 7 Pro 7840H Firmware PhoenixPI-FP8-FP7 PI 1.0.0.1G",
+  "part": "o",
+  "vendor": "amd",
+  "product": "ryzen_7_pro_7840h_firmware",
+  "version": "phoenixpi-fp8-fp7_pi_1.0.0.1g"
+ },
+ {
+  "id": "D050",
+  "input": "Dell Precision Optimizer 3.5.5.0",
+  "part": "a",
+  "vendor": "dell",
+  "product": "precision_optimizer",
+  "version": "3.5.5.0"
+ },
+ {
+  "id": "D051",
+  "input": "Thrive Themes Thrive Headline Optimizer 1.3.7.3 for WordPress",
+  "part": "a",
+  "vendor": "thrivethemes",
+  "product": "thrive_headline_optimizer",
+  "version": "1.3.7.3"
+ },
+ {
+  "id": "D052",
+  "input": "Lenovo ThinkBook 14 G2 ARE",
+  "part": "h",
+  "vendor": "lenovo",
+  "product": "thinkbook_14_g2_are",
+  "version": "-"
+ },
+ {
+  "id": "D053",
+  "input": "Samsung SS204G FIRMWARE",
+  "part": "o",
+  "vendor": "samsung",
+  "product": "ss204g_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D054",
+  "input": "One Identity Cloud Access Manager 7.0",
+  "part": "a",
+  "vendor": "oneidentity",
+  "product": "cloud_access_manager",
+  "version": "7.0"
+ },
+ {
+  "id": "D055",
+  "input": "Coderium SoundEngine 5.21 Free Edition",
+  "part": "a",
+  "vendor": "coderium",
+  "product": "soundengine",
+  "version": "5.21"
+ },
+ {
+  "id": "D056",
+  "input": "Armagetronad Armagetron 0.2.6.0",
+  "part": "a",
+  "vendor": "armagetronad",
+  "product": "armagetron",
+  "version": "0.2.6.0"
+ },
+ {
+  "id": "D057",
+  "input": "Brother DCP-L2540DW(JPN) Firmware",
+  "part": "o",
+  "vendor": "brother",
+  "product": "dcp-l2540dw\\(jpn\\)_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D058",
+  "input": "Draytek Virgor2862ln -",
+  "part": "h",
+  "vendor": "draytek",
+  "product": "virgor2862ln",
+  "version": "-"
+ },
+ {
+  "id": "D059",
+  "input": "Logitech Webcam Software 12.0.1280",
+  "part": "a",
+  "vendor": "logitech",
+  "product": "webcam_software",
+  "version": "12.0.1280"
+ },
+ {
+  "id": "D060",
+  "input": "Ricoh SP 212SUw Firmware 1.07",
+  "part": "o",
+  "vendor": "ricoh",
+  "product": "sp_212suw_firmware",
+  "version": "1.07"
+ },
+ {
+  "id": "D061",
+  "input": "Hikvision DS-K1T671MF",
+  "part": "h",
+  "vendor": "hikvision",
+  "product": "ds-k1t671mf",
+  "version": "-"
+ },
+ {
+  "id": "D062",
+  "input": "SonicWall TZ 600P",
+  "part": "h",
+  "vendor": "sonicwall",
+  "product": "tz_600p",
+  "version": "-"
+ },
+ {
+  "id": "D063",
+  "input": "QNAP QSW-M2108-2C Firmware 1.0.2",
+  "part": "o",
+  "vendor": "qnap",
+  "product": "qsw-m2108-2c_firmware",
+  "version": "1.0.2"
+ },
+ {
+  "id": "D064",
+  "input": "NETGEAR FVS318GV2 Firmware 4.3-3.6",
+  "part": "o",
+  "vendor": "netgear",
+  "product": "fvs318gv2_firmware",
+  "version": "4.3-3.6"
+ },
+ {
+  "id": "D065",
+  "input": "Advantech EKI-1321",
+  "part": "h",
+  "vendor": "advantech",
+  "product": "eki-1321",
+  "version": "-"
+ },
+ {
+  "id": "D066",
+  "input": "Nuvoton NPCM710R",
+  "part": "h",
+  "vendor": "nuvoton",
+  "product": "npcm710r",
+  "version": "-"
+ },
+ {
+  "id": "D067",
+  "input": "BulkGate SMS Plugin for Woocommerce 3.0.2 for WordPress",
+  "part": "a",
+  "vendor": "bulkgate",
+  "product": "sms_plugin_for_woocommerce",
+  "version": "3.0.2"
+ },
+ {
+  "id": "D068",
+  "input": "Advanced Micro Devices (AMD) EPYC EMBEDDED 7702 FIRMWARE",
+  "part": "o",
+  "vendor": "amd",
+  "product": "epyc_embedded_7702_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D069",
+  "input": "Brother MFC-L5902DW Firmware",
+  "part": "o",
+  "vendor": "brother",
+  "product": "mfc-l5902dw_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D070",
+  "input": "Trifecta Tech Sudo 0.2.0 for Rust",
+  "part": "a",
+  "vendor": "trifectatech",
+  "product": "sudo",
+  "version": "0.2.0"
+ },
+ {
+  "id": "D071",
+  "input": "Open Source Point of Sale 2.2.2",
+  "part": "a",
+  "vendor": "opensourcepos",
+  "product": "open_source_point_of_sale",
+  "version": "2.2.2"
+ },
+ {
+  "id": "D072",
+  "input": "Phillips Gemini 882160",
+  "part": "h",
+  "vendor": "phillips",
+  "product": "gemini_882160",
+  "version": "-"
+ },
+ {
+  "id": "D073",
+  "input": "Contec (CONPROSYS) CPS-MC341-ADSC1-111",
+  "part": "h",
+  "vendor": "contec",
+  "product": "cps-mc341-adsc1-111",
+  "version": "-"
+ },
+ {
+  "id": "D074",
+  "input": "WAGO 762-4205/8000-001",
+  "part": "h",
+  "vendor": "wago",
+  "product": "762-4205\\/8000-001",
+  "version": "-"
+ },
+ {
+  "id": "D075",
+  "input": "Poly Studio X30",
+  "part": "h",
+  "vendor": "poly",
+  "product": "studio_x30",
+  "version": "-"
+ },
+ {
+  "id": "D076",
+  "input": "Rubetek RV-3411",
+  "part": "h",
+  "vendor": "rubetek",
+  "product": "rv-3411",
+  "version": "-"
+ },
+ {
+  "id": "D077",
+  "input": "ASUS ROG STRIX Z370-G GAMING Firmware",
+  "part": "o",
+  "vendor": "asus",
+  "product": "rog_strix_z370-g_gaming_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D078",
+  "input": "Cypress CYW43438KUBGT",
+  "part": "h",
+  "vendor": "cypress",
+  "product": "cyw43438kubgt",
+  "version": "-"
+ },
+ {
+  "id": "D079",
+  "input": "Mitsubishi Electric MSZ-LN25/35/50/60VG2V-ER3",
+  "part": "h",
+  "vendor": "mitsubishielectric",
+  "product": "msz-ln25\\/35\\/50\\/60vg2v-er3",
+  "version": "-"
+ },
+ {
+  "id": "D080",
+  "input": "Yamaha RT140e 6.01.06",
+  "part": "o",
+  "vendor": "yamaha",
+  "product": "rt140e",
+  "version": "6.01.06"
+ },
+ {
+  "id": "D081",
+  "input": "Bluspark BLUVOYIX",
+  "part": "a",
+  "vendor": "blusparkglobal",
+  "product": "bluvoyix",
+  "version": "-"
+ },
+ {
+  "id": "D082",
+  "input": "Nippon Telegraph and Telephone West Corporation PR-S300HI",
+  "part": "h",
+  "vendor": "ntt-west",
+  "product": "pr-s300hi",
+  "version": "-"
+ },
+ {
+  "id": "D083",
+  "input": "IBM Informix JDBC 4.10",
+  "part": "a",
+  "vendor": "ibm",
+  "product": "informix_jdbc",
+  "version": "4.10"
+ },
+ {
+  "id": "D084",
+  "input": "EMC Documentum Records Manager 6.7",
+  "part": "a",
+  "vendor": "emc",
+  "product": "documentum_records_manager",
+  "version": "6.7"
+ },
+ {
+  "id": "D085",
+  "input": "Altus Nexto NX3020 Firmware 1.8.3.0",
+  "part": "o",
+  "vendor": "altus",
+  "product": "nexto_nx3020_firmware",
+  "version": "1.8.3.0"
+ },
+ {
+  "id": "D086",
+  "input": "D-Link DAP-1350 firmware 1.10",
+  "part": "o",
+  "vendor": "d-link",
+  "product": "dap-1350_firmware",
+  "version": "1.10"
+ },
+ {
+  "id": "D087",
+  "input": "Moxa PT-7828-F-48-HV",
+  "part": "h",
+  "vendor": "moxa",
+  "product": "pt-7828-f-48-hv",
+  "version": "-"
+ },
+ {
+  "id": "D088",
+  "input": "Huawei Ec156 Firmware V200R003B009D05SP03C1014",
+  "part": "o",
+  "vendor": "huawei",
+  "product": "ec156_firmware",
+  "version": "v200r003b009d05sp03c1014"
+ },
+ {
+  "id": "D089",
+  "input": "Computer Associates eTrust Audit DataTools 1.5 SP2",
+  "part": "a",
+  "vendor": "ca",
+  "product": "etrust_audit_datatools",
+  "version": "1.5"
+ },
+ {
+  "id": "D090",
+  "input": "EM-HTTP-Request Project EM-HTTP-Request 1.0.0",
+  "part": "a",
+  "vendor": "em-http-request_project",
+  "product": "em-http-request",
+  "version": "1.0.0"
+ },
+ {
+  "id": "D091",
+  "input": "Sanitize Project Sanitize 1.0.0 for Ruby",
+  "part": "a",
+  "vendor": "sanitize_project",
+  "product": "sanitize",
+  "version": "1.0.0"
+ },
+ {
+  "id": "D092",
+  "input": "Inova Partner 5.0.5",
+  "part": "a",
+  "vendor": "inova-software",
+  "product": "inova_partner",
+  "version": "5.0.5"
+ },
+ {
+  "id": "D093",
+  "input": "D-Link DGS-1100-10MPP",
+  "part": "h",
+  "vendor": "dlink",
+  "product": "dgs-1100-10mpp",
+  "version": "-"
+ },
+ {
+  "id": "D094",
+  "input": "Sharp MX-B376W",
+  "part": "h",
+  "vendor": "sharp",
+  "product": "mx-b376w",
+  "version": "-"
+ },
+ {
+  "id": "D095",
+  "input": "PTZOptics PT20X-4K-XX-G3",
+  "part": "h",
+  "vendor": "ptzoptics",
+  "product": "pt20x-4k-xx-g3",
+  "version": "-"
+ },
+ {
+  "id": "D096",
+  "input": "LS Electric XGF-PD1H Firmware",
+  "part": "o",
+  "vendor": "ls-electric",
+  "product": "xgf-pd1h_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D097",
+  "input": "Hikvision DS-2TD4136T-9 Firmware",
+  "part": "o",
+  "vendor": "hikvision",
+  "product": "ds-2td4136t-9_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D098",
+  "input": "Oracle Financial Services Crime And Compliance Investigation Hub 20.1.2",
+  "part": "a",
+  "vendor": "oracle",
+  "product": "financial_services_crime_and_compliance_investigation_hub",
+  "version": "20.1.2"
+ },
+ {
+  "id": "D099",
+  "input": "BageCMS 3.1.0",
+  "part": "a",
+  "vendor": "bagesoft",
+  "product": "bagecms",
+  "version": "3.1.0"
+ },
+ {
+  "id": "D100",
+  "input": "Satoshilabs Trezor One Firmware 1.9.1",
+  "part": "o",
+  "vendor": "satoshilabs",
+  "product": "trezor_one_firmware",
+  "version": "1.9.1"
+ },
+ {
+  "id": "D101",
+  "input": "ANTlabs InnGate IG 3101",
+  "part": "h",
+  "vendor": "antlabs",
+  "product": "inngate_ig_3101",
+  "version": "-"
+ },
+ {
+  "id": "D102",
+  "input": "oretnom23 Online Exam System 1.0",
+  "part": "a",
+  "vendor": "oretnom23",
+  "product": "online_exam_system",
+  "version": "1.0"
+ },
+ {
+  "id": "D103",
+  "input": "Jxplorer 3.2.1",
+  "part": "a",
+  "vendor": "jxplorer",
+  "product": "jxplorer",
+  "version": "3.2.1"
+ },
+ {
+  "id": "D104",
+  "input": "Huawei MediaPad M3 Firmware BTV-W09C128B355CUSTC128D001",
+  "part": "o",
+  "vendor": "huawei",
+  "product": "mediapad_m3_firmware",
+  "version": "btv-w09c128b353custc128d001"
+ },
+ {
+  "id": "D105",
+  "input": "Microsoft Azure Networking",
+  "part": "a",
+  "vendor": "microsoft",
+  "product": "azure_networking",
+  "version": "-"
+ },
+ {
+  "id": "D106",
+  "input": "Sony SNC-ZB550",
+  "part": "h",
+  "vendor": "sony",
+  "product": "snc-zb550",
+  "version": "-"
+ },
+ {
+  "id": "D107",
+  "input": "Qualcomm PMK8001 Firmware",
+  "part": "o",
+  "vendor": "qualcomm",
+  "product": "pmk8001_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D108",
+  "input": "D-Link DNS-1200-05",
+  "part": "h",
+  "vendor": "dlink",
+  "product": "dns-1200-05",
+  "version": "-"
+ },
+ {
+  "id": "D109",
+  "input": "Naver Cloud Explorer 2.2.2.11",
+  "part": "a",
+  "vendor": "naver",
+  "product": "cloud_explorer",
+  "version": "2.2.2.11"
+ },
+ {
+  "id": "D110",
+  "input": "Facebook Instagram 128.0.0.26.128 for Android",
+  "part": "a",
+  "vendor": "facebook",
+  "product": "instagram",
+  "version": "128.0.0.26.128"
+ },
+ {
+  "id": "D111",
+  "input": "Buffalo BS-GS2016P",
+  "part": "h",
+  "vendor": "buffalo",
+  "product": "bs-gs2016p",
+  "version": "-"
+ },
+ {
+  "id": "D112",
+  "input": "AxiomThemes Heart 1.0 for WordPress",
+  "part": "a",
+  "vendor": "axiomthemes",
+  "product": "heart",
+  "version": "1.0"
+ },
+ {
+  "id": "D113",
+  "input": "PremiumWPSuite Easy Redirect Manager 02.12-17 for WordPress",
+  "part": "a",
+  "vendor": "premiumwpsuite",
+  "product": "easy_redirect_manager",
+  "version": "02.12-17"
+ },
+ {
+  "id": "D114",
+  "input": "Mitsubishi MELSEC IQ-R R02 CPU",
+  "part": "h",
+  "vendor": "mitsubishi",
+  "product": "melsec_iq-r_r02_cpu",
+  "version": "-"
+ },
+ {
+  "id": "D115",
+  "input": "Mediaburst Booking Calendar 1.0.0 for WordPress",
+  "part": "a",
+  "vendor": "mediaburst",
+  "product": "booking_calendar",
+  "version": "1.0.0"
+ },
+ {
+  "id": "D116",
+  "input": "Ribbon Communications SONUS SBC 2000",
+  "part": "h",
+  "vendor": "ribboncommunications",
+  "product": "sonus_sbc_2000",
+  "version": "-"
+ },
+ {
+  "id": "D117",
+  "input": "NETGEAR JNR3300 Firmware 2017-01-06",
+  "part": "o",
+  "vendor": "netgear",
+  "product": "jnr3300_firmware",
+  "version": "2017-01-06"
+ },
+ {
+  "id": "D118",
+  "input": "Digital Arts Inc. i-filter Installer 1.0.8.1",
+  "part": "a",
+  "vendor": "daj",
+  "product": "i-filter_installer",
+  "version": "1.0.8.1"
+ },
+ {
+  "id": "D119",
+  "input": "Sharp BP-C535WD Firmware",
+  "part": "o",
+  "vendor": "sharp",
+  "product": "bp-c535wd_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D120",
+  "input": "Sony Sony Network Camera SNC-P5",
+  "part": "h",
+  "vendor": "sony",
+  "product": "sony_network_camera_snc-p5",
+  "version": "-"
+ },
+ {
+  "id": "D121",
+  "input": "Panasonic Eluga Z1 Pro Firmware 2020-04-10",
+  "part": "o",
+  "vendor": "panasonic",
+  "product": "eluga_z1_pro_firmware",
+  "version": "2020-04-10"
+ },
+ {
+  "id": "D122",
+  "input": "Avira Free Security Suite 8.3.54.138 for Windows",
+  "part": "a",
+  "vendor": "avira",
+  "product": "avira_free_security_suite",
+  "version": "8.3.54.138"
+ },
+ {
+  "id": "D123",
+  "input": "Ricoh SP 320DN",
+  "part": "h",
+  "vendor": "ricoh",
+  "product": "sp_320dn",
+  "version": "-"
+ },
+ {
+  "id": "D124",
+  "input": "Red Hat Migration Toolkit for Runtimes -",
+  "part": "a",
+  "vendor": "redhat",
+  "product": "migration_toolkit_for_runtimes",
+  "version": "-"
+ },
+ {
+  "id": "D125",
+  "input": "IBM Engineering Lifecycle Optimization - Engineering Insights 6.0",
+  "part": "a",
+  "vendor": "ibm",
+  "product": "engineering_lifecycle_optimization_-_engineering_insights",
+  "version": "6.0"
+ },
+ {
+  "id": "D126",
+  "input": "Moxa AWK-1131A Firmware",
+  "part": "o",
+  "vendor": "moxa",
+  "product": "awk-1131a_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D127",
+  "input": "Juniper EX8200",
+  "part": "h",
+  "vendor": "juniper",
+  "product": "ex8200",
+  "version": "-"
+ },
+ {
+  "id": "D128",
+  "input": "WPDeveloper Essential Blocks Pro 1.1.1 for WordPress",
+  "part": "a",
+  "vendor": "wpdeveloper",
+  "product": "essential_blocks_pro",
+  "version": "1.1.1"
+ },
+ {
+  "id": "D129",
+  "input": "PyBB Project PyBB 0.1.0",
+  "part": "a",
+  "vendor": "pybb_project",
+  "product": "pybb",
+  "version": "0.1.0"
+ },
+ {
+  "id": "D130",
+  "input": "Lexmark CX431 FIRMWARE CXLBN.076.294",
+  "part": "o",
+  "vendor": "lexmark",
+  "product": "cx431_firmware",
+  "version": "cxlbn.076.294"
+ },
+ {
+  "id": "D131",
+  "input": "Mangboard Commerce 1.3.8",
+  "part": "a",
+  "vendor": "mangboard",
+  "product": "commerce",
+  "version": "1.3.8"
+ },
+ {
+  "id": "D132",
+  "input": "Finder Project Finder 6.x-1.0 Alpha 1 for Drupal",
+  "part": "a",
+  "vendor": "finder_project",
+  "product": "finder",
+  "version": "6.x-1.0"
+ },
+ {
+  "id": "D133",
+  "input": "Aiven Klaw 1.0.0",
+  "part": "a",
+  "vendor": "aiven",
+  "product": "klaw",
+  "version": "1.0.0"
+ },
+ {
+  "id": "D134",
+  "input": "TP-Link TL-WDR4300 Firmware 1.0",
+  "part": "o",
+  "vendor": "tp-link",
+  "product": "tl-wdr4300_firmware",
+  "version": "1.0"
+ },
+ {
+  "id": "D135",
+  "input": "GE Healthcare Signa Vibrant",
+  "part": "h",
+  "vendor": "gehealthcare",
+  "product": "signa_vibrant",
+  "version": "-"
+ },
+ {
+  "id": "D136",
+  "input": "Avant Browser 10.1 Build 17",
+  "part": "a",
+  "vendor": "avantbrowser",
+  "product": "avant_browser",
+  "version": "10.1"
+ },
+ {
+  "id": "D137",
+  "input": "ActiveState ActivePerl 5.10.1002",
+  "part": "a",
+  "vendor": "activestate",
+  "product": "activeperl",
+  "version": "5.10.1002"
+ },
+ {
+  "id": "D138",
+  "input": "Omron CP2E-N40DT-A",
+  "part": "h",
+  "vendor": "omron",
+  "product": "cp2e-n40dt-a",
+  "version": "-"
+ },
+ {
+  "id": "D139",
+  "input": "Xerox Document Centre 332",
+  "part": "h",
+  "vendor": "xerox",
+  "product": "document_centre_332",
+  "version": "-"
+ },
+ {
+  "id": "D140",
+  "input": "FUJIFILM Apeos 3560 GK",
+  "part": "h",
+  "vendor": "fujifilm",
+  "product": "apeos_3560_gk",
+  "version": "-"
+ },
+ {
+  "id": "D141",
+  "input": "Field as Block Project Field as Block 7.x-1.0 for Drupal",
+  "part": "a",
+  "vendor": "field_as_block_project",
+  "product": "field_as_block",
+  "version": "7.x-1.0"
+ },
+ {
+  "id": "D142",
+  "input": "Supermicro X10sle-hf Firmware 3.83",
+  "part": "o",
+  "vendor": "supermicro",
+  "product": "x10sle-hf_firmware",
+  "version": "3.83"
+ },
+ {
+  "id": "D143",
+  "input": "JDM Lifestyle project JDM Lifestyle (aka com.hondatech) for android 6.4",
+  "part": "a",
+  "vendor": "jdm_lifestyle_project",
+  "product": "jdm_lifestyle",
+  "version": "6.4"
+ },
+ {
+  "id": "D144",
+  "input": "atastefromheaven Angel Reigns (aka com.conduit.app_dab60e7bd60d4f23a14b3fb7357f9dcd.app) for android 1.2.6.185",
+  "part": "a",
+  "vendor": "atastefromheaven",
+  "product": "angel_reigns",
+  "version": "1.2.6.185"
+ },
+ {
+  "id": "D145",
+  "input": "BD Rowa Pouch Packaging Systems Firmware",
+  "part": "o",
+  "vendor": "bd",
+  "product": "rowa_pouch_packaging_systems_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D146",
+  "input": "123.chat 123.chat 1.3.1 for WordPress",
+  "part": "a",
+  "vendor": "123.chat",
+  "product": "123.chat",
+  "version": "1.3.1"
+ },
+ {
+  "id": "D147",
+  "input": "Logitech Erlt 1.20.137",
+  "part": "a",
+  "vendor": "logitech",
+  "product": "erlt",
+  "version": "1.20.137"
+ },
+ {
+  "id": "D148",
+  "input": "aiCorporation RiskNet Acquirer 6.0",
+  "part": "a",
+  "vendor": "aicorporation",
+  "product": "risknet_acquirer",
+  "version": "6.0"
+ },
+ {
+  "id": "D149",
+  "input": "Teradata Pci Configurator 1.2.1.0",
+  "part": "a",
+  "vendor": "teradata",
+  "product": "pci_configurator",
+  "version": "1.2.1.0"
+ },
+ {
+  "id": "D150",
+  "input": "Optoma WPS Pro Firmware 1.0.0.5",
+  "part": "o",
+  "vendor": "optoma",
+  "product": "wps-pro_firmware",
+  "version": "1.0.0.5"
+ },
+ {
+  "id": "D151",
+  "input": "Rems Qr Code Login System 1.0",
+  "part": "a",
+  "vendor": "rems",
+  "product": "qr_code_login_system",
+  "version": "1.0"
+ },
+ {
+  "id": "D152",
+  "input": "OMRON NJ501-R320",
+  "part": "h",
+  "vendor": "omron",
+  "product": "nj501-r320",
+  "version": "-"
+ },
+ {
+  "id": "D153",
+  "input": "1000projects Bookstore Management System 1.0",
+  "part": "a",
+  "vendor": "1000projects",
+  "product": "bookstore_management_system",
+  "version": "1.0"
+ },
+ {
+  "id": "D154",
+  "input": "ASUS RS720A-E9-RS12V2",
+  "part": "h",
+  "vendor": "asus",
+  "product": "rs720a-e9-rs12v2",
+  "version": "-"
+ },
+ {
+  "id": "D155",
+  "input": "Autodesk Material Library 2011 2.0.0.49",
+  "part": "a",
+  "vendor": "autodesk",
+  "product": "material_library_2011",
+  "version": "2.0.0.49"
+ },
+ {
+  "id": "D156",
+  "input": "Texas Instruments CC1350",
+  "part": "h",
+  "vendor": "ti",
+  "product": "cc1350",
+  "version": "-"
+ },
+ {
+  "id": "D157",
+  "input": "Former Project Former 1.0.0",
+  "part": "a",
+  "vendor": "former_project",
+  "product": "former",
+  "version": "1.0.0"
+ },
+ {
+  "id": "D158",
+  "input": "Indihiang Web Log Analyzer 1.0",
+  "part": "a",
+  "vendor": "indihiang",
+  "product": "web_log_analyzer",
+  "version": "1.0"
+ },
+ {
+  "id": "D159",
+  "input": "STMicroelectronics STM32L4A6ZG",
+  "part": "h",
+  "vendor": "st",
+  "product": "stm32l4a6zg",
+  "version": "-"
+ },
+ {
+  "id": "D160",
+  "input": "STMicroelectronics STM32F1",
+  "part": "h",
+  "vendor": "st",
+  "product": "stm32f1",
+  "version": "-"
+ },
+ {
+  "id": "D161",
+  "input": "dahuasecurity DVR5816",
+  "part": "h",
+  "vendor": "dahuasecurity",
+  "product": "dvr5816",
+  "version": "-"
+ },
+ {
+  "id": "D162",
+  "input": "SMA Sunny Central 900CP XT Firmware",
+  "part": "o",
+  "vendor": "sma",
+  "product": "sunny_central_900cp_xt_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D163",
+  "input": "Crestron Dm-nvx-dir-80 1.0.1.788",
+  "part": "o",
+  "vendor": "crestron",
+  "product": "dm-nvx-dir-80",
+  "version": "1.0.1.788"
+ },
+ {
+  "id": "D164",
+  "input": "Xiongmaitech IPG-53H20PL-S Firmware",
+  "part": "o",
+  "vendor": "xiongmaitech",
+  "product": "ipg-53h20pl-s_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D165",
+  "input": "FiberHome FENGINE 52T-S",
+  "part": "h",
+  "vendor": "fiberhome",
+  "product": "fengine_52t-s",
+  "version": "-"
+ },
+ {
+  "id": "D166",
+  "input": "Adobe Contribute 2",
+  "part": "a",
+  "vendor": "adobe",
+  "product": "contribute",
+  "version": "2"
+ },
+ {
+  "id": "D167",
+  "input": "Softmed Software SelfPatron 2.0",
+  "part": "a",
+  "vendor": "softmedyazilim",
+  "product": "selfpatron",
+  "version": "2.0"
+ },
+ {
+  "id": "D168",
+  "input": "Wave Embassy Security Setup 4.0.0.90",
+  "part": "a",
+  "vendor": "wave",
+  "product": "embassy_security_setup",
+  "version": "4.0.0.90"
+ },
+ {
+  "id": "D169",
+  "input": "Schneider-electric Net5508 -",
+  "part": "h",
+  "vendor": "schneider-electric",
+  "product": "net5508",
+  "version": "-"
+ },
+ {
+  "id": "D170",
+  "input": "Axis Communications P3224-LVE MK II Firmware 8.20.1",
+  "part": "o",
+  "vendor": "axis",
+  "product": "p3224-lve_mk_ii_firmware",
+  "version": "8.20.1"
+ },
+ {
+  "id": "D171",
+  "input": "EKATOX Facemoji:Emoji Keyboard&ASK AI 2.9.1.2 for Android",
+  "part": "a",
+  "vendor": "ekatox",
+  "product": "facemoji\\",
+  "version": "emoji_keyboard\\&ask_ai"
+ },
+ {
+  "id": "D172",
+  "input": "Runtime Driveimage Xml Private 2.22",
+  "part": "a",
+  "vendor": "runtime",
+  "product": "driveimage_xml",
+  "version": "2.22"
+ },
+ {
+  "id": "D173",
+  "input": "HPE Storeonce 3660 Firmware 4.3.2",
+  "part": "o",
+  "vendor": "hpe",
+  "product": "storeonce_3660_firmware",
+  "version": "4.3.2"
+ },
+ {
+  "id": "D174",
+  "input": "Softros Network Time System 2.3.4",
+  "part": "a",
+  "vendor": "softros",
+  "product": "network_time_system",
+  "version": "2.3.4"
+ },
+ {
+  "id": "D175",
+  "input": "rama-palaniappan CalculatorApp (aka com.intuit.alm.testandroidapp) for android 4.0",
+  "part": "a",
+  "vendor": "rama-palaniappan",
+  "product": "calculatorapp",
+  "version": "4"
+ },
+ {
+  "id": "D176",
+  "input": "Schneider-Electric TSXP574634 Firmware 6.1",
+  "part": "o",
+  "vendor": "schneider-electric",
+  "product": "tsxp574634_firmware",
+  "version": "6.1"
+ },
+ {
+  "id": "D177",
+  "input": "Rittal CMCIII-PU-9333E0FB",
+  "part": "h",
+  "vendor": "rittal",
+  "product": "cmciii-pu-9333e0fb",
+  "version": "-"
+ },
+ {
+  "id": "D178",
+  "input": "Linksys BEFSR41W",
+  "part": "h",
+  "vendor": "linksys",
+  "product": "befsr41w",
+  "version": "-"
+ },
+ {
+  "id": "D179",
+  "input": "Peplink Max HD2",
+  "part": "h",
+  "vendor": "peplink",
+  "product": "max_hd2",
+  "version": "-"
+ },
+ {
+  "id": "D180",
+  "input": "Ruijie Networks RG-NBC256 Firmware 3.0(1)B11P219",
+  "part": "o",
+  "vendor": "ruijie",
+  "product": "rg-nbc256_firmware",
+  "version": "3.0\\(1\\)b11p219"
+ },
+ {
+  "id": "D181",
+  "input": "Mitsubishi Electric MELSEC iQ-R120",
+  "part": "h",
+  "vendor": "mitsubishielectric",
+  "product": "melsec_iq-r120",
+  "version": "-"
+ },
+ {
+  "id": "D182",
+  "input": "Buffalo WHR-G54S-NI",
+  "part": "h",
+  "vendor": "buffalo",
+  "product": "whr-g54s-ni",
+  "version": "-"
+ },
+ {
+  "id": "D183",
+  "input": "Dahua Technology IPC-HDBW2531E-S-S2 Firmware 2022-04",
+  "part": "o",
+  "vendor": "dahuasecurity",
+  "product": "ipc-hdbw2531e-s-s2_firmware",
+  "version": "2022-04"
+ },
+ {
+  "id": "D184",
+  "input": "QNAP QVP-21A FIRMWARE -",
+  "part": "o",
+  "vendor": "qnap",
+  "product": "qvp-21a_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D185",
+  "input": "MoFi Network MOFI4500-4GXeLTE-V2 Firmware 3.5.6-xnet-5052",
+  "part": "o",
+  "vendor": "mofinetwork",
+  "product": "mofi4500-4gxelte-v2_firmware",
+  "version": "3.5.6-xnet-5052"
+ },
+ {
+  "id": "D186",
+  "input": "ABB Freelance 2019",
+  "part": "o",
+  "vendor": "abb",
+  "product": "freelance_2019",
+  "version": "-"
+ },
+ {
+  "id": "D187",
+  "input": "Medtronic MyCareLink Monitor Firmware 24950",
+  "part": "o",
+  "vendor": "medtronic",
+  "product": "mycarelink_monitor_firmware",
+  "version": "24950"
+ },
+ {
+  "id": "D188",
+  "input": "GeoVision GV-BX1500 Firmware",
+  "part": "o",
+  "vendor": "geovision",
+  "product": "gv-bx1500_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D189",
+  "input": "CBC Co., Ltd (Ganz Security) DR-8M52-AV Firmware",
+  "part": "o",
+  "vendor": "cbc",
+  "product": "dr-8m52-av_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D190",
+  "input": "DrayTek Vigor2960",
+  "part": "h",
+  "vendor": "draytek",
+  "product": "vigor2960",
+  "version": "-"
+ },
+ {
+  "id": "D191",
+  "input": "Polycom SoundPoint IP 501",
+  "part": "h",
+  "vendor": "polycom",
+  "product": "soundpoint_ip_501",
+  "version": "-"
+ },
+ {
+  "id": "D192",
+  "input": "Kongtop Industrial (Shenzhen) Co., Ltd D305 Firmware",
+  "part": "o",
+  "vendor": "kongtop",
+  "product": "d305_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D193",
+  "input": "FXC AE1021PE Firmware 2.0.10",
+  "part": "o",
+  "vendor": "fxc",
+  "product": "ae1021pe_firmware",
+  "version": "2.0.10"
+ },
+ {
+  "id": "D194",
+  "input": "Quest KACE Systems Management Appliance Firmware 9.0",
+  "part": "o",
+  "vendor": "quest",
+  "product": "kace_systems_management_appliance_firmware",
+  "version": "9.0"
+ },
+ {
+  "id": "D195",
+  "input": "red lion Stride-managed Ethernet Switches",
+  "part": "h",
+  "vendor": "redlion",
+  "product": "stride-managed_ethernet_switches",
+  "version": "-"
+ },
+ {
+  "id": "D196",
+  "input": "Aruba Networks MCR-VA-50",
+  "part": "h",
+  "vendor": "arubanetworks",
+  "product": "mcr-va-50",
+  "version": "-"
+ },
+ {
+  "id": "D197",
+  "input": "Capsule Technologies SmartLinx Neuron 2 Firmware 9.0.3",
+  "part": "o",
+  "vendor": "capsuletech",
+  "product": "smartlinx_neuron_2_firmware",
+  "version": "9.0.3"
+ },
+ {
+  "id": "D198",
+  "input": "NetApp HCI H610C Firmware",
+  "part": "o",
+  "vendor": "netapp",
+  "product": "hci_h610c_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D199",
+  "input": "LS Electric XEM-DP32HP",
+  "part": "h",
+  "vendor": "ls-electric",
+  "product": "xem-dp32hp",
+  "version": "-"
+ },
+ {
+  "id": "D200",
+  "input": "SICK SIM4000 Firmware",
+  "part": "o",
+  "vendor": "sick",
+  "product": "sim4000_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D201",
+  "input": "Cayintech CMS-SE-LXC Firmware",
+  "part": "o",
+  "vendor": "cayintech",
+  "product": "cms-se-lxc_firmware",
+  "version": "-"
+ },
+ {
+  "id": "D202",
+  "input": "D-Link DGS-1100-10MPP",
+  "part": "h",
+  "vendor": "d-link",
+  "product": "dgs-1100-10mpp",
+  "version": "-"
+ },
+ {
+  "id": "D203",
+  "input": "ABB QCS 800xA",
+  "part": "h",
+  "vendor": "abb",
+  "product": "qcs_800xa",
+  "version": "-"
+ },
+ {
+  "id": "D204",
+  "input": "FLIR Brickstream 2300 3D+ Firmware 2.0 4.1.53.166",
+  "part": "o",
+  "vendor": "flir",
+  "product": "brickstream_2300_3d\\+_firmware",
+  "version": "2.0_4.1.53.166"
+ },
+ {
+  "id": "D205",
+  "input": "ECOVACS DEEBOT X2 PRO FIRMWARE 1.76.6",
+  "part": "o",
+  "vendor": "ecovacs",
+  "product": "deebot_x2_pro_firmware",
+  "version": "1.76.6"
+ },
+ {
+  "id": "D206",
+  "input": "TOTOLINK N300RT Firmware 2.1.8-b20201030.1539",
+  "part": "o",
+  "vendor": "totolink",
+  "product": "n300rt_firmware",
+  "version": "2.1.8-b20201030.1539"
+ },
+ {
+  "id": "D207",
+  "input": "VIVOTEK IT9389-HT",
+  "part": "h",
+  "vendor": "vivotek",
+  "product": "it9389-ht",
+  "version": "-"
+ },
+ {
+  "id": "D208",
+  "input": "Belden Hirschmann Octopus 8TX-EEC",
+  "part": "h",
+  "vendor": "belden",
+  "product": "hirschmann_octopus_8tx-eec",
+  "version": "-"
+ },
+ {
+  "id": "D209",
+  "input": "Rockwellautomation 1756-en2t Series B",
+  "part": "h",
+  "vendor": "rockwellautomation",
+  "product": "1756-en2t_series_b",
+  "version": "-"
+ },
+ {
+  "id": "D210",
+  "input": "TP-Link R4299G",
+  "part": "h",
+  "vendor": "tp-link",
+  "product": "r4299g",
+  "version": "-"
+ },
+ {
+  "id": "D211",
+  "input": "SMA Sunny Central Storage 1000",
+  "part": "h",
+  "vendor": "sma",
+  "product": "sunny_central_storage_1000",
+  "version": "-"
+ },
+ {
+  "id": "D212",
+  "input": "PAX Technology A77",
+  "part": "h",
+  "vendor": "paxtechnology",
+  "product": "a77",
+  "version": "-"
+ },
+ {
+  "id": "D213",
+  "input": "3Com SuperStack 3 Switch 3300 MM",
+  "part": "h",
+  "vendor": "3com",
+  "product": "3c16988a-us",
+  "version": "-"
+ },
+ {
+  "id": "D214",
+  "input": "Trimble Infrastructure NetRS Receiver",
+  "part": "h",
+  "vendor": "trimble",
+  "product": "infrastructure_netrs_receiver",
+  "version": "-"
+ },
+ {
+  "id": "D215",
+  "input": "DB Elettronica Telecomunicazioni SpA MOZART NEXT 3500",
+  "part": "h",
+  "vendor": "dbbroadcast",
+  "product": "mozart_next_3500",
+  "version": "-"
+ },
+ {
+  "id": "D216",
+  "input": "HMS-Networks Netbiter EC150",
+  "part": "h",
+  "vendor": "hms-networks",
+  "product": "netbiter_ec150",
+  "version": "-"
+ },
+ {
+  "id": "D217",
+  "input": "Pepperl+Fuchs OHV-F230-B17",
+  "part": "h",
+  "vendor": "pepperl-fuchs",
+  "product": "ohv-f230-b17",
+  "version": "-"
+ },
+ {
+  "id": "D218",
+  "input": "PHOENIX CONTACT FL COMSERVER BAS 485-T",
+  "part": "h",
+  "vendor": "phoenixcontact",
+  "product": "fl_comserver_bas_485-t",
+  "version": "-"
+ },
+ {
+  "id": "D219",
+  "input": "Broadcom Symantec Advanced Secure Gateway (ASG) S200-40",
+  "part": "h",
+  "vendor": "broadcom",
+  "product": "symantec_advanced_secure_gateway_s200-40",
+  "version": "-"
+ },
+ {
+  "id": "D220",
+  "input": "Redlion SIXNET SN-6801EB-BM",
+  "part": "h",
+  "vendor": "redlion",
+  "product": "sixnet_sn-6801eb-bm",
+  "version": "-"
+ },
+ {
+  "id": "D221",
+  "input": "BD Pyxis CATO",
+  "part": "h",
+  "vendor": "bd",
+  "product": "pyxis_cato",
+  "version": "-"
+ },
+ {
+  "id": "D222",
+  "input": "Westermo L210-F2G Lynx",
+  "part": "h",
+  "vendor": "westermo",
+  "product": "l210-f2g_lynx",
+  "version": "-"
+ },
+ {
+  "id": "D223",
+  "input": "Hanwha Vision LND-6072R",
+  "part": "h",
+  "vendor": "hanwhavision",
+  "product": "lnd-6072r",
+  "version": "-"
+ },
+ {
+  "id": "D224",
+  "input": "Merit LILIN Z3R6422X3",
+  "part": "h",
+  "vendor": "meritlilin",
+  "product": "z3r6422x3",
+  "version": "-"
+ },
+ {
+  "id": "D225",
+  "input": "Aruba Networks Iap-318 -",
+  "part": "h",
+  "vendor": "arubanetworks",
+  "product": "iap-318",
+  "version": "-"
+ },
+ {
+  "id": "D226",
+  "input": "Verifone P200",
+  "part": "h",
+  "vendor": "verifone",
+  "product": "p200",
+  "version": "-"
+ },
+ {
+  "id": "D227",
+  "input": "GE Healthcare Discovery NM 750B",
+  "part": "h",
+  "vendor": "gehealthcare",
+  "product": "discovery_nm_750b",
+  "version": "-"
+ },
+ {
+  "id": "D228",
+  "input": "Grandstream GRP2612W",
+  "part": "h",
+  "vendor": "grandstream",
+  "product": "grp2612w",
+  "version": "-"
+ },
+ {
+  "id": "D229",
+  "input": "Innosilicon A10",
+  "part": "h",
+  "vendor": "innosilicon",
+  "product": "a10",
+  "version": "-"
+ },
+ {
+  "id": "D230",
+  "input": "Bosch DINION IP 5000 HD",
+  "part": "h",
+  "vendor": "bosch",
+  "product": "dinion_ip_5000_hd",
+  "version": "-"
+ },
+ {
+  "id": "D231",
+  "input": "I-O DATA HDL-A",
+  "part": "h",
+  "vendor": "iodata",
+  "product": "hdl-a",
+  "version": "-"
+ },
+ {
+  "id": "D232",
+  "input": "Brickom WFB-100AP",
+  "part": "h",
+  "vendor": "brickom",
+  "product": "wfb-100ap",
+  "version": "-"
+ },
+ {
+  "id": "D233",
+  "input": "Sricam NVS001",
+  "part": "h",
+  "vendor": "sricam",
+  "product": "nvs001",
+  "version": "-"
+ },
+ {
+  "id": "D234",
+  "input": "General Electric TD220X",
+  "part": "h",
+  "vendor": "ge",
+  "product": "td220x",
+  "version": "-"
+ },
+ {
+  "id": "D235",
+  "input": "Acer VERITON Z2650G",
+  "part": "h",
+  "vendor": "acer",
+  "product": "veriton_z2650g",
+  "version": "-"
+ },
+ {
+  "id": "D236",
+  "input": "Synel BIOLITE-N2",
+  "part": "h",
+  "vendor": "synel",
+  "product": "biolite-n2",
+  "version": "-"
+ },
+ {
+  "id": "D237",
+  "input": "PGP e_ppliance 1000",
+  "part": "h",
+  "vendor": "pgp",
+  "product": "e-ppliance_1000",
+  "version": "-"
+ },
+ {
+  "id": "D238",
+  "input": "Bosch AUTODOME inteox 7000i",
+  "part": "h",
+  "vendor": "bosch",
+  "product": "autodome_inteox_7000i",
+  "version": "-"
+ },
+ {
+  "id": "D239",
+  "input": "SICK FTMg-ESR50SXX",
+  "part": "h",
+  "vendor": "sick",
+  "product": "ftmg-esr50sxx",
+  "version": "-"
+ },
+ {
+  "id": "D240",
+  "input": "Mediatek MT6577 for Android",
+  "part": "h",
+  "vendor": "mediatek",
+  "product": "mt6577",
+  "version": "-"
+ },
+ {
+  "id": "D241",
+  "input": "Korenix JetNet 5428g-2g-2fx",
+  "part": "h",
+  "vendor": "korenix",
+  "product": "jetnet_5428g-2g-2fx",
+  "version": "-"
+ },
+ {
+  "id": "D242",
+  "input": "PHOENIX CONTACT FL MGUARD DELTA TX/TX",
+  "part": "h",
+  "vendor": "phoenixcontact",
+  "product": "fl_mguard_delta_tx\\/tx",
+  "version": "-"
+ },
+ {
+  "id": "D243",
+  "input": "Telit Cinterion EHS8",
+  "part": "h",
+  "vendor": "telit",
+  "product": "ehs8",
+  "version": "-"
+ },
+ {
+  "id": "D244",
+  "input": "Linksys MX6200",
+  "part": "h",
+  "vendor": "linksys",
+  "product": "mx6200",
+  "version": "-"
+ },
+ {
+  "id": "D245",
+  "input": "Lorex Technology LNC116",
+  "part": "h",
+  "vendor": "lorextechnology",
+  "product": "lnc116",
+  "version": "-"
+ },
+ {
+  "id": "D246",
+  "input": "Xerox WorkCentre Pro 65",
+  "part": "h",
+  "vendor": "xerox",
+  "product": "workcentre_pro_65",
+  "version": "-"
+ },
+ {
+  "id": "D247",
+  "input": "Weidmueller FP IOT MD01 LAN S2 00011",
+  "part": "h",
+  "vendor": "weidmueller",
+  "product": "fp_iot_md01_lan_s2_00011",
+  "version": "-"
+ },
+ {
+  "id": "D248",
+  "input": "NetU Corp MEX01",
+  "part": "h",
+  "vendor": "netu",
+  "product": "mex01",
+  "version": "-"
+ },
+ {
+  "id": "D249",
+  "input": "Peplink Max HotSpot",
+  "part": "h",
+  "vendor": "peplink",
+  "product": "max_hotspot",
+  "version": "-"
+ },
+ {
+  "id": "D250",
+  "input": "Fuji Xerox DocuCentre-VII C3372",
+  "part": "h",
+  "vendor": "fujixerox",
+  "product": "docucentre-vii_c3372",
+  "version": "-"
+ },
+ {
+  "id": "D251",
+  "input": "Telestar Dabman i30 Stereo",
+  "part": "h",
+  "vendor": "telestar",
+  "product": "dabman_i30_stereo",
+  "version": "-"
+ },
+ {
+  "id": "D252",
+  "input": "Silver Peak NX-8000",
+  "part": "h",
+  "vendor": "silver-peak",
+  "product": "nx-8000",
+  "version": "-"
+ },
+ {
+  "id": "D253",
+  "input": "Mitsubishi MELSEC IQ-L L08 HCPU",
+  "part": "h",
+  "vendor": "mitsubishi",
+  "product": "melsec_iq-l_l08_hcpu",
+  "version": "-"
+ },
+ {
+  "id": "D254",
+  "input": "Fuji Electric FRENIC-Multi",
+  "part": "h",
+  "vendor": "fujielectric",
+  "product": "frenic-multi",
+  "version": "-"
+ },
+ {
+  "id": "D255",
+  "input": "CBC Co., Ltd (Ganz Security) NR-8F",
+  "part": "h",
+  "vendor": "cbc",
+  "product": "nr-8f",
+  "version": "-"
+ },
+ {
+  "id": "D256",
+  "input": "WatchGuard EPDR",
+  "part": "h",
+  "vendor": "watchguard",
+  "product": "epdr",
+  "version": "-"
+ },
+ {
+  "id": "D257",
+  "input": "Sharp NEC Display Solutions V864Q",
+  "part": "h",
+  "vendor": "sharp-nec-display",
+  "product": "v864q",
+  "version": "-"
+ },
+ {
+  "id": "D258",
+  "input": "SierraWireless PinPoint XT",
+  "part": "h",
+  "vendor": "sierrawireless",
+  "product": "pinpoint_xt",
+  "version": "-"
+ },
+ {
+  "id": "D259",
+  "input": "ChinaMobile GPN2.4P21-C-CN",
+  "part": "h",
+  "vendor": "chinamobile",
+  "product": "gpn2.4p21-c-cn",
+  "version": "-"
+ },
+ {
+  "id": "D260",
+  "input": "Dataprobe iBoot-PDU8SA-N20",
+  "part": "h",
+  "vendor": "dataprobe",
+  "product": "iboot-pdu8sa-n20",
+  "version": "-"
+ },
+ {
+  "id": "D261",
+  "input": "rockwellautomation Logix 5000 Controller",
+  "part": "h",
+  "vendor": "rockwellautomation",
+  "product": "logix_5000_controller",
+  "version": "-"
+ },
+ {
+  "id": "D262",
+  "input": "Contec (CONPROSYS) CPS-MG341-ADSC1-931",
+  "part": "h",
+  "vendor": "contec",
+  "product": "cps-mg341-adsc1-931",
+  "version": "-"
+ },
+ {
+  "id": "D263",
+  "input": "NEC NAS Gateway Nh8b",
+  "part": "h",
+  "vendor": "nec",
+  "product": "nas_gateway_nh8b",
+  "version": "-"
+ },
+ {
+  "id": "D264",
+  "input": "Century Systems FutureNet NXR-G100",
+  "part": "h",
+  "vendor": "centurysys",
+  "product": "futurenet_nxr-g100",
+  "version": "-"
+ },
+ {
+  "id": "D265",
+  "input": "NetCommWireless HSPA 3G10WVE",
+  "part": "h",
+  "vendor": "netcommwireless",
+  "product": "hspa_3g10wve",
+  "version": "-"
+ },
+ {
+  "id": "D266",
+  "input": "Compal Broadband Networks CH6640E Wireless Gateway 1.0",
+  "part": "h",
+  "vendor": "compal_broadband_networks",
+  "product": "ch664oe_wireless_gateway",
+  "version": "1.0"
+ },
+ {
+  "id": "D267",
+  "input": "Apple Beats Fit Pro",
+  "part": "h",
+  "vendor": "apple",
+  "product": "beats_fit_pro",
+  "version": "-"
+ },
+ {
+  "id": "D268",
+  "input": "Schneider Electric Sage Landac Ii-2",
+  "part": "h",
+  "vendor": "schneider_electric",
+  "product": "sage_landac_ii-2",
+  "version": "-"
+ },
+ {
+  "id": "D269",
+  "input": "Fujitsu LIFEBOOK E459",
+  "part": "h",
+  "vendor": "fujitsu",
+  "product": "lifebook_e459",
+  "version": "-"
+ },
+ {
+  "id": "D270",
+  "input": "RST Instruments DT4205",
+  "part": "h",
+  "vendor": "rstinstruments",
+  "product": "dt4205",
+  "version": "-"
+ },
+ {
+  "id": "D271",
+  "input": "Konica minolta bizhub Pro 958",
+  "part": "h",
+  "vendor": "konicaminolta",
+  "product": "bizhub_pro958",
+  "version": "-"
+ },
+ {
+  "id": "D272",
+  "input": "WAGO 750-8202/040-001",
+  "part": "h",
+  "vendor": "wago",
+  "product": "750-8202\\/040-001",
+  "version": "-"
+ },
+ {
+  "id": "D273",
+  "input": "Zultys MX-SE II",
+  "part": "h",
+  "vendor": "zultys",
+  "product": "mx-se_ii",
+  "version": "-"
+ },
+ {
+  "id": "D274",
+  "input": "Solar-log Solar-log 500",
+  "part": "h",
+  "vendor": "solar-log",
+  "product": "solar-log_500",
+  "version": "-"
+ },
+ {
+  "id": "D275",
+  "input": "Monoprice Select Mini 3D Printer V2",
+  "part": "h",
+  "vendor": "monoprice",
+  "product": "select_mini_3d_printer_v2",
+  "version": "-"
+ },
+ {
+  "id": "D276",
+  "input": "Netcomm Wireless NF20MESH",
+  "part": "h",
+  "vendor": "netcommwireless",
+  "product": "nf20mesh",
+  "version": "-"
+ },
+ {
+  "id": "D277",
+  "input": "Fisher-Price Smart Toy Bear",
+  "part": "h",
+  "vendor": "fisher-price",
+  "product": "smart_toy_bear",
+  "version": "-"
+ },
+ {
+  "id": "D278",
+  "input": "Medtronic MiniMed 640G MMT-1752",
+  "part": "h",
+  "vendor": "medtronic",
+  "product": "minimed_640g_mmt-1752",
+  "version": "-"
+ },
+ {
+  "id": "D279",
+  "input": "Canon MF644CDW",
+  "part": "h",
+  "vendor": "canon",
+  "product": "mf644cdw",
+  "version": "-"
+ },
+ {
+  "id": "D280",
+  "input": "Baxter EM2400",
+  "part": "h",
+  "vendor": "baxter",
+  "product": "em2400",
+  "version": "-"
+ },
+ {
+  "id": "D281",
+  "input": "Unionman Technology Jlink AX1800",
+  "part": "h",
+  "vendor": "unionman",
+  "product": "jlink_ax1800",
+  "version": "-"
+ },
+ {
+  "id": "D282",
+  "input": "Canyon-Tech CN-WF514",
+  "part": "h",
+  "vendor": "canyon-tech",
+  "product": "cn-wf514",
+  "version": "-"
+ },
+ {
+  "id": "D283",
+  "input": "Ribbon Communications EdgeMarc 4601",
+  "part": "h",
+  "vendor": "ribboncommunications",
+  "product": "edgemarc_4601",
+  "version": "-"
+ },
+ {
+  "id": "D284",
+  "input": "Delta Controls enteliBUS",
+  "part": "h",
+  "vendor": "deltacontrols",
+  "product": "entelibus",
+  "version": "-"
+ },
+ {
+  "id": "D285",
+  "input": "Juniper NFX 250",
+  "part": "h",
+  "vendor": "juniper",
+  "product": "nfx_250",
+  "version": "-"
+ },
+ {
+  "id": "D286",
+  "input": "NVIDIA GeForce GTX 690",
+  "part": "h",
+  "vendor": "nvidia",
+  "product": "geforce_gtx_690",
+  "version": "-"
+ },
+ {
+  "id": "D287",
+  "input": "CP PLUS CP-UVR-0401F1-IC2",
+  "part": "h",
+  "vendor": "cpplusworld",
+  "product": "cp-uvr-0401f1-ic2",
+  "version": "-"
+ },
+ {
+  "id": "D288",
+  "input": "TRENDnet TEW-824DRU",
+  "part": "h",
+  "vendor": "trendnet",
+  "product": "tew-824dru",
+  "version": "-"
+ },
+ {
+  "id": "D289",
+  "input": "Array Networks AG1500",
+  "part": "h",
+  "vendor": "arraynetworks",
+  "product": "ag1500",
+  "version": "-"
+ },
+ {
+  "id": "D290",
+  "input": "Terra-Master FS-210",
+  "part": "h",
+  "vendor": "terra-master",
+  "product": "fs-210",
+  "version": "-"
+ },
+ {
+  "id": "D291",
+  "input": "Brickcom WFB-100Ap",
+  "part": "h",
+  "vendor": "brickcom",
+  "product": "wfb-100ap",
+  "version": "-"
+ },
+ {
+  "id": "D292",
+  "input": "Hanwha Vision XNO-6083R",
+  "part": "h",
+  "vendor": "hanwhavision",
+  "product": "xno-6083r",
+  "version": "-"
+ },
+ {
+  "id": "D293",
+  "input": "OleumTech WIO DH2 Wireless Gateway",
+  "part": "h",
+  "vendor": "oleumtech",
+  "product": "wio_dh2_wireless_gateway",
+  "version": "-"
+ },
+ {
+  "id": "D294",
+  "input": "VIVOTEK CD8371-HNTV",
+  "part": "h",
+  "vendor": "vivotek",
+  "product": "cd8371-hntv",
+  "version": "-"
+ },
+ {
+  "id": "D295",
+  "input": "FiberHomeGroup Fengine S5800-28T-S-PE",
+  "part": "h",
+  "vendor": "fiberhomegroup",
+  "product": "fengine_s5800-28t-s-pe",
+  "version": "-"
+ },
+ {
+  "id": "D296",
+  "input": "Soyal Technology AR-829EV5",
+  "part": "h",
+  "vendor": "soyal",
+  "product": "ar-829ev5",
+  "version": "-"
+ },
+ {
+  "id": "D297",
+  "input": "Valuehd V60XL",
+  "part": "h",
+  "vendor": "valuehd",
+  "product": "v60xl",
+  "version": "-"
+ },
+ {
+  "id": "D298",
+  "input": "Ruckus Wireless T504",
+  "part": "h",
+  "vendor": "ruckuswireless",
+  "product": "t504",
+  "version": "-"
+ },
+ {
+  "id": "D299",
+  "input": "Arista 96LBS",
+  "part": "h",
+  "vendor": "arista",
+  "product": "96lbs",
+  "version": "-"
+ },
+ {
+  "id": "D300",
+  "input": "ABUS TVIP 21550",
+  "part": "h",
+  "vendor": "abus",
+  "product": "tvip_21550",
+  "version": "-"
+ }
+]
