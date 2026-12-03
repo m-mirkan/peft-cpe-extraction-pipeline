@@ -1,0 +1,101 @@
+{
+  "args": {
+    "gold": "data\\gold\\gold_template.json",
+    "sealed": "data\\gold\\cc_sealed_inputs.json",
+    "cache": "data\\cpe_index\\cpe_lookup_cache.json",
+    "cpe": "data\\cpe_index\\extracted_cpe_targets.json",
+    "real_labels": "data\\cc_pool\\cc_labels_final.json",
+    "real_val_ids": "data\\cc_pool\\cc_val_ids.json",
+    "real_repeat": 1,
+    "no_real": false,
+    "n_train": 2200,
+    "n_val": 200,
+    "n_nvd": 230,
+    "n_nvd_val": 20,
+    "pool_size": 15000,
+    "seed": 42,
+    "sample": 0,
+    "no_cpe": false,
+    "out_dir": "data\\synthetic_v5"
+  },
+  "summary": {
+    "train": {
+      "n": 2200,
+      "source": {
+        "synthetic": 1756,
+        "nvd": 230,
+        "real": 214
+      },
+      "len_band": {
+        "long": 0.316,
+        "mid": 0.31,
+        "short": 0.374
+      },
+      "diff": {
+        "easy": 0.41,
+        "hard": 0.195,
+        "medium": 0.395
+      },
+      "domain": {
+        "network": 0.176,
+        "other_hw": 0.005,
+        "printer": 0.115,
+        "smartcard": 0.19,
+        "software": 0.515
+      }
+    },
+    "val": {
+      "n": 200,
+      "source": {
+        "nvd": 20,
+        "synthetic": 154,
+        "real": 26
+      },
+      "len_band": {
+        "long": 0.3,
+        "mid": 0.305,
+        "short": 0.395
+      },
+      "diff": {
+        "easy": 0.47,
+        "hard": 0.19,
+        "medium": 0.34
+      },
+      "domain": {
+        "network": 0.155,
+        "other_hw": 0.01,
+        "printer": 0.115,
+        "smartcard": 0.135,
+        "software": 0.585
+      }
+    }
+  },
+  "synthetic_only_marginals": {
+    "len_band": {
+      "long": 0.341,
+      "mid": 0.31,
+      "short": 0.349
+    },
+    "diff": {
+      "easy": 0.343,
+      "hard": 0.222,
+      "medium": 0.435
+    },
+    "domain": {
+      "network": 0.201,
+      "other_hw": 0.006,
+      "printer": 0.129,
+      "smartcard": 0.214,
+      "software": 0.45
+    }
+  },
+  "stats": {
+    "real_dropped_gold_overlap": 31,
+    "rejected_sealed": 619,
+    "rejected_nvd_junk": 2643,
+    "rejected_gold_overlap": 561,
+    "rejected_bad_label": 380,
+    "rejected_duplicate": 977,
+    "part_fixed_to_nvd_majority": 96
+  }
+}

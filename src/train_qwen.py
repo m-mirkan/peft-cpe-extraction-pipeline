@@ -86,6 +86,7 @@ def main():
     parser.add_argument("--lora_r", type=int, default=16)
     parser.add_argument("--lora_alpha", type=int, default=32)
     parser.add_argument("--max_length", type=int, default=1024)
+    parser.add_argument("--seed", type=int, default=42, help="default 42 = the recipe of adapters v1-v3")
     parser.add_argument("--max_steps", type=int, default=-1, help="Set >0 for a quick smoke test")
     parser.add_argument("--save_steps", type=int, default=0,
                         help="Save a resumable checkpoint every N steps (0 = off, original behavior). Use with --output_dir on Google Drive.")
@@ -130,6 +131,8 @@ def main():
 
     training_args = TrainingArguments(
         output_dir=args.output_dir,
+        seed=args.seed,
+        data_seed=args.seed,
         num_train_epochs=args.epochs,
         max_steps=args.max_steps,
         per_device_train_batch_size=args.batch_size,

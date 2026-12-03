@@ -1,0 +1,200 @@
+{"input": "Red Hat Enterprise Linux AS Release 5 Update 3 (EUCC-7016-2024-04-10)", "kind": "nvd", "source": "nvd", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "ZR10 8900 and 5200 Series Switches Running the XOS Operating System Ver. 8.4.2", "kind": "series_list", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Corp Tessara™ Operations Intelligence, TUQ 5.0, UNZ 8.6, GODS 1.1.0, XOQM 7.1.4.77", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "Lattice Enterprise Extended Edition v11.0.9.20", "kind": "short_sw", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "NORVIK Network Monitor Suite v3.6", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Infineon CryptoLibX 2 Version 1.2.9 on XU09T72O and FF01R16G C02", "kind": "sw_on_chip", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "IT37CG77 G11 (ANSSI-CC-2019/89)", "kind": "bare_chip", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "smartcard"}
+{"input": "TP-Link TL-ER 6520G, 6510G, 6110G, 5120G & 7520G Controller Firmware Version 8.18.2", "kind": "nvd", "source": "nvd", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Fudan Microelectronics M00SN Smart Card IC (mask reference KI096R8 rev. B2)", "kind": "chip_ref", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "smartcard"}
+{"input": "Solenta Audit Vault v4.8", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "TESSARA Mail Archive Suite V5.8.7.09", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Orbitek Infrastructure Manager - HTD 12.1, MRZV 11.1, FZF 7.2, EFZI 1.4.1 (BSI-DSZ-CC-1403-2024)", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "TheGreenBow VPN Linux RedHat (v7) version 1.5.0", "kind": "real", "source": "real", "len_band": "mid", "diff": "easy", "domain": "network"}
+{"input": "Pro C 1067, Pro C 7822(Lanier), Pro 1067, Pro 7822(RICOH) A-2.00", "kind": "brand_repeat", "source": "synthetic", "len_band": "mid", "diff": "hard", "domain": "printer"}
+{"input": "Orbitek Access Guard Version 11.6 for z/TPF Version 1 Release 1", "kind": "release_os", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "MFC-L 5900DW, 8900CDW all of above with Scan Function Software versions: Paper Handler 4.9.1, Display Firmware 2.06, Job Log 2.05, Barcode Font 02.27.47, Driver Pack 2.08", "kind": "module_table", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Corp Corvex™ Infrastructure Manager, UVA 1.2.3, AAD 11.0.0.91, AYUW 3.7.4", "kind": "acronym_suite", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Granite Software version 10.5.6", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Infineon Hardware Security Module R1024 rev. VC bundled with IC Dedicated Support Software and Toolbox (T1/T2)", "kind": "chip_dedsw", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "smartcard"}
+{"input": "Pyrane Larkspur Enterprise Edition V11.1", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Sophos GMX FW691, NW837, OD292", "kind": "series_list", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "network"}
+{"input": "Canon imageRUNNER 2645i/2625i/2660i all of above with Facsimile Function Firmware modules: Job Log 2.04, Language Pack 1.04, Stamp Data 11.64.35, Panel Driver 3.01, Display Firmware 19.43.03, Mail Client 05.37.74, Security Module 3.00, Image Processor 2.05, Finisher Control 1.04 Hardware: Storage Board 1083", "kind": "module_table", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Barracuda PortMaster IY995, DQ657, NH004 (BSI-DSZ-CC-1177-2023)", "kind": "series_list", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "LE17JF77 (C)", "kind": "bare_chip", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "smartcard"}
+{"input": "Thales Atlas eID EAC AA v1.1 embedded in Athena IDProtect 3.1", "kind": "applet", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "Microcontrôleurs sécurisés NXP J2D145_M59, J3D082_M60, J2D120_M60, J3D120_M60 et J2D082_M60 incluant optionnellement la librairie cryptographique Toolbox révision 1.3", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Kestrel Portal version 6.0.4", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Passeport ResidentID révision 3.2 sur composant Giesecke+Devrient Sm@rtCafe Expert 8.0 R2", "kind": "applet", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "smartcard"}
+{"input": "Cisco® Email Security Appliance® Version 14.0", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Halvern Network Insight: BDYU 11.1.2, IMH 9.5.9, CLPC 9.7.1", "kind": "acronym_suite", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "WatchGuard TQ300 5200 and 4100 Series Switches Running CoreOS Operating System Ver. 10.7.7.22", "kind": "series_list", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "network"}
+{"input": "Junebank version 5.1", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "bizhub C287/bizhub C558/bizhub 754, ineo+ 227 / ineo+ 658 / ineo+ 458 Control Software Version: G00-45 (ANSSI-CC-2026/20-R01)", "kind": "oem", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "BRELLIX Junebank V12.1.8", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Norvik Report Server Enterprise Edition 12.6(with patch T195673QP-02)", "kind": "edition_patch", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Origami Client version 4.9", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "BlackBerry UEM Server and Android Client v12", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Java Card Virtual Machine of SimGate SIM 256k platform on DP80G44P", "kind": "sw_on_chip", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "Juniper Networks MeshLink FW 4.0 Series E, Series X, Series S3", "kind": "series_list", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Nexora K8117 rev. 7, F2738 Rev 3, and L6584 rev. 5", "kind": "vendor_boundary", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "RSA® Archer Suite® Version: 6.9", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Cedar Point PortSentry SG600, SG300, SG1200 and SG510 with PXOS v8.0.3", "kind": "shared_prefix_os", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Blue Coat ProxySG SG510, SG810, and SG9000 running SGOS v5.5", "kind": "real", "source": "real", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Amber Forge Saffron Console V12.1.9", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Halvern Message Broker Standard Edition 10.9.7.66(with patch T624024QP-06 and T840606QP-01)", "kind": "edition_patch", "source": "synthetic", "len_band": "long", "diff": "easy", "domain": "software"}
+{"input": "Quillon P3903 Revision 6, H8313 Rev 6, and K9073 rev. 6", "kind": "vendor_boundary", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Rex Rotary Pro C 7525/9063 E-1.00-H", "kind": "brand_repeat", "source": "synthetic", "len_band": "short", "diff": "hard", "domain": "printer"}
+{"input": "Symantec™ Privileged Access Manager® Version: 3.4.2 [Common Criteria EAL4+]", "kind": "nvd", "source": "nvd", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Oracle Database 11g Enterprise Edition v12.1.0.2", "kind": "nvd", "source": "nvd", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "NimbusCard Version 3.0 Release 1 / SD01O63E", "kind": "sw_on_chip", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "smartcard"}
+{"input": "LG564M43 G11 (BSI-DSZ-CC-1294-2024)", "kind": "bare_chip", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "smartcard"}
+{"input": "Maple Ridge ProxyGate NF900, NF400, NF9000, NF510 and NF1200 running PXOS v9.0.5.28", "kind": "shared_prefix_os", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "network"}
+{"input": "Sichere Mikrocontroller SA23YL80C, ST33TPHF2ESPI, ST23YL80B, SB23YR48B und ST31P450 einschließlich optionaler kryptographischer Bibliothek SCL Version 2.02", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Microcontroladores seguros TC58S80, MN67S160 y MN63Y1212 incluyendo la biblioteca criptográfica opcional SCL versión 2.02", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "Cobalt Ridge Suite V3.9.0", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Guardian-CCS Blockchain Secure Authentication (BSA) v1.0.24", "kind": "real", "source": "real", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Infineon CryptoLibX 2 Ver. 5.8.4 on QE37K85F C02", "kind": "sw_on_chip", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "Orbitek® Data Platform: CMO 8.8.7, TLYJ 3.2.5.82, WQQG 7.5, YVHQ 9.6.0, APW 12.0, NFI 1.5.1", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "HP Color LaserJet Managed MFP E78523/E78528, HP LaserJet Managed MFP E73025/E73030, HP Color LaserJet MFP E78625/E78630/E78635, HP Color LaserJet Flow MFP E78625/E78630/E78635, HP LaserJet MFP E73130/E73135/E73140, HP LaserJet Flow MFP E73130/E73135/E73140, HP Color LaserJet MFP E87740/E87750/E87760/E87770, HP Color LaserJet Flow MFP E87740/E87750/E87760/E87770, HP LaserJet MFP E82650/E82660/E82670, and HP LaserJet Flow MFP E82650/E82660/E82670 multifunction printers (MFPs) with HP FutureSmart 5.7.1.1 Firmware", "kind": "real", "source": "real", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Tessara™ Service Assurance: HEH 11.1.7, FJI 1.0.5, YLH 9.9.6.52", "kind": "acronym_suite", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Pepperl+Fuchs® PXV 100AQ-F200-B28-V1D/100-F200-B25-V1D/100AQ-F200-B28-V1D-6011/100-F200-B17-V1D Firmware Version 7.14.17", "kind": "nvd", "source": "nvd", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "Ziperase Drive Erasure Software v3.0.2", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "OPENLiMiT SignCubes Basiskomponenten 2.1, Version 2.1.1.1 with OPENLiMiT PDF Plugin Version 2.0.1.1 for Adobe", "kind": "real", "source": "real", "len_band": "long", "diff": "easy", "domain": "software"}
+{"input": "Zentry Willow Appliance version 12.5.1", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "HP ENVY 4525 K9T09B and K9T09B Controller Firmware Version 3.8.26", "kind": "nvd", "source": "nvd", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Kestrel Console Version 12.9.1", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "RN093S81 A01 (ANSSI-CC-2017/27)", "kind": "bare_chip", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "smartcard"}
+{"input": "TASKalfa 8002i, TASKalfa 7002i, TASKalfa 8002iG, TASKalfa 7002iG(KYOCERA), CS 8002i, CS 7002i(Copystar), 8056i, 7056i(TA Triumph-Adler/UTAX) all of the above with Data Security Kit (E), FAX System 12 System: 2NJ_20IS.C01.010HS Panel: 2ND_70IS.CM1.010 FAX: 3R2_5100.002.005", "kind": "real", "source": "real", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Nexora Batch Planner Version 8.6 for p/OS Version 3 Release 8", "kind": "release_os", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Dell Technologies AccessPoint X PS185, YE986", "kind": "series_list", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "network"}
+{"input": "BRELLIX Stratus OS 12.8.6 for RX10002-64C, RX5110-32C, RX5120, RX5110-48S, and RX10016-48S", "kind": "os_for_models", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "network"}
+{"input": "OKI MC 853dn/MC 363dn/MC 873dnv for Asia Pacific Controller ROM Ver. 10.113.29", "kind": "mfp", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "printer"}
+{"input": "Halvern Service Assurance - OYB 10.7.8, NZYZ 6.2, NAS 6.5.1, VSD 3.4, OTP 12.7.2.76, IUM 6.2 (EUCC-7787-2024-12-28)", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Nexora License Manager V7.6", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Lattice V10.9.3", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Pulse Connect Secure Version 8.2", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Huawei Tessara Threat Prevention Firewall Software , Version 4.4.6.61HW05 (EUCC-3504-2025-10-28)", "kind": "gateway_sw", "source": "synthetic", "len_band": "long", "diff": "easy", "domain": "network"}
+{"input": "Zentry Atlas Portal version 4.8.1.22 [Common Criteria EAL4+]", "kind": "short_sw", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Mavrick V11.7.4", "kind": "brand_version", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Tessara Message Broker Enterprise Edition 2.2.6", "kind": "edition_patch", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Trend Micro Deep Security 9.5 SP1", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Corvana Vertex OS 2.9 for MV5120, and MV5200", "kind": "os_for_models", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "network"}
+{"input": "Corp Halvern™ Operations Intelligence, JRAV 8.4.9, JOSU 10.9.9, OYS 10.9.6", "kind": "acronym_suite", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Microcontrôleurs sécurisés Infineon SLC37GDA et SLE78CAFX incluant optionnellement la librairie cryptographique ACL révision 3.33", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "Pyrane Quorum Manager Ver. 1.5", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Dunmere Junebank Advanced Edition Version 6.3.1.13 (EUCC-1743-2025-05-07)", "kind": "short_sw", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "IBM Security Network Protection (XGS) 3100, 4100 and 7100 Firmware Version 9.8.17", "kind": "nvd", "source": "nvd", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "ASapp-eID-BAC v1.0", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Java Card Virtual Machine of CardBridge USIM 256k platform on ZB31Z86M", "kind": "sw_on_chip", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "Wexler Nexus OS 12.7 for MV10002-64C, and MV10008-64C (BSI-DSZ-CC-1116-2024)", "kind": "os_for_models", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "KH646N42 rev. B1", "kind": "bare_chip", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "smartcard"}
+{"input": "STMicroelectronics Smart Card IC SA23YL80C and SB23YR80B, version T24", "kind": "chip_rev", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "smartcard"}
+{"input": "Junebank Express Edition Ver. 12.3.3", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "ZS400S68 rev. B1", "kind": "bare_chip", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "smartcard"}
+{"input": "nashuatec SC 9428/3328 G-3.01", "kind": "brand_repeat", "source": "synthetic", "len_band": "short", "diff": "hard", "domain": "printer"}
+{"input": "VMware ESXi Version 7.0 Update 3", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Barracuda Pyrane Firewall Version 1.6.8.94", "kind": "gateway_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "network"}
+{"input": "Halvern Storage Manager Advanced Edition 9.2.0.37(with patch T402244QP-09 and T700023QP-09)", "kind": "edition_patch", "source": "synthetic", "len_band": "long", "diff": "easy", "domain": "software"}
+{"input": "Stormshield HG10 6800, 2300 and 7600 Series Switches with NetOS-Q v10.8.8.31", "kind": "series_list", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Gestetner MP 4533, Rex Rotary MP 4533 E-1.01 with FAX Unit and FIPS HDD kit", "kind": "brand_repeat", "source": "synthetic", "len_band": "mid", "diff": "hard", "domain": "printer"}
+{"input": "Norvik® Operations Intelligence: QAS 6.8.4.18, VUT 2.3.8, BHJ 7.3.2.30, FWT 4.0.2 (BSI-DSZ-CC-1080-2023)", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "Pantum CM 8000/CM 7300 models with Copy, Print, Fax and Scan and StorageController ROM Ver. 3.6.24, Fax ROM Ver. 3.5.5", "kind": "func_rom", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "printer"}
+{"input": "Pyrane Platform V11.7", "kind": "brand_version", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Wexler Ballast Console 11.5", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Kestrel Works Sentinel Software Ver. 6.0.5", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Lexmark MS632(LW50.PR2.P120), MX532adwe(LW20.PR4.P235), CS431(LW40.TL4.P310), M3250(LW40.TL4.P310), MX431de(LW50.PR2.P120), and M5255(LW40.TL4.P310) Single Function Printers", "kind": "inline", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Secure Smart Card Controller XU718O", "kind": "class_strip", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "other_hw"}
+{"input": "Sichere Mikrocontroller NXP P60D024MVB, P6021D VB, P60D012MVB, P60D016MVB und P6021P VB einschließlich optionaler kryptographischer Bibliothek Crypto Library Version 3.1 --- The certificate comprises two configurations with different EAL levels.", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Iron ValeBackup Client version 6.6.1", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Fuji Xerox ApeosPort-VI C3371, M4291e, ApeosPort-VI C5571, M3867, C6671, M6926a, C3370, C4471 & C7771 Single Function Printers Version: 3.12 (BSI-DSZ-CC-0988-2023)", "kind": "mfp_long", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "HP LaserJet Enterprise Flow MFP M527z F2A76A/LaserJet Enterprise Flow MFP M527z F2A78A/LaserJet Enterprise Flow MFP M527z F2A77A/LaserJet Enterprise Flow MFP M527z F2A81A Firmware Version 2.20.23", "kind": "nvd", "source": "nvd", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "RICOH IM C3000 / C7010 / IM C6000, nashuatec IM C4500 / IM C7010 / IM C3000, Rex Rotary IM C7010 / IM C4500 / IM C3000, Gestetner IM C4500 / IM C7010 / C3000 Control Software, version: A55V0Y0-0100-G00-10pki", "kind": "oem", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "FireEye xAgent", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Tessara Message Broker Community Edition 6.0", "kind": "edition_patch", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Corp Quillon™ Data Platform: ZSS 5.3, XJQ 12.5, RIH 8.0.1.11", "kind": "acronym_suite", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Trend Micro Deep Discovery Inspector 3.2, build 1118", "kind": "real", "source": "real", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Corvana Saffron Suite v5.1.4", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "SOMA-c016 Machine Readable Electronic Document eIDAS QSCD Application, version 3", "kind": "real", "source": "real", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Veeam® Backup and Replication Version 11.0.1", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Intel MFS 5520VIR, 2600KI and 5000SI Firmware Version 5.20.3", "kind": "nvd", "source": "nvd", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Blue Coat ProxySG SG900, SG810, S400 & SG9000 Routers running Software version SGOS v5.5 and Ubiquiti UniFi USW-Pro-24, USW-24-PoE & USW-48 Routers running UniFi OS version 3.2.7", "kind": "network", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "network"}
+{"input": "DP-MB 545, C6748, DP-MB 3905i, DP-MB 536, DP-MB B1810i, DP-MB C5283, DP-MB C671, C9838e, C6930 Diskless models with Overwrite Kit and FIPS Hard Disk Kit Firmware 3.31.6", "kind": "mfp_long", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Java Card Virtual Machine of SimGate SIM 64k platform on RC47Y82D", "kind": "sw_on_chip", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "EraseIT Loop v1.73", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Orbitek Batch Planner Version 6.7.1 for i/OS Version 8 Release 11", "kind": "release_os", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Palo Alto Networks PA-220 and 5220 Platforms operating with PAN-OS v10.2.3-h4 and Cisco ASA 5506-W, 5525-X, 5508-X, 5516-X and 5545-X Appliances running Software version ASA Software version 9.12(3)12", "kind": "network", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "network"}
+{"input": "Pro C 8483(RICOH), CS 8483(nashuatec) E-1.00-H --- The certificate comprises two configurations with different EAL levels.", "kind": "brand_repeat", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Tessara Database Server Enterprise Extended Edition 1.3(with patch T161402QP-05)", "kind": "edition_patch", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "CORVANA Patch Orchestrator v12.3.5.07", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "JPKI applet v1.0 on Combo CE 4.2.3 ST54J/K", "kind": "real", "source": "real", "len_band": "short", "diff": "medium", "domain": "smartcard"}
+{"input": "Orlix Version 2.3 Release 3/KT13A75G", "kind": "sw_on_chip", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "smartcard"}
+{"input": "Brenwick Stratus OS 5.1 for QX10002-32C, QX3400-32C and QX10016-32C", "kind": "os_for_models", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Java Card Virtual Machine of CardBridge USIM 128k platform on XQ01Z47H", "kind": "sw_on_chip", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "FireEye MX Series Appliances", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "network"}
+{"input": "Velmark Appliance Version 8.3.3.15", "kind": "brand_version", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Cisco Systems OmniStack with OS-X 8.1.9.R08", "kind": "multiword_vendor", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "network"}
+{"input": "SLE97CNFX rev. R3 secure chip", "kind": "chip_rev", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "smartcard"}
+{"input": "Nexora Access Guard Version 1.4.2.53 for s/390 OS Version 2 Release 9", "kind": "release_os", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Corp Quillon™ Data Platform: RGCJ 12.5, GYIA 4.8.0, QDLO 11.1, KVXG 6.4.7 (EUCC-8146-2024-03-26)", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "EagleID Version 01 revision 02 patch 01 running on SLE78CLX1440P/SLB9670_2.0", "kind": "applet", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "smartcard"}
+{"input": "Ardent Origami Software Version 8.3.3.36", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "HP LaserJet Managed Flow MFP E82550/E72530/E82560 Multifunction Systems Controller ROM Ver. 12.118.10, FAX ROM Ver. 5.9.4", "kind": "mfp_kit", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "printer"}
+{"input": "MF1P(H)x1y1 MIFARE Plus EV1", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Lexmark B2338dw(LW40.TL4.P310), M3250(LW20.PR4.P235), and CX431(LW30.VY2.P120) Printers", "kind": "inline", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Maple Ridge Line Card UV142, US458", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Blue Coat ProxySG SG510, SG600, SG810, SG900, and SG9000 running SGOS v6.1", "kind": "real", "source": "real", "len_band": "mid", "diff": "hard", "domain": "network"}
+{"input": "Cigent PBA Software v2.0", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "IM 7675, IM 2543(Lanier), Aficio 7675, Aficio 2543(RICOH) E-1.02 with FAX Unit and FIPS HDD kit", "kind": "brand_repeat", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Scalable Optical Transport Solution FSP 3000 Operating System, version R7 Rel. 21.1.1", "kind": "real", "source": "real", "len_band": "long", "diff": "easy", "domain": "software"}
+{"input": "Halvern™ Service Assurance, PZCP 3.6.7.71, EDV 1.6.9, OAB 7.2.3, TEK 12.7", "kind": "acronym_suite", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Orion Peak Saffron Manager 2.3.6", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Orlix Passport Version 3.1 Release 3/NL02O75P", "kind": "sw_on_chip", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "smartcard"}
+{"input": "Solenta Larkspur Suite Version 11.4", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Oracle Database 11g Enterprise Edition™ v11.2.0.4", "kind": "nvd", "source": "nvd", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Lumora Line Card GY334, PE970", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "SonicWall™ NSa 3700 and 6700 Appliances with SonicOS v7.1.1 and Dell Inc. PowerSwitch Z9432F-ON, S5248F-ON, N3248TE-ON, and S5296F-ON Series Switches operating with OS10 version 10.5.1 (BSI-DSZ-CC-0946-2023)", "kind": "network", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "network"}
+{"input": "TMCOS 4.0 0.3 on THD89 1.0.3 Secure Element Java Card System Platform, version v4.0 0.3", "kind": "real", "source": "real", "len_band": "long", "diff": "medium", "domain": "smartcard"}
+{"input": "Sichere Mikrocontroller ST54J, ST31H320 und ST33H768 einschließlich optionaler kryptographischer Bibliothek Toolbox Version 1.3", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "Access Guard Version 12.1 for z/TPF Version 5 Release 7", "kind": "release_os", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "software"}
+{"input": "Sentinel 10.4.7", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Palo Alto Networks SwitchPro with NetOS 6.3.3.R13", "kind": "multiword_vendor", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "CombICAO v3.1 on Cosmo X² (BAC and CA Configuration),Applet Code Versions : ’20 38 21 FF’ ; Applet Internal Version : ’01 03 04 11’ (EUCC-3090-2026-02)", "kind": "real", "source": "real", "len_band": "long", "diff": "medium", "domain": "smartcard"}
+{"input": "s/390 OS Version 7 Release 10", "kind": "release_os", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Tessara® Operations Intelligence: MKQ 10.1, PZID 7.8, XGZ 5.0.2, SFLU 5.4.3.92, ACP 7.5", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "ApeosPort-VII C2273/ApeosPort-VII B8531e/C6688/C4473/8509e/C7788/C3373/C7773 System Software Version 14.96.20", "kind": "mfp_long", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Amber Forge Stratus OS 13.1R1 for RX10016-32C, RX5200-64C, and RX5120-32C", "kind": "os_for_models", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "RSA Archer Suite™ V6.9", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Holley’s Smart Meters: model DDSD285/DDSY283SR version D285WI0036002503:20-X33-11VS1.0, model DTSD545/DTSY541 version D545WI0036002503:20-X042-11V1.1", "kind": "real", "source": "real", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "Ardent Identity Server 11.1.2 (EUCC-2856-2025-08-22)", "kind": "gateway_sw", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "network"}
+{"input": "Saffron Server , Version 6.1.7", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "WatchGuard FlexRoute XH507, JA276, NJ773", "kind": "series_list", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "network"}
+{"input": "Iron Vale PortSentry NF810, NF510, NF900, NF600 and NF9000 with SGOS V8.3.6.51", "kind": "shared_prefix_os", "source": "synthetic", "len_band": "mid", "diff": "hard", "domain": "network"}
+{"input": "Epson WorkForce Enterprise WF-C21000/WF-C17590/WF-M21000 Multi-Function Printers System Software Version 11.78.13 (ANSSI-CC-2023/48)", "kind": "mfp_kit", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "printer"}
+{"input": "STMicroelectronics Secure Microcontroller NB101D8 rev. RV27 together with IC Dedicated Software", "kind": "chip_dedsw", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "smartcard"}
+{"input": "Halvern ProxyGate SG400, SG900, SG1200 and SG300 running EWOS version 7.6", "kind": "shared_prefix_os", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Nexora Origami , Version 4.9.5.94", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Tessara Report Collector version 8.2.0", "kind": "vendor_boundary", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Splunk Enterprise® , Version 9.1.2 --- The certificate comprises two configurations with different EAL levels.", "kind": "nvd", "source": "nvd", "len_band": "long", "diff": "easy", "domain": "software"}
+{"input": "F5 BIG-IP 17.5.0 including APM", "kind": "real", "source": "real", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Hewlett Packard Enterprise AccessPoint X with ROS 6.7.2.R14", "kind": "multiword_vendor", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Nexora version 7.1.0.40", "kind": "brand_version", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Velos Passport Version 1.1 Release 2/KE18L66P", "kind": "sw_on_chip", "source": "synthetic", "len_band": "short", "diff": "medium", "domain": "smartcard"}
+{"input": "Sichere Mikrocontroller STMicroelectronics SA23YL80C, ST31P450, SB23YR48B, SB23YR80B, ST23YL80B und ST33TPHF2ESPI einschließlich optionaler kryptographischer Bibliothek ACL Version 3.33", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Microcontroladores seguros Infineon SLE78CLX1440P y SLB9670_2.0 incluyendo la biblioteca criptográfica opcional Crypto Library versión 3.1 (ANSSI-CC-2026/19)", "kind": "multilingual", "source": "synthetic", "len_band": "long", "diff": "medium", "domain": "software"}
+{"input": "SHARP™ BP-B540WR, 70C65 all of above with Scan Function Software versions: Finisher Control 1.00, Tray Control 3.01, Security Module 7.6.5, Stamp Data 2.04, Duplex Unit 2.06, Image Processor 03.23.76, Driver Pack 1.06, Panel Driver 7.8.4, Font Pack 2.8.8, Boot Loader 1.03 Hardware: Key Chip 1422", "kind": "module_table", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "Marimba Desktop/Mobile Management and Server Change Management", "kind": "real", "source": "real", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "KONICA MINOLTA bizhub C360i/bizhub C300i / DEVELOP ineo+ 300i / ineo+ 250i Control Software, version: A55V0Y0-0100-G00-10pki --- The certificate comprises two configurations with different EAL levels.", "kind": "oem", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "EMC™ Avamar , Version 7.2.1 (BSI-DSZ-CC-1290-2022)", "kind": "nvd", "source": "nvd", "len_band": "mid", "diff": "easy", "domain": "software"}
+{"input": "Dunmere Anvil Agent Ver. 5.5.9.36", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Nuvoton Smart Card Reader Z0686Q , Version 4.5", "kind": "class_strip", "source": "synthetic", "len_band": "mid", "diff": "easy", "domain": "other_hw"}
+{"input": "Quillon® Data Platform - EKPQ 5.7.5.07, CFA 6.2, RUQ 2.2.7.02, LSS 5.2.2, FKA 10.3.3.84, LXQ 3.3.8", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Norvik Infrastructure Manager, WNV 11.2, GUW 3.2, DXF 9.1.0.72, IPOY 9.7.0, AYM 5.4, BVFL 12.7.7.25", "kind": "acronym_suite", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "HP PageWide Enterprise Color 556/765, HP PageWide Managed Color E55650/E75160 HP LaserJet Enterprise M607/M608/M609, HP LaserJet Managed E60055/E60065/E60075 HP LaserJet Enterprise Color M652/M653, HP LaserJet Managed Color E65050/E65060 Series FutureSmart Firmware", "kind": "real", "source": "real", "len_band": "long", "diff": "hard", "domain": "software"}
+{"input": "Anvil 5.5.6.99", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Extreme Networks SwitchPro with NetOS 7.0.3.R12", "kind": "multiword_vendor", "source": "synthetic", "len_band": "mid", "diff": "medium", "domain": "network"}
+{"input": "Thales™ Luna Network HSM® Release 7.7.1", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Thales® Luna Network HSM Release 7.8.4", "kind": "nvd", "source": "nvd", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "Brenwick Foxglove Software version 10.8", "kind": "short_sw", "source": "synthetic", "len_band": "short", "diff": "easy", "domain": "software"}
+{"input": "bizhub C558 / bizhub 754 / bizhub C754 / ineo+ 658 / ineo+ 458 / ineo+ 250i Control Software Version: G00-11", "kind": "oem", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
+{"input": "bizhub C658 / bizhub 654 / bizhub C654 / ineo+ 754/ineo+ 558/658 Control Software Version: A2X00Y0-0100-G00-53", "kind": "oem", "source": "synthetic", "len_band": "long", "diff": "hard", "domain": "printer"}
