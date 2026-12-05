@@ -1,0 +1,1690 @@
+[
+ {
+  "id": "S01",
+  "input": "Carte VITALE 2 - Application VITALE : Composant SB23ZL48 masqué par le logiciel SESAM VITALE v1.0.1 avec correctif version 1",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "SESAM VITALE",
+       "part": "a",
+       "version": "1.0.1"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "SB23ZL48",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "title names card, VITALE application and SESAM VITALE software; versioned software taken as target"
+ },
+ {
+  "id": "S02",
+  "input": "Renesas AE55C1 (HD65255C1) smartcard integrated circuit version 03 with ACL version 2.22",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Renesas",
+       "product": "AE55C1",
+       "part": "h",
+       "version": "03"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "ACL",
+       "part": "a",
+       "versions": [
+        "2.22"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S03",
+  "input": "IBM Logical Partition Architecture for Power6 operating on IBM Power Systems hardware (models E8A, MMA, and FHA)",
+  "status": "ambiguous",
+  "review": "ambiguous",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "IBM",
+       "product": "Logical Partition Architecture",
+       "part": "o",
+       "version": "-"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": "IBM",
+       "product": "Power Systems E8A",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      },
+      {
+       "vendor": "IBM",
+       "product": "Power Systems MMA",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      },
+      {
+       "vendor": "IBM",
+       "product": "Power Systems FHA",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "part of Logical Partition Architecture not derivable (firmware vs software)"
+ },
+ {
+  "id": "S04",
+  "input": "AKIS GEZGIN_N v2.0 BAC Configuration and BAP Configuration 1 with Active Authentication",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "AKIS GEZGIN_N",
+       "part": "a",
+       "version": "2.0"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "AKIS brand/vendor boundary and part unclear"
+ },
+ {
+  "id": "S05",
+  "input": "ST33J2M0 including optional cryptographic library NESLIB (F02) (ANSSI-CC-2024/06-R01)",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "ST33J2M0",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "NESLIB",
+       "part": "a",
+       "versions": [
+        "F02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "F02 may be the chip or library revision"
+ },
+ {
+  "id": "S06",
+  "input": "eTravel v2.3 on MultiApp v4.1 platform, BAC, EAC and AA activated (version 2.3.0.1) (ANSSI-CC-2023/56)",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "eTravel",
+       "part": "a",
+       "version": "2.3"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "MultiApp",
+       "part": "o",
+       "versions": [
+        "4.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S07",
+  "input": "Cryptographic library NesLib 6.11.6 and NesLib_PQML 1.0.3 on ST33K1M5A and ST33K1M5M B04Version : 6.11.6 & 1.0.3 / B04 (EUCC-3090-2026-19)",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "NesLib",
+       "part": "a",
+       "version": "6.11.6"
+      },
+      {
+       "vendor": null,
+       "product": "NesLib_PQML",
+       "part": "a",
+       "version": "1.0.3"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "ST33K1M5A",
+       "part": "h",
+       "versions": [
+        "B04"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "ST33K1M5M",
+       "part": "h",
+       "versions": [
+        "B04"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S08",
+  "input": "MONEO/CB hybrid card : MONEO electronic purse application and B4/B0' V3 bank application (reference ST19SF16CC/RCQ version B312/B023) and SAM retailer security module (reference ST19SF16CC/RCQ version C112)",
+  "status": "ambiguous",
+  "review": "ambiguous",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "MONEO",
+       "part": "a",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "B4/B0'",
+       "part": "a",
+       "version": "3"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "ST19SF16CC/RCQ",
+       "part": "h",
+       "versions": [
+        "B312",
+        "B023",
+        "C112"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "hybrid card with applications and SAM module on same chip; SAM module unclear"
+ },
+ {
+  "id": "S09",
+  "input": "HP Color LaserJet Enterprise M856, HP LaserJet Enterprise M610/M611/M612, HP LaserJet Enterprise M507, HP Color LaserJet Enterprise M751 and HP Color LaserJet Managed E75245 printers with HP FutureSmart 5.7.1.1 Firmware",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "HP",
+       "product": "Color LaserJet Enterprise M856",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "HP",
+       "product": "LaserJet Enterprise M610",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "HP",
+       "product": "LaserJet Enterprise M611",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "HP",
+       "product": "LaserJet Enterprise M612",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "HP",
+       "product": "LaserJet Enterprise M507",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "HP",
+       "product": "Color LaserJet Enterprise M751",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "HP",
+       "product": "Color LaserJet Managed E75245",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "FutureSmart",
+       "part": "o",
+       "versions": [
+        "5.7.1.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "firmware named FutureSmart kept as its own name"
+ },
+ {
+  "id": "S10",
+  "input": "McAfee Change Control and Application Control 8.0.0 with ePolicy Orchestrator 5.3.2",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "McAfee",
+       "product": "Change Control",
+       "part": "a",
+       "version": "8.0.0"
+      },
+      {
+       "vendor": "McAfee",
+       "product": "Application Control",
+       "part": "a",
+       "version": "8.0.0"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "ePolicy Orchestrator",
+       "part": "a",
+       "versions": [
+        "5.3.2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S11",
+  "input": "IBM DB2 Version 8.2 DB2 Universal Database V8.2 Workgroup Server Edition: for Windows, Linux, AIX, and Solaris; DB2 Universal Database V8.2 Enterprise Server Edition: for Windows, Linux, AIX, and Solaris;DB2 Universal Database V8.2 Personal Edition: for Windows and Linux; DB2 Universal Database V8.2 Express Edition: for Windows and Linux",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "IBM",
+       "product": "DB2 Universal Database",
+       "part": "a",
+       "version": "8.2"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "four editions collapse to one product (D4)"
+ },
+ {
+  "id": "S12",
+  "input": "KYOCERA TASKalfa 6053ci/5053ci/4053ci/3553ci/6053ciG/5053ciG/4053ciG Copystar CS 6053ci/5053ci/4053ci/3553ci TA Triumph-Adler 6007ci/5007ci/4007ci UTAX 6007ci/5007ci/4007ci with FAX System",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "KYOCERA",
+       "product": "TASKalfa 6053ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "KYOCERA",
+       "product": "TASKalfa 5053ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "KYOCERA",
+       "product": "TASKalfa 4053ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "KYOCERA",
+       "product": "TASKalfa 3553ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "KYOCERA",
+       "product": "TASKalfa 6053ciG",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "KYOCERA",
+       "product": "TASKalfa 5053ciG",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "KYOCERA",
+       "product": "TASKalfa 4053ciG",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "Copystar",
+       "product": "CS 6053ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "Copystar",
+       "product": "CS 5053ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "Copystar",
+       "product": "CS 4053ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "Copystar",
+       "product": "CS 3553ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "TA Triumph-Adler",
+       "product": "6007ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "TA Triumph-Adler",
+       "product": "5007ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "TA Triumph-Adler",
+       "product": "4007ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "UTAX",
+       "product": "6007ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "UTAX",
+       "product": "5007ci",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "UTAX",
+       "product": "4007ci",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "brand-repeat list; Copystar CS prefix and vendor names kept as written; FAX System dropped"
+ },
+ {
+  "id": "S13",
+  "input": "Microcontrôleurs sécurisés SC23Z018, SC23ZD12, SC23ZD08, SC23ZD04, SB23ZD18, SB23ZD12, SB23ZD08 et SB23ZD04 incluant optionnellement la librairie cryptographique NesLib révision 3.1",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "SC23Z018",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "SC23ZD12",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "SC23ZD08",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "SC23ZD04",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "SB23ZD18",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "SB23ZD12",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "SB23ZD08",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": null,
+       "product": "SB23ZD04",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "NesLib",
+       "part": "a",
+       "versions": [
+        "3.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S14",
+  "input": "Application eTravel EAC v2.0, en configuration SAC, sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "eTravel EAC",
+       "part": "a",
+       "version": "2.0"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "MultiApp",
+       "part": "o",
+       "versions": [
+        "3"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "M7820",
+       "part": "h",
+       "versions": [
+        "A11"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "EAC kept as part of name"
+ },
+ {
+  "id": "S15",
+  "input": "eTravel Essential 1.0 avec BAC, AA et EAC activés, sur composants M7794 A12/G12 (identifiant : B2 8C 01, version 01 02)",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "eTravel Essential",
+       "part": "a",
+       "version": "1.0"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "M7794",
+       "part": "h",
+       "versions": [
+        "A12",
+        "G12"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S16",
+  "input": "IFX_CCI_00003Bh, IFX_CCI_000043h, IFX_CCI_00005Dh, IFX_CCI_00005Eh, IFX_CCI_00005Fh, IFX_CCI_000060h, IFX_CCI_000061h, IFX_CCI_000062h, IFX_CCI_000063h, IFX_CCI_000064h design step S11 with firmware 80.309.05.0, optional NRG™ SW 05.03.4097, opt. HSL v3.52.9708, UMSLC lib v01.30.0564, opt. SCL v2.15.000, opt. ACL v3.34.000 and v3.33.003, opt. RCL v1.10.007, opt. HCL v1.13.002 and user guidance",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "IFX_CCI_00003Bh",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_000043h",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_00005Dh",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_00005Eh",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_00005Fh",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_000060h",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_000061h",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_000062h",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_000063h",
+       "part": "h",
+       "version": "S11"
+      },
+      {
+       "vendor": null,
+       "product": "IFX_CCI_000064h",
+       "part": "h",
+       "version": "S11"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "Firmware",
+       "part": "o",
+       "versions": [
+        "80.309.05.0"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "NRG",
+       "part": "a",
+       "versions": [
+        "05.03.4097"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "HSL",
+       "part": "a",
+       "versions": [
+        "3.52.9708"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "UMSLC",
+       "part": "a",
+       "versions": [
+        "01.30.0564"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "SCL",
+       "part": "a",
+       "versions": [
+        "2.15.000"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "ACL",
+       "part": "a",
+       "versions": [
+        "3.34.000",
+        "3.33.003"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "RCL",
+       "part": "a",
+       "versions": [
+        "1.10.007"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "HCL",
+       "part": "a",
+       "versions": [
+        "1.13.002"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "many libraries; acronym product names"
+ },
+ {
+  "id": "S17",
+  "input": "Philips Secure Smart Card Controller P5CT072V0Q, P5CD072V0Q,P5CD036V0Q, including specific Inlay Packages OM95xx, each with specific IC Dedicated Software",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Philips",
+       "product": "P5CT072V0Q",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "Philips",
+       "product": "P5CD072V0Q",
+       "part": "h",
+       "version": "-"
+      },
+      {
+       "vendor": "Philips",
+       "product": "P5CD036V0Q",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "IC Dedicated Software",
+       "part": "o",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S18",
+  "input": "ChipDoc v3.1 on JCOP 4 P71 in SSCD configuration Version 3.1.6.52",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "ChipDoc",
+       "part": "a",
+       "version": "3.1"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "JCOP",
+       "part": "o",
+       "versions": [
+        "4 P71"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "title gives 3.1 and 3.1.6.52 | reviewed: JCOP version 4 P71 as in gold G038"
+ },
+ {
+  "id": "S19",
+  "input": "fiskaly Cloud Crypto Service Provider Version 1.4.1",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "fiskaly",
+       "product": "Cloud Crypto Service Provider",
+       "part": "a",
+       "version": "1.4.1"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S20",
+  "input": "Canon imageRUNNER ADVANCE 6200 Series 2600.1 model (EX) Version:1.0",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Canon",
+       "product": "imageRUNNER ADVANCE 6200",
+       "part": "h",
+       "version": "1.0"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "2600.1 model (EX) unclear"
+ },
+ {
+  "id": "S21",
+  "input": "Nextsense Remote QSCD Signature Activation Module (SAM) 3.4 for Thales® Luna HSM",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Nextsense",
+       "product": "Remote QSCD Signature Activation Module",
+       "part": "a",
+       "version": "3.4"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": "Thales",
+       "product": "Luna HSM",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "Luna HSM companion vendor Thales"
+ },
+ {
+  "id": "S22",
+  "input": "eTravel 2.5 BAC on MultiApp V5.0 (version 2.5.0.0)",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "eTravel",
+       "part": "a",
+       "version": "2.5"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "MultiApp",
+       "part": "o",
+       "versions": [
+        "5.0"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S23",
+  "input": "ST19 platform (0.6æ technology). ST19SF04ABxyz Integrated circuit",
+  "status": "ambiguous",
+  "review": "ambiguous",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "ST19SF04ABxyz",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "placeholder xyz in model code"
+ },
+ {
+  "id": "S24",
+  "input": "Hitachi Command Suite Common Component Version: 7.0.1-00",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Hitachi",
+       "product": "Command Suite Common Component",
+       "part": "a",
+       "version": "7.0.1-00"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S25",
+  "input": "GemXpresso Pro E64 PK - Java Card Platform Embedded Software V3 (Core)",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "GemXpresso Pro E64 PK",
+       "part": "o",
+       "version": "3"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "Java Card platform; part and version binding unsure"
+ },
+ {
+  "id": "S26",
+  "input": "TCOS Smart Meter Security Module Version 1.0 Release 1/P60C144PVA",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "TCOS Smart Meter Security Module",
+       "part": "o",
+       "version": "1.0 Release 1"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "P60C144PVA",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "TCOS module vs card OS; chip revision PVA unclear"
+ },
+ {
+  "id": "S27",
+  "input": "Tenix Interactive Link Data Diode Device, Gigabit Variant, Version 3.0",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Tenix",
+       "product": "Interactive Link Data Diode",
+       "part": "h",
+       "version": "3.0"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "Data Diode Device and Gigabit Variant dropped as category/variant | labelers differed: B had product \"Interactive Link Data Diode\" | reviewed 2026-12-05: class words kept when part of the name (gold G074 Hardware Data Diode)"
+ },
+ {
+  "id": "S28",
+  "input": "MTCOS Pro 2.2 EAC with PACE / S3CT9KW and S3CT9KC",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "MTCOS Pro",
+       "part": "o",
+       "version": "2.2"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "S3CT9KW",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      },
+      {
+       "vendor": null,
+       "product": "S3CT9KC",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "EAC with PACE dropped as configuration"
+ },
+ {
+  "id": "S29",
+  "input": "PR/SM for IBM z15 and IBM LinuxOne III Systems Driver Level D41C",
+  "status": "ambiguous",
+  "review": "ambiguous",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "IBM",
+       "product": "PR/SM",
+       "part": "o",
+       "version": "D41C"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": "IBM",
+       "product": "z15",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      },
+      {
+       "vendor": "IBM",
+       "product": "LinuxONE III",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "part of PR/SM not derivable; Driver Level used as version | labelers differed: B had version \"driver level d41c\" and no vendor"
+ },
+ {
+  "id": "S30",
+  "input": "MaxPatrol – Vulnerability and Compliance Management System V8.25.1.20707",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "MaxPatrol",
+       "part": "a",
+       "version": "8.25.1.20707"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "descriptor after brand dropped"
+ },
+ {
+  "id": "S31",
+  "input": "IDeal Citiz v2.3-n embedding ID.me 1.6-n application (ID.me 1.6-n / 2.1.6.0.0)",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "IDeal Citiz",
+       "part": "o",
+       "version": "2.3-n"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "ID.me",
+       "part": "a",
+       "versions": [
+        "1.6-n"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "IDeal Citiz embedding ID.me application | reviewed: IDeal Citiz is the card platform, part o"
+ },
+ {
+  "id": "S32",
+  "input": "MultiApp ID Citizen 72K with HIC/HPC applet (healthcare configuration)",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "MultiApp ID Citizen",
+       "part": "o",
+       "version": "-"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "72K treated as memory size; HIC/HPC applet unversioned dropped | labelers differed: B had version \"72K\""
+ },
+ {
+  "id": "S33",
+  "input": "Trusted Security Filter (TSF) 201",
+  "status": "ambiguous",
+  "review": "ambiguous",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "Trusted Security Filter",
+       "part": "a",
+       "version": "201"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "hardware or software unclear"
+ },
+ {
+  "id": "S34",
+  "input": "SCE900U (version A) (EUCC-3090-2025-10-03)",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "SCE900U",
+       "part": "h",
+       "version": "A"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S35",
+  "input": "Junos OS 20.3R1 for ACX5448-M",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "Junos OS",
+       "part": "o",
+       "version": "20.3R1"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "ACX5448-M",
+       "part": "h",
+       "versions": [
+        "-"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S36",
+  "input": "NXP MF1P(H)x2",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "NXP",
+       "product": "MF1P(H)x2",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "wildcard model code"
+ },
+ {
+  "id": "S37",
+  "input": "CoSign v7.5",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "CoSign",
+       "part": "a",
+       "version": "7.5"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S38",
+  "input": "Microsoft Exchange Server 2010 Enterprise",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Microsoft",
+       "product": "Exchange Server",
+       "part": "a",
+       "version": "2010"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "Enterprise edition dropped"
+ },
+ {
+  "id": "S39",
+  "input": "SM4128 (V3) A5-step module",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "SM4128",
+       "part": "h",
+       "version": "A5"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "(V3) and A5 step: step used as version"
+ },
+ {
+  "id": "S40",
+  "input": "Symantec Risk Automation Suite 4.0.5",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Symantec",
+       "product": "Risk Automation Suite",
+       "part": "a",
+       "version": "4.0.5"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S41",
+  "input": "STMicroelectronics JSIGN4 V1.0.4",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "STMicroelectronics",
+       "product": "JSIGN4",
+       "part": "a",
+       "version": "1.0.4"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "part a assumed (applet)"
+ },
+ {
+  "id": "S42",
+  "input": "Cybex SwitchView SC Series Switches",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Cybex",
+       "product": "SwitchView SC",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S43",
+  "input": "Micardo V3.6 R1.0 Tachograph V2.0",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "Micardo",
+       "part": "o",
+       "version": "3.6 R1.0"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "Tachograph",
+       "part": "a",
+       "versions": [
+        "2.0"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "Tachograph application binding unclear | labelers differed: B had Tachograph as target, Micardo as platform"
+ },
+ {
+  "id": "S44",
+  "input": "Oracle AI Database 26ai",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Oracle",
+       "product": "AI Database",
+       "part": "a",
+       "version": "26ai"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "NVD product is database; kept per D20"
+ },
+ {
+  "id": "S45",
+  "input": "EROAD System",
+  "status": "ambiguous",
+  "review": "ambiguous",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "EROAD System",
+       "part": "h",
+       "version": "-"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "brand and class word only; hardware/software unclear | labelers differed: B had part a instead of h"
+ },
+ {
+  "id": "S46",
+  "input": "RICOH MP 3353/2553 Version:J-1.00",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "RICOH",
+       "product": "MP 3353",
+       "part": "h",
+       "version": "J-1.00"
+      },
+      {
+       "vendor": "RICOH",
+       "product": "MP 2553",
+       "part": "h",
+       "version": "J-1.00"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S47",
+  "input": "KeyW Protect for Samsung, Version 1.2.1.0",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "KeyW",
+       "product": "Protect",
+       "part": "a",
+       "version": "1.2.1.0"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": "for Samsung dropped"
+ },
+ {
+  "id": "S48",
+  "input": "Mobile FeliCa OS 3.0 on S3CS9AB/0114_5329",
+  "status": "labeled",
+  "review": "check",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "Mobile FeliCa OS",
+       "part": "o",
+       "version": "3.0"
+      }
+     ],
+     "companions": [
+      {
+       "vendor": null,
+       "product": "S3CS9AB",
+       "part": "h",
+       "versions": [
+        "0114_5329"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes": "chip revision code 0114_5329"
+ },
+ {
+  "id": "S49",
+  "input": "Sybase Replication Server, Version 15.2",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": "Sybase",
+       "product": "Replication Server",
+       "part": "a",
+       "version": "15.2"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ },
+ {
+  "id": "S50",
+  "input": "ST33G1M2 (D03) (ANSSI-CC-2020/78-R02)",
+  "status": "labeled",
+  "review": "ok",
+  "gold": {
+   "clauses": [
+    {
+     "targets": [
+      {
+       "vendor": null,
+       "product": "ST33G1M2",
+       "part": "h",
+       "version": "D03"
+      }
+     ],
+     "companions": []
+    }
+   ]
+  },
+  "notes": ""
+ }
+]

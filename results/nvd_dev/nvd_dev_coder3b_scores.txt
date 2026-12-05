@@ -1,0 +1,48 @@
+
+== coder3b  (299 predictions for 300 titles)
+  Stage 1 strict   (part, product, version): P 0.48  R 0.59  F1 0.53  [95% 0.47-0.59]  exact titles 175/300
+  Stage 1 lenient  (product prefix allowed): P 0.51  R 0.61  F1 0.55  [95% 0.50-0.61]  exact titles 175/300
+  End to end       (part, vendor, product, version): P 0.47  R 0.57  F1 0.51  [95% 0.45-0.58]  exact titles 169/300
+  part h (162 titles): stage 1 F1 0.80, end to end F1 0.73
+  part a (72 titles): stage 1 F1 0.58, end to end F1 0.66
+  part o (66 titles): stage 1 F1 0.00, end to end F1 0.00
+
+== baseline  (299 predictions for 300 titles)
+  Stage 1 strict   (part, product, version): P 0.49  R 0.55  F1 0.52  [95% 0.46-0.57]  exact titles 161/300
+  Stage 1 lenient  (product prefix allowed): P 0.58  R 0.66  F1 0.62  [95% 0.56-0.67]  exact titles 161/300
+  End to end       (part, vendor, product, version): P 0.41  R 0.47  F1 0.44  [95% 0.38-0.50]  exact titles 136/300
+  part h (162 titles): stage 1 F1 0.76, end to end F1 0.64
+  part a (72 titles): stage 1 F1 0.51, end to end F1 0.47
+  part o (66 titles): stage 1 F1 0.01, end to end F1 0.00
+
+== v1  (299 predictions for 300 titles)
+  Stage 1 strict   (part, product, version): P 0.47  R 0.54  F1 0.50  [95% 0.44-0.56]  exact titles 158/300
+  Stage 1 lenient  (product prefix allowed): P 0.61  R 0.69  F1 0.65  [95% 0.59-0.70]  exact titles 158/300
+  End to end       (part, vendor, product, version): P 0.40  R 0.46  F1 0.43  [95% 0.37-0.49]  exact titles 135/300
+  part h (162 titles): stage 1 F1 0.71, end to end F1 0.59
+  part a (72 titles): stage 1 F1 0.59, end to end F1 0.55
+  part o (66 titles): stage 1 F1 0.00, end to end F1 0.00
+
+== v2  (299 predictions for 300 titles)
+  Stage 1 strict   (part, product, version): P 0.39  R 0.45  F1 0.42  [95% 0.36-0.46]  exact titles 134/300
+  Stage 1 lenient  (product prefix allowed): P 0.45  R 0.53  F1 0.49  [95% 0.43-0.55]  exact titles 134/300
+  End to end       (part, vendor, product, version): P 0.34  R 0.40  F1 0.36  [95% 0.32-0.42]  exact titles 117/300
+  part h (162 titles): stage 1 F1 0.64, end to end F1 0.53
+  part a (72 titles): stage 1 F1 0.43, end to end F1 0.43
+  part o (66 titles): stage 1 F1 0.00, end to end F1 0.00
+
+== v3  (299 predictions for 300 titles)
+  Stage 1 strict   (part, product, version): P 0.46  R 0.52  F1 0.49  [95% 0.44-0.54]  exact titles 157/300
+  Stage 1 lenient  (product prefix allowed): P 0.56  R 0.64  F1 0.60  [95% 0.54-0.65]  exact titles 157/300
+  End to end       (part, vendor, product, version): P 0.40  R 0.46  F1 0.43  [95% 0.37-0.48]  exact titles 137/300
+  part h (162 titles): stage 1 F1 0.73, end to end F1 0.60
+  part a (72 titles): stage 1 F1 0.53, end to end F1 0.53
+  part o (66 titles): stage 1 F1 0.00, end to end F1 0.00
+
+== v4  (299 predictions for 300 titles)
+  Stage 1 strict   (part, product, version): P 0.46  R 0.53  F1 0.49  [95% 0.43-0.54]  exact titles 157/300
+  Stage 1 lenient  (product prefix allowed): P 0.53  R 0.61  F1 0.57  [95% 0.51-0.63]  exact titles 157/300
+  End to end       (part, vendor, product, version): P 0.48  R 0.55  F1 0.51  [95% 0.45-0.58]  exact titles 164/300
+  part h (162 titles): stage 1 F1 0.70, end to end F1 0.69
+  part a (72 titles): stage 1 F1 0.58, end to end F1 0.71
+  part o (66 titles): stage 1 F1 0.00, end to end F1 0.00
